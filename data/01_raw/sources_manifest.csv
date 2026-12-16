@@ -1,0 +1,31 @@
+source_id,title,url,type,status
+google_mlcc,Google Machine Learning Crash Course,https://developers.google.com/machine-learning/crash-course,course,a_verifier
+sklearn,scikit-learn User Guide,https://scikit-learn.org/stable/user_guide,doc,a_verifier
+d2l,Dive into Deep Learning,https://d2l.ai/chapter_advanced/,course,a_verifier
+hf_agents,Hugging Face Agents Course,https://huggingface.co/learn/agents-course/en/unit0/introduction,course,a_verifier
+langchain,LangChain et LangGraph,https://docs.langchain.com/oss/python/learn,doc,a_verifier
+mcp_sdk,MCP Python SDK,https://py.sdk.modelcontextprotocol.io/v1/,doc,a_verifier
+cs224n,Stanford CS224N - Natural Language Processing with Deep Learning,https://web.stanford.edu/class/cs224n/,course,a_verifier
+hf_llm,Hugging Face LLM Course (fr),https://huggingface.co/learn/llm-course/fr/chapter1/1,course,a_verifier
+bge_m3,BGE-M3,https://huggingface.co/BAAI/bge-m3,model_card,a_verifier
+bge_reranker,BGE Reranker v2 m3,https://huggingface.co/BAAI/bge-reranker-v2-m3,model_card,a_verifier
+python_tuto,Documentation officielle Python 3.13 (fr) - Tutoriel,https://docs.python.org/fr/3.13/tutorial/index.html,doc,a_verifier
+arxiv_vae,Kingma & Welling - Auto-Encoding Variational Bayes,https://arxiv.org/abs/1312.6114,paper,a_verifier
+arxiv_gan,Goodfellow et al. - Generative Adversarial Networks,https://arxiv.org/abs/1406.2661,paper,a_verifier
+arxiv_wgan,Arjovsky et al. - Wasserstein GAN,https://arxiv.org/abs/1701.07875,paper,a_verifier
+arxiv_wgangp,Gulrajani et al. - Improved Training of Wasserstein GANs,https://arxiv.org/abs/1704.00028,paper,a_verifier
+arxiv_ddpm,Ho et al. - Denoising Diffusion Probabilistic Models,https://arxiv.org/abs/2006.11239,paper,a_verifier
+arxiv_react,Yao et al. - ReAct,https://arxiv.org/abs/2210.03629,paper,a_verifier
+arxiv_w2v,Mikolov et al. - Efficient Estimation of Word Representations,https://arxiv.org/abs/1301.3781,paper,a_verifier
+arxiv_attention,Vaswani et al. - Attention Is All You Need,https://arxiv.org/abs/1706.03762,paper,a_verifier
+arxiv_bert,Devlin et al. - BERT,https://arxiv.org/abs/1810.04805,paper,a_verifier
+arxiv_lora,Hu et al. - LoRA,https://arxiv.org/abs/2106.09685,paper,a_verifier
+arxiv_qlora,Dettmers et al. - QLoRA,https://arxiv.org/abs/2305.14314,paper,a_verifier
+arxiv_rag,Lewis et al. - Retrieval-Augmented Generation,https://arxiv.org/abs/2005.11401,paper,a_verifier
+arxiv_xgboost,Chen & Guestrin - XGBoost: A Scalable Tree Boosting System,https://arxiv.org/abs/1603.02754,paper,a_verifier
+xgboost_docs,Documentation XGBoost,https://xgboost.readthedocs.io/,doc,a_verifier
+lightgbm_docs,Documentation LightGBM,https://lightgbm.readthedocs.io/,doc,a_verifier
+spark_cf,Spark MLlib - Collaborative Filtering (ALS),https://spark.apache.org/docs/latest/ml-collaborative-filtering.html,doc,a_verifier
+arxiv_bpe,Sennrich et al. - Neural Machine Translation of Rare Words with Subword Units,https://arxiv.org/abs/1508.07909,paper,a_verifier
+arxiv_cag,Chan et al. - Don't Do RAG: When Cache-Augmented Generation is All You Need,https://arxiv.org/abs/2412.15605,paper,a_verifier
+arxiv_hnsw,Malkov & Yashunin - HNSW,https://arxiv.org/abs/1603.09320,paper,a_verifier

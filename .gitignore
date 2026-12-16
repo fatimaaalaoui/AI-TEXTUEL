@@ -1,0 +1,43 @@
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Fichiers temporaires
+.ipynb_checkpoints/
+*.log
+*.tmp
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+configs/mcp_servers_backup.json
+
+# Archives
+archives/
+*.zip
+*.rar
+
+# Données privées
+data/01_raw/courses/
+data/01_raw/complements/
+data/03_chunks/
+data/quarantine/
+
+# Rapports et index locaux
+reports/
+*.sqlite
+*.sqlite3
+*.db
+*.pkl
+*.safetensors
+
+# IDE
+.vscode/
+.idea/data/02_processed/knowledge_items.jsonl
+data/02_processed/knowledge_rejected.jsonl
+data/05_evaluation/cases.jsonl

@@ -1,0 +1,17 @@
+"""Mesure locale TF-IDF sur questions pilotes annotées par notion; pas un benchmark indépendant."""
+import json,sys,time,statistics
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
+from engine import TfidfIndex
+from scripts.pipeline import read_lines,write_lines
+from scripts.collect_raw import atomic_json
+QUESTIONS={
+'Régression logistique':'Quel est le rôle du coefficient C dans la pénalisation ?', 'SVM':'Comment obtenir une probabilité à partir du score de décision ?', 'XGBoost':'Comment gradients et hessiens déterminent-ils le gain de séparation ?', 'ELBO':'Pourquoi la reparamétrisation permet-elle une optimisation stochastique ?', 'apprentissage adversarial':'Pourquoi le discriminateur retourne-t-il une probabilité de moitié à l’équilibre ?', 'DDPM':'Quel lien avec le score de débruitage et les dynamiques de Langevin ?', 'Host':'Qui gère les connexions à un serveur et comment distingue-t-on outils et ressources ?', 'State':'Comment reprendre une exécution grâce aux checkpoints ?', 'Tool Middleware':'Comment contrôler un appel externe avant son exécution ?', 'TF-IDF':'Comment pondérer les mots rares dans un corpus ?', 'Word2Vec':'Quels paramètres contrôlent le voisinage et les exemples négatifs ?', 'BERT':'Quel est le rôle du masque attention pour une classification de séquences ?', 'Recursive':'Comment choisir les séparateurs de paragraphes et les caractères ?', 'BGE-M3':'Quelle est la dimension des vecteurs et quels modes de recherche sont disponibles ?', 'Naive RAG':'Comment compléter les connaissances paramétriques avec des documents ?', 'Fusion RRF':'Comment fusionner des rangs dont les scores ne sont pas comparables ?', 'Cross-Encoder':'Pourquoi reclasser uniquement les passages présélectionnés ?', 'Classes':'Comment une méthode redéfinie hérite-t-elle de sa classe de base ?', 'Raise':'Comment définir une classe personnalisée pour signaler une erreur ?', 'Décorateurs':'Comment transformer une fonction au moment de sa définition ?'}
+def run():
+ rows=read_lines(ROOT/'data/03_chunks/knowledge_chunks.jsonl'); idx=TfidfIndex([r['title']+' '+r['text'] for r in rows]); cases=[];results=[]
+ for n in {r['notion_id']:r for r in rows}.values():
+  q=QUESTIONS[n['concept']]; relevant={r['id'] for r in rows if r['notion_id']==n['notion_id']};cases.append({'id':n['notion_id'],'notion_id':n['notion_id'],'subject':n['subject'],'question':q,'relevant_ids':sorted(relevant)})
+  start=time.perf_counter(); scores=idx.scores(q); ranked=sorted(scores,key=lambda i:(-scores[i],i))[:5]; ids=[rows[i]['id'] for i in ranked];hits=[x in relevant for x in ids];results.append({'case_id':n['notion_id'],'recall_at_5':sum(hits)/len(relevant),'precision_at_5':sum(hits)/5,'mrr_at_5':next((1/(i+1) for i,h in enumerate(hits) if h),0),'hit_at_5':int(any(hits)),'latency_ms':(time.perf_counter()-start)*1000,'retrieved_ids':ids})
+ write_lines(ROOT/'data/05_evaluation/seed_cases.jsonl',cases);write_lines(ROOT/'reports/seed_retrieval_results.jsonl',results)
+ report={'method':'TF-IDF lexical only','cases':len(cases),'chunks':len(rows),'not_independent':True,'qrels':'notion association, not passage-level human validation',**{k:statistics.mean(r[k] for r in results) for k in ('recall_at_5','precision_at_5','mrr_at_5','hit_at_5','latency_ms')}};atomic_json(ROOT/'reports/seed_benchmark.json',report);print(json.dumps(report,indent=2))
+if __name__=='__main__':run()

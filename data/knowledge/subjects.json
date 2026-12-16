@@ -1,0 +1,26 @@
+[
+ {
+  "id": "ml",
+  "name": "Machine Learning"
+ },
+ {
+  "id": "genai",
+  "name": "IA générative"
+ },
+ {
+  "id": "agentic",
+  "name": "Agentic AI"
+ },
+ {
+  "id": "nlp",
+  "name": "NLP"
+ },
+ {
+  "id": "genai_text",
+  "name": "IA générative textuelle"
+ },
+ {
+  "id": "python",
+  "name": "Python"
+ }
+]

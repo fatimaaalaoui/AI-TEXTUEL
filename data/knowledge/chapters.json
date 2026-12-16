@@ -1,0 +1,674 @@
+[
+ {
+  "id": "ml:fondements",
+  "subject": "ml",
+  "title": "Fondements",
+  "notions": 4
+ },
+ {
+  "id": "ml:regression",
+  "subject": "ml",
+  "title": "Régression",
+  "notions": 5
+ },
+ {
+  "id": "ml:classification",
+  "subject": "ml",
+  "title": "Classification",
+  "notions": 4
+ },
+ {
+  "id": "ml:arbres_de_decision",
+  "subject": "ml",
+  "title": "Arbres de décision",
+  "notions": 4
+ },
+ {
+  "id": "ml:ensemble_learning",
+  "subject": "ml",
+  "title": "Ensemble Learning",
+  "notions": 3
+ },
+ {
+  "id": "ml:modeles_avances",
+  "subject": "ml",
+  "title": "Modèles avancés",
+  "notions": 5
+ },
+ {
+  "id": "ml:clustering",
+  "subject": "ml",
+  "title": "Clustering",
+  "notions": 4
+ },
+ {
+  "id": "ml:reduction_de_dimension",
+  "subject": "ml",
+  "title": "Réduction de dimension",
+  "notions": 4
+ },
+ {
+  "id": "ml:recommandation",
+  "subject": "ml",
+  "title": "Recommandation",
+  "notions": 4
+ },
+ {
+  "id": "ml:optimisation",
+  "subject": "ml",
+  "title": "Optimisation",
+  "notions": 3
+ },
+ {
+  "id": "ml:pretraitement",
+  "subject": "ml",
+  "title": "Prétraitement",
+  "notions": 4
+ },
+ {
+  "id": "ml:feature_engineering",
+  "subject": "ml",
+  "title": "Feature Engineering",
+  "notions": 1
+ },
+ {
+  "id": "ml:evaluation",
+  "subject": "ml",
+  "title": "Évaluation",
+  "notions": 8
+ },
+ {
+  "id": "ml:generalisation",
+  "subject": "ml",
+  "title": "Généralisation",
+  "notions": 4
+ },
+ {
+  "id": "ml:hyperparametres",
+  "subject": "ml",
+  "title": "Hyperparamètres",
+  "notions": 4
+ },
+ {
+  "id": "genai:fondements",
+  "subject": "genai",
+  "title": "Fondements",
+  "notions": 2
+ },
+ {
+  "id": "genai:reseaux_neuronaux",
+  "subject": "genai",
+  "title": "Réseaux neuronaux",
+  "notions": 3
+ },
+ {
+  "id": "genai:autoencodeurs",
+  "subject": "genai",
+  "title": "Autoencodeurs",
+  "notions": 4
+ },
+ {
+  "id": "genai:variantes_ae",
+  "subject": "genai",
+  "title": "Variantes AE",
+  "notions": 4
+ },
+ {
+  "id": "genai:vae",
+  "subject": "genai",
+  "title": "VAE",
+  "notions": 3
+ },
+ {
+  "id": "genai:vae_avances",
+  "subject": "genai",
+  "title": "VAE avancés",
+  "notions": 3
+ },
+ {
+  "id": "genai:gan",
+  "subject": "genai",
+  "title": "GAN",
+  "notions": 3
+ },
+ {
+  "id": "genai:variantes_gan",
+  "subject": "genai",
+  "title": "Variantes GAN",
+  "notions": 4
+ },
+ {
+  "id": "genai:problemes_gan",
+  "subject": "genai",
+  "title": "Problèmes GAN",
+  "notions": 3
+ },
+ {
+  "id": "genai:diffusion",
+  "subject": "genai",
+  "title": "Diffusion",
+  "notions": 3
+ },
+ {
+  "id": "genai:architectures",
+  "subject": "genai",
+  "title": "Architectures",
+  "notions": 3
+ },
+ {
+  "id": "genai:generation_conditionnelle",
+  "subject": "genai",
+  "title": "Génération conditionnelle",
+  "notions": 3
+ },
+ {
+  "id": "genai:evaluation",
+  "subject": "genai",
+  "title": "Évaluation",
+  "notions": 3
+ },
+ {
+  "id": "genai:implementation",
+  "subject": "genai",
+  "title": "Implémentation",
+  "notions": 3
+ },
+ {
+  "id": "agentic:fondements_des_agents",
+  "subject": "agentic",
+  "title": "Fondements des agents",
+  "notions": 4
+ },
+ {
+  "id": "agentic:architecture",
+  "subject": "agentic",
+  "title": "Architecture",
+  "notions": 5
+ },
+ {
+  "id": "agentic:raisonnement",
+  "subject": "agentic",
+  "title": "Raisonnement",
+  "notions": 3
+ },
+ {
+  "id": "agentic:tool_calling",
+  "subject": "agentic",
+  "title": "Tool Calling",
+  "notions": 3
+ },
+ {
+  "id": "agentic:workflows",
+  "subject": "agentic",
+  "title": "Workflows",
+  "notions": 1
+ },
+ {
+  "id": "agentic:langchain",
+  "subject": "agentic",
+  "title": "LangChain",
+  "notions": 5
+ },
+ {
+  "id": "agentic:langgraph",
+  "subject": "agentic",
+  "title": "LangGraph",
+  "notions": 5
+ },
+ {
+  "id": "agentic:memoire",
+  "subject": "agentic",
+  "title": "Mémoire",
+  "notions": 2
+ },
+ {
+  "id": "agentic:mcp",
+  "subject": "agentic",
+  "title": "MCP",
+  "notions": 3
+ },
+ {
+  "id": "agentic:primitives_mcp",
+  "subject": "agentic",
+  "title": "Primitives MCP",
+  "notions": 3
+ },
+ {
+  "id": "agentic:communication_mcp",
+  "subject": "agentic",
+  "title": "Communication MCP",
+  "notions": 3
+ },
+ {
+  "id": "agentic:middleware",
+  "subject": "agentic",
+  "title": "Middleware",
+  "notions": 4
+ },
+ {
+  "id": "agentic:multi_agent",
+  "subject": "agentic",
+  "title": "Multi-Agent",
+  "notions": 4
+ },
+ {
+  "id": "agentic:a2a",
+  "subject": "agentic",
+  "title": "A2A",
+  "notions": 1
+ },
+ {
+  "id": "agentic:agentic_rag",
+  "subject": "agentic",
+  "title": "Agentic RAG",
+  "notions": 3
+ },
+ {
+  "id": "agentic:securite",
+  "subject": "agentic",
+  "title": "Sécurité",
+  "notions": 3
+ },
+ {
+  "id": "agentic:human_in_the_loop",
+  "subject": "agentic",
+  "title": "Human-in-the-Loop",
+  "notions": 1
+ },
+ {
+  "id": "agentic:monitoring",
+  "subject": "agentic",
+  "title": "Monitoring",
+  "notions": 3
+ },
+ {
+  "id": "agentic:evaluation",
+  "subject": "agentic",
+  "title": "Évaluation",
+  "notions": 3
+ },
+ {
+  "id": "nlp:pretraitement",
+  "subject": "nlp",
+  "title": "Prétraitement",
+  "notions": 3
+ },
+ {
+  "id": "nlp:analyse_morphologique",
+  "subject": "nlp",
+  "title": "Analyse morphologique",
+  "notions": 2
+ },
+ {
+  "id": "nlp:representation_statistique",
+  "subject": "nlp",
+  "title": "Représentation statistique",
+  "notions": 4
+ },
+ {
+  "id": "nlp:word_embeddings",
+  "subject": "nlp",
+  "title": "Word Embeddings",
+  "notions": 3
+ },
+ {
+  "id": "nlp:autres_embeddings",
+  "subject": "nlp",
+  "title": "Autres embeddings",
+  "notions": 3
+ },
+ {
+  "id": "nlp:similarite",
+  "subject": "nlp",
+  "title": "Similarité",
+  "notions": 3
+ },
+ {
+  "id": "nlp:modeles_sequentiels",
+  "subject": "nlp",
+  "title": "Modèles séquentiels",
+  "notions": 3
+ },
+ {
+  "id": "nlp:seq2seq",
+  "subject": "nlp",
+  "title": "Seq2Seq",
+  "notions": 1
+ },
+ {
+  "id": "nlp:attention",
+  "subject": "nlp",
+  "title": "Attention",
+  "notions": 3
+ },
+ {
+  "id": "nlp:tokenisation_avancee",
+  "subject": "nlp",
+  "title": "Tokenisation avancée",
+  "notions": 3
+ },
+ {
+  "id": "nlp:transformers",
+  "subject": "nlp",
+  "title": "Transformers",
+  "notions": 2
+ },
+ {
+  "id": "nlp:modeles_contextualises",
+  "subject": "nlp",
+  "title": "Modèles contextualisés",
+  "notions": 3
+ },
+ {
+  "id": "nlp:sentence_embeddings",
+  "subject": "nlp",
+  "title": "Sentence Embeddings",
+  "notions": 4
+ },
+ {
+  "id": "nlp:classification_textuelle",
+  "subject": "nlp",
+  "title": "Classification textuelle",
+  "notions": 1
+ },
+ {
+  "id": "nlp:extraction_d_information",
+  "subject": "nlp",
+  "title": "Extraction d'information",
+  "notions": 2
+ },
+ {
+  "id": "nlp:analyse_textuelle",
+  "subject": "nlp",
+  "title": "Analyse textuelle",
+  "notions": 2
+ },
+ {
+  "id": "nlp:generation_linguistique",
+  "subject": "nlp",
+  "title": "Génération linguistique",
+  "notions": 3
+ },
+ {
+  "id": "nlp:evaluation",
+  "subject": "nlp",
+  "title": "Évaluation",
+  "notions": 4
+ },
+ {
+  "id": "nlp:bibliotheques",
+  "subject": "nlp",
+  "title": "Bibliothèques",
+  "notions": 4
+ },
+ {
+  "id": "genai_text:transformers",
+  "subject": "genai_text",
+  "title": "Transformers",
+  "notions": 3
+ },
+ {
+  "id": "genai_text:attention",
+  "subject": "genai_text",
+  "title": "Attention",
+  "notions": 4
+ },
+ {
+  "id": "genai_text:position",
+  "subject": "genai_text",
+  "title": "Position",
+  "notions": 2
+ },
+ {
+  "id": "genai_text:llm",
+  "subject": "genai_text",
+  "title": "LLM",
+  "notions": 4
+ },
+ {
+  "id": "genai_text:entrainement",
+  "subject": "genai_text",
+  "title": "Entraînement",
+  "notions": 2
+ },
+ {
+  "id": "genai_text:fine_tuning",
+  "subject": "genai_text",
+  "title": "Fine-tuning",
+  "notions": 3
+ },
+ {
+  "id": "genai_text:peft",
+  "subject": "genai_text",
+  "title": "PEFT",
+  "notions": 3
+ },
+ {
+  "id": "genai_text:alignement",
+  "subject": "genai_text",
+  "title": "Alignement",
+  "notions": 2
+ },
+ {
+  "id": "genai_text:prompt_engineering",
+  "subject": "genai_text",
+  "title": "Prompt Engineering",
+  "notions": 3
+ },
+ {
+  "id": "genai_text:generation",
+  "subject": "genai_text",
+  "title": "Génération",
+  "notions": 4
+ },
+ {
+  "id": "genai_text:rag",
+  "subject": "genai_text",
+  "title": "RAG",
+  "notions": 3
+ },
+ {
+  "id": "genai_text:chunking",
+  "subject": "genai_text",
+  "title": "Chunking",
+  "notions": 7
+ },
+ {
+  "id": "genai_text:embeddings",
+  "subject": "genai_text",
+  "title": "Embeddings",
+  "notions": 3
+ },
+ {
+  "id": "genai_text:modeles_d_embedding",
+  "subject": "genai_text",
+  "title": "Modèles d'embedding",
+  "notions": 4
+ },
+ {
+  "id": "genai_text:bases_vectorielles",
+  "subject": "genai_text",
+  "title": "Bases vectorielles",
+  "notions": 4
+ },
+ {
+  "id": "genai_text:indexation",
+  "subject": "genai_text",
+  "title": "Indexation",
+  "notions": 3
+ },
+ {
+  "id": "genai_text:retrieval",
+  "subject": "genai_text",
+  "title": "Retrieval",
+  "notions": 4
+ },
+ {
+  "id": "genai_text:hybrid_retrieval",
+  "subject": "genai_text",
+  "title": "Hybrid Retrieval",
+  "notions": 2
+ },
+ {
+  "id": "genai_text:reranking",
+  "subject": "genai_text",
+  "title": "Reranking",
+  "notions": 3
+ },
+ {
+  "id": "genai_text:cag",
+  "subject": "genai_text",
+  "title": "CAG",
+  "notions": 3
+ },
+ {
+  "id": "genai_text:graphrag",
+  "subject": "genai_text",
+  "title": "GraphRAG",
+  "notions": 2
+ },
+ {
+  "id": "genai_text:agentic_rag",
+  "subject": "genai_text",
+  "title": "Agentic RAG",
+  "notions": 3
+ },
+ {
+  "id": "genai_text:optimisation",
+  "subject": "genai_text",
+  "title": "Optimisation",
+  "notions": 2
+ },
+ {
+  "id": "genai_text:evaluation",
+  "subject": "genai_text",
+  "title": "Évaluation",
+  "notions": 3
+ },
+ {
+  "id": "genai_text:securite",
+  "subject": "genai_text",
+  "title": "Sécurité",
+  "notions": 3
+ },
+ {
+  "id": "genai_text:deploiement",
+  "subject": "genai_text",
+  "title": "Déploiement",
+  "notions": 3
+ },
+ {
+  "id": "python:fondamentaux",
+  "subject": "python",
+  "title": "Fondamentaux",
+  "notions": 3
+ },
+ {
+  "id": "python:structures_de_donnees",
+  "subject": "python",
+  "title": "Structures de données",
+  "notions": 4
+ },
+ {
+  "id": "python:controle",
+  "subject": "python",
+  "title": "Contrôle",
+  "notions": 3
+ },
+ {
+  "id": "python:fonctions",
+  "subject": "python",
+  "title": "Fonctions",
+  "notions": 4
+ },
+ {
+  "id": "python:programmation_fonctionnelle",
+  "subject": "python",
+  "title": "Programmation fonctionnelle",
+  "notions": 3
+ },
+ {
+  "id": "python:recursivite",
+  "subject": "python",
+  "title": "Récursivité",
+  "notions": 2
+ },
+ {
+  "id": "python:poo",
+  "subject": "python",
+  "title": "POO",
+  "notions": 3
+ },
+ {
+  "id": "python:poo_avancee",
+  "subject": "python",
+  "title": "POO avancée",
+  "notions": 4
+ },
+ {
+  "id": "python:programmation_avancee",
+  "subject": "python",
+  "title": "Programmation avancée",
+  "notions": 3
+ },
+ {
+  "id": "python:exceptions",
+  "subject": "python",
+  "title": "Exceptions",
+  "notions": 4
+ },
+ {
+  "id": "python:fichiers",
+  "subject": "python",
+  "title": "Fichiers",
+  "notions": 4
+ },
+ {
+  "id": "python:modules",
+  "subject": "python",
+  "title": "Modules",
+  "notions": 3
+ },
+ {
+  "id": "python:programmation_asynchrone",
+  "subject": "python",
+  "title": "Programmation asynchrone",
+  "notions": 3
+ },
+ {
+  "id": "python:parallelisme",
+  "subject": "python",
+  "title": "Parallélisme",
+  "notions": 2
+ },
+ {
+  "id": "python:manipulation_des_donnees",
+  "subject": "python",
+  "title": "Manipulation des données",
+  "notions": 2
+ },
+ {
+  "id": "python:api",
+  "subject": "python",
+  "title": "API",
+  "notions": 3
+ },
+ {
+  "id": "python:validation",
+  "subject": "python",
+  "title": "Validation",
+  "notions": 2
+ },
+ {
+  "id": "python:tests",
+  "subject": "python",
+  "title": "Tests",
+  "notions": 2
+ },
+ {
+  "id": "python:bonnes_pratiques",
+  "subject": "python",
+  "title": "Bonnes pratiques",
+  "notions": 3
+ }
+]

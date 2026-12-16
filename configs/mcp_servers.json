@@ -1,0 +1,269 @@
+{
+  "quota": {
+    "per_server": 4,
+    "total": 10
+  },
+  "servers": {
+    "f1bis": {
+      "command": "python",
+      "args": [
+        "mcp_server.py"
+      ],
+      "enabled": true,
+      "trust": "trusted",
+      "timeout": 60,
+      "allow_tools": [
+        "search_knowledge",
+        "search_course",
+        "search_complements",
+        "find_prerequisites",
+        "find_related_concepts",
+        "get_mastery_level",
+        "recommend_learning_path",
+        "check_math"
+      ],
+      "max_output_chars": 200000,
+      "max_calls": 8
+    },
+    "arxiv": {
+      "command": "uvx",
+      "args": [
+        "arxiv-mcp-server"
+      ],
+      "enabled": true,
+      "trust": "untrusted",
+      "timeout": 60,
+      "allow_tools": [
+        "search_papers",
+        "get_abstract"
+      ],
+      "max_output_chars": 3500,
+      "max_calls": 3
+    },
+    "fetch": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-fetch"
+      ],
+      "enabled": true,
+      "trust": "untrusted",
+      "timeout": 60,
+      "allow_tools": [
+        "fetch"
+      ],
+      "max_output_chars": 4000,
+      "max_calls": 2,
+      "allowed_domains": [
+        "arxiv.org",
+        "docs.python.org",
+        "scikit-learn.org",
+        "huggingface.co",
+        "docs.langchain.com",
+        "modelcontextprotocol.io",
+        "py.sdk.modelcontextprotocol.io",
+        "xgboost.readthedocs.io",
+        "lightgbm.readthedocs.io",
+        "d2l.ai",
+        "web.stanford.edu",
+        "developers.google.com",
+        "qdrant.tech",
+        "spark.apache.org",
+        "wikipedia.org"
+      ]
+    },
+    "wikipedia": {
+      "command": "uvx",
+      "args": [
+        "wikipedia-mcp",
+        "--language",
+        "fr"
+      ],
+      "enabled": true,
+      "trust": "untrusted",
+      "timeout": 60,
+      "allow_tools": [
+        "search_wikipedia",
+        "get_summary",
+        "get_sections",
+        "summarize_article_section"
+      ],
+      "max_output_chars": 3000,
+      "max_calls": 3
+    },
+    "duckduckgo": {
+      "command": "uvx",
+      "args": [
+        "--with",
+        "duckduckgo-mcp-server[browser]",
+        "duckduckgo-mcp-server",
+        "--search-backend",
+        "auto"
+      ],
+      "enabled": true,
+      "trust": "untrusted",
+      "timeout": 60,
+      "allow_tools": [
+        "search"
+      ],
+      "max_output_chars": 3500,
+      "max_calls": 2
+    },
+    "brave": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@brave/brave-search-mcp-server"
+      ],
+      "enabled": true,
+      "trust": "untrusted",
+      "timeout": 60,
+      "env": {
+        "BRAVE_API_KEY": "${BRAVE_API_KEY}"
+      },
+      "allow_tools": [
+        "brave_web_search"
+      ],
+      "max_output_chars": 3500,
+      "max_calls": 2
+    },
+    "context7": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@upstash/context7-mcp"
+      ],
+      "enabled": true,
+      "trust": "untrusted",
+      "timeout": 60,
+      "allow_tools": [
+        "resolve-library-id",
+        "query-docs"
+      ],
+      "max_output_chars": 4000,
+      "max_calls": 3
+    },
+    "github": {
+      "url": "https://api.githubcopilot.com/mcp/",
+      "enabled": true,
+      "trust": "untrusted",
+      "timeout": 60,
+      "headers": {
+        "Authorization": "Bearer ${GITHUB_TOKEN}",
+        "X-MCP-Tools": "search_repositories,search_code,get_file_contents"
+      },
+      "allow_tools": [
+        "search_repositories",
+        "search_code",
+        "get_file_contents"
+      ],
+      "max_output_chars": 3500,
+      "max_calls": 2
+    }
+  },
+  "capabilities": {
+    "paper_search": {
+      "server": "arxiv",
+      "tool": "search_papers",
+      "args": {
+        "query": "{query}",
+        "max_results": 3
+      }
+    },
+    "doc_fetch": {
+      "server": "fetch",
+      "tool": "fetch",
+      "args": {
+        "url": "{url}",
+        "max_length": 4000
+      }
+    },
+    "wiki_search": {
+      "server": "wikipedia",
+      "tool": "search_wikipedia",
+      "args": {
+        "query": "{query}",
+        "limit": 3
+      }
+    },
+    "wiki_summary": {
+      "server": "wikipedia",
+      "tool": "get_summary",
+      "args": {
+        "title": "{title}"
+      }
+    },
+    "web_search": [
+      {
+        "server": "brave",
+        "tool": "brave_web_search",
+        "args": {
+          "query": "{query}",
+          "count": 4
+        }
+      },
+      {
+        "server": "duckduckgo",
+        "tool": "search",
+        "args": {
+          "query": "{query}",
+          "max_results": 4
+        }
+      }
+    ],
+    "library_resolve": {
+      "server": "context7",
+      "tool": "resolve-library-id",
+      "args": {
+        "libraryName": "{name}",
+        "query": "{query}"
+      }
+    },
+    "library_docs": {
+      "server": "context7",
+      "tool": "query-docs",
+      "args": {
+        "libraryId": "{library_id}",
+        "query": "{query}"
+      }
+    },
+    "github_search_repos": {
+      "server": "github",
+      "tool": "search_repositories",
+      "args": {
+        "query": "{query}"
+      }
+    },
+    "github_get_file": {
+      "server": "github",
+      "tool": "get_file_contents",
+      "args": {
+        "owner": "{owner}",
+        "repo": "{repo}",
+        "path": "{path}"
+      }
+    },
+    "paper_abstract": [
+      {
+        "server": "arxiv",
+        "tool": "get_abstract",
+        "args": {
+          "paper_id": "{paper_id}"
+        }
+      },
+      {
+        "server": "arxiv",
+        "tool": "get_abstract",
+        "args": {
+          "arxiv_id": "{paper_id}"
+        }
+      },
+      {
+        "server": "arxiv",
+        "tool": "get_abstract",
+        "args": {
+          "id": "{paper_id}"
+        }
+      }
+    ]
+  }
+}

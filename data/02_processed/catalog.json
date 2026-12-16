@@ -1,0 +1,3105 @@
+{
+  "subjects": [
+    {
+      "id": "ml",
+      "name": "Machine Learning"
+    },
+    {
+      "id": "genai",
+      "name": "IA générative"
+    },
+    {
+      "id": "agentic",
+      "name": "Agentic AI"
+    },
+    {
+      "id": "nlp",
+      "name": "NLP"
+    },
+    {
+      "id": "genai_text",
+      "name": "IA générative textuelle"
+    },
+    {
+      "id": "python",
+      "name": "Python"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "gradient_descent",
+      "subject": "ml",
+      "chapter": "Optimisation",
+      "title": "Descente de gradient (GD, SGD)",
+      "keywords": "gradient descent SGD mini-batch momentum Adam pas d'apprentissage learning rate optimisation coût",
+      "prerequisites": [],
+      "related": [
+        "regularization",
+        "svm"
+      ],
+      "sources": [
+        "google_mlcc",
+        "d2l"
+      ],
+      "subject_name": "Machine Learning"
+    },
+    {
+      "id": "regularization",
+      "subject": "ml",
+      "chapter": "Modèles linéaires",
+      "title": "Régularisation Ridge et Lasso",
+      "keywords": "ridge lasso régularisation L1 L2 elasticnet surapprentissage overfitting pénalité coefficients",
+      "prerequisites": [
+        "gradient_descent"
+      ],
+      "related": [
+        "svm",
+        "random_forest"
+      ],
+      "sources": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "subject_name": "Machine Learning"
+    },
+    {
+      "id": "svm",
+      "subject": "ml",
+      "chapter": "Classification",
+      "title": "Machines à vecteurs de support (SVM)",
+      "keywords": "svm support vector machine marge noyau kernel rbf hyperplan vecteurs de support classification",
+      "prerequisites": [
+        "regularization"
+      ],
+      "related": [
+        "pca"
+      ],
+      "sources": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "subject_name": "Machine Learning"
+    },
+    {
+      "id": "random_forest",
+      "subject": "ml",
+      "chapter": "Ensemble Learning",
+      "title": "Forêts aléatoires et bagging",
+      "keywords": "random forest forêt aléatoire bagging bootstrap arbres de décision out-of-bag importance variables variance",
+      "prerequisites": [],
+      "related": [
+        "roc_auc"
+      ],
+      "sources": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "subject_name": "Machine Learning"
+    },
+    {
+      "id": "pca",
+      "subject": "ml",
+      "chapter": "Réduction de dimension",
+      "title": "Analyse en composantes principales (PCA)",
+      "keywords": "pca acp composantes principales variance expliquée svd valeurs propres réduction de dimension covariance",
+      "prerequisites": [],
+      "related": [
+        "autoencoder"
+      ],
+      "sources": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "subject_name": "Machine Learning"
+    },
+    {
+      "id": "roc_auc",
+      "subject": "ml",
+      "chapter": "Évaluation",
+      "title": "Évaluation : F1, ROC-AUC et validation croisée",
+      "keywords": "roc auc f1 précision rappel validation croisée cross-validation seuil classes déséquilibrées fuite de données",
+      "prerequisites": [],
+      "related": [
+        "random_forest"
+      ],
+      "sources": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "subject_name": "Machine Learning"
+    },
+    {
+      "id": "autoencoder",
+      "subject": "genai",
+      "chapter": "Autoencodeurs",
+      "title": "Autoencodeurs (AE, CAE)",
+      "keywords": "autoencodeur autoencoder espace latent reconstruction encodeur décodeur convolutif débruitant",
+      "prerequisites": [
+        "pca",
+        "gradient_descent"
+      ],
+      "related": [
+        "vae"
+      ],
+      "sources": [
+        "d2l"
+      ],
+      "subject_name": "IA générative"
+    },
+    {
+      "id": "vae",
+      "subject": "genai",
+      "chapter": "VAE",
+      "title": "Autoencodeur variationnel (VAE, CVAE) et ELBO",
+      "keywords": "vae variational autoencoder elbo divergence kl reparamétrisation espace latent cvae génération conditionnelle",
+      "prerequisites": [
+        "autoencoder"
+      ],
+      "related": [
+        "gan",
+        "diffusion"
+      ],
+      "sources": [
+        "d2l",
+        "arxiv_vae"
+      ],
+      "subject_name": "IA générative"
+    },
+    {
+      "id": "gan",
+      "subject": "genai",
+      "chapter": "GAN",
+      "title": "Réseaux antagonistes génératifs (GAN, DCGAN, CGAN)",
+      "keywords": "gan generative adversarial générateur discriminateur minimax mode collapse dcgan cgan jensen-shannon",
+      "prerequisites": [
+        "gradient_descent"
+      ],
+      "related": [
+        "wgan",
+        "vae"
+      ],
+      "sources": [
+        "d2l",
+        "arxiv_gan"
+      ],
+      "subject_name": "IA générative"
+    },
+    {
+      "id": "wgan",
+      "subject": "genai",
+      "chapter": "Variantes GAN",
+      "title": "Wasserstein GAN (WGAN, WGAN-GP)",
+      "keywords": "wgan wasserstein earth mover lipschitz gradient penalty critique clipping",
+      "prerequisites": [
+        "gan"
+      ],
+      "related": [
+        "fid"
+      ],
+      "sources": [
+        "arxiv_wgan",
+        "arxiv_wgangp"
+      ],
+      "subject_name": "IA générative"
+    },
+    {
+      "id": "diffusion",
+      "subject": "genai",
+      "chapter": "Diffusion",
+      "title": "Modèles de diffusion (DDPM)",
+      "keywords": "diffusion ddpm ddim débruitage forward process reverse process bruit u-net score latent",
+      "prerequisites": [
+        "vae"
+      ],
+      "related": [
+        "fid",
+        "gan"
+      ],
+      "sources": [
+        "d2l",
+        "arxiv_ddpm"
+      ],
+      "subject_name": "IA générative"
+    },
+    {
+      "id": "fid",
+      "subject": "genai",
+      "chapter": "Évaluation",
+      "title": "Évaluation générative : FID et diversité",
+      "keywords": "fid frechet inception distance diversité qualité génération précision rappel inception",
+      "prerequisites": [],
+      "related": [
+        "gan",
+        "diffusion"
+      ],
+      "sources": [
+        "d2l"
+      ],
+      "subject_name": "IA générative"
+    },
+    {
+      "id": "react",
+      "subject": "agentic",
+      "chapter": "Architectures",
+      "title": "Architecture ReAct, Plan-and-Execute, Reflection",
+      "keywords": "react agent raisonnement action observation thought plan-and-execute reflection boucle agent",
+      "prerequisites": [],
+      "related": [
+        "tool_calling",
+        "langgraph"
+      ],
+      "sources": [
+        "hf_agents",
+        "arxiv_react"
+      ],
+      "subject_name": "Agentic AI"
+    },
+    {
+      "id": "tool_calling",
+      "subject": "agentic",
+      "chapter": "Tool Calling",
+      "title": "Appel d'outils (tool calling) et validation",
+      "keywords": "tool calling function calling outils arguments schéma json validation pydantic sorties structurées",
+      "prerequisites": [],
+      "related": [
+        "mcp",
+        "react"
+      ],
+      "sources": [
+        "hf_agents",
+        "langchain"
+      ],
+      "subject_name": "Agentic AI"
+    },
+    {
+      "id": "langgraph",
+      "subject": "agentic",
+      "chapter": "Orchestration",
+      "title": "Orchestration avec LangGraph",
+      "keywords": "langgraph langchain graphe d'états noeuds arêtes checkpointer orchestration multi-agents supervisor routage",
+      "prerequisites": [
+        "react"
+      ],
+      "related": [
+        "agent_memory",
+        "agentic_rag"
+      ],
+      "sources": [
+        "langchain"
+      ],
+      "subject_name": "Agentic AI"
+    },
+    {
+      "id": "mcp",
+      "subject": "agentic",
+      "chapter": "MCP",
+      "title": "Model Context Protocol (MCP)",
+      "keywords": "mcp model context protocol host client server tools resources prompts json-rpc stdio inspector",
+      "prerequisites": [
+        "tool_calling"
+      ],
+      "related": [
+        "langgraph"
+      ],
+      "sources": [
+        "mcp_sdk"
+      ],
+      "subject_name": "Agentic AI"
+    },
+    {
+      "id": "agent_memory",
+      "subject": "agentic",
+      "chapter": "Mémoire",
+      "title": "Mémoire des agents (court terme, long terme)",
+      "keywords": "mémoire agent court terme long terme contexte résumé checkpointer store externe fenêtre de contexte",
+      "prerequisites": [],
+      "related": [
+        "langgraph",
+        "rag"
+      ],
+      "sources": [
+        "langchain",
+        "hf_agents"
+      ],
+      "subject_name": "Agentic AI"
+    },
+    {
+      "id": "agentic_rag",
+      "subject": "agentic",
+      "chapter": "Agentic RAG",
+      "title": "RAG agentique (recherche dynamique, planification)",
+      "keywords": "agentic rag recherche dynamique planification reformulation requête routage évaluation task success rate tool accuracy",
+      "prerequisites": [
+        "rag",
+        "react"
+      ],
+      "related": [
+        "rrf"
+      ],
+      "sources": [
+        "hf_agents",
+        "langchain"
+      ],
+      "subject_name": "Agentic AI"
+    },
+    {
+      "id": "tfidf",
+      "subject": "nlp",
+      "chapter": "Représentation statistique",
+      "title": "TF-IDF, n-grammes et similarité cosinus",
+      "keywords": "tf-idf tfidf bag of words bow n-grammes cosinus similarité idf pondération recherche",
+      "prerequisites": [],
+      "related": [
+        "word2vec",
+        "rrf"
+      ],
+      "sources": [
+        "cs224n",
+        "sklearn"
+      ],
+      "subject_name": "NLP"
+    },
+    {
+      "id": "word2vec",
+      "subject": "nlp",
+      "chapter": "Word Embeddings",
+      "title": "Word2Vec, GloVe et FastText",
+      "keywords": "word2vec cbow skip-gram glove fasttext embeddings négative sampling plongements lexicaux hypothèse distributionnelle",
+      "prerequisites": [
+        "tfidf"
+      ],
+      "related": [
+        "lstm",
+        "bert"
+      ],
+      "sources": [
+        "cs224n",
+        "arxiv_w2v"
+      ],
+      "subject_name": "NLP"
+    },
+    {
+      "id": "lstm",
+      "subject": "nlp",
+      "chapter": "Modèles séquentiels",
+      "title": "RNN, LSTM et GRU",
+      "keywords": "rnn lstm gru récurrent séquence portes oubli gradient disparition mémoire cellule",
+      "prerequisites": [
+        "gradient_descent",
+        "word2vec"
+      ],
+      "related": [
+        "self_attention"
+      ],
+      "sources": [
+        "cs224n",
+        "d2l"
+      ],
+      "subject_name": "NLP"
+    },
+    {
+      "id": "self_attention",
+      "subject": "nlp",
+      "chapter": "Attention",
+      "title": "Self-Attention et Multi-Head Attention",
+      "keywords": "self-attention attention multi-head multi-tête query key value q k v softmax produit scalaire positions masque causal",
+      "prerequisites": [
+        "word2vec"
+      ],
+      "related": [
+        "transformer",
+        "bert",
+        "lstm"
+      ],
+      "sources": [
+        "cs224n",
+        "arxiv_attention"
+      ],
+      "subject_name": "NLP"
+    },
+    {
+      "id": "bert",
+      "subject": "nlp",
+      "chapter": "Modèles contextualisés",
+      "title": "BERT, RoBERTa et CamemBERT",
+      "keywords": "bert roberta camembert encodeur bidirectionnel masked language model mlm fine-tuning ner classification",
+      "prerequisites": [
+        "self_attention"
+      ],
+      "related": [
+        "transformer",
+        "bleu_rouge"
+      ],
+      "sources": [
+        "cs224n",
+        "arxiv_bert",
+        "hf_llm"
+      ],
+      "subject_name": "NLP"
+    },
+    {
+      "id": "bleu_rouge",
+      "subject": "nlp",
+      "chapter": "Évaluation",
+      "title": "Évaluation NLP : BLEU, ROUGE, BERTScore",
+      "keywords": "bleu rouge bertscore évaluation résumé traduction n-grammes précision rappel métrique",
+      "prerequisites": [],
+      "related": [
+        "bert"
+      ],
+      "sources": [
+        "cs224n"
+      ],
+      "subject_name": "NLP"
+    },
+    {
+      "id": "transformer",
+      "subject": "genai_text",
+      "chapter": "Transformers",
+      "title": "Architecture Transformer et LLM",
+      "keywords": "transformer encodeur décodeur llm gpt llama qwen mistral kv cache rope gqa pretraining sft rlhf dpo",
+      "prerequisites": [
+        "self_attention"
+      ],
+      "related": [
+        "lora",
+        "sampling"
+      ],
+      "sources": [
+        "hf_llm",
+        "arxiv_attention"
+      ],
+      "subject_name": "IA générative textuelle"
+    },
+    {
+      "id": "lora",
+      "subject": "genai_text",
+      "chapter": "Fine-tuning",
+      "title": "Fine-tuning efficace : LoRA, QLoRA, PEFT",
+      "keywords": "lora qlora peft fine-tuning adaptateurs rang faible quantification 4 bits paramètres entraînables",
+      "prerequisites": [
+        "transformer"
+      ],
+      "related": [
+        "gradient_descent"
+      ],
+      "sources": [
+        "hf_llm",
+        "arxiv_lora",
+        "arxiv_qlora"
+      ],
+      "subject_name": "IA générative textuelle"
+    },
+    {
+      "id": "rag",
+      "subject": "genai_text",
+      "chapter": "RAG",
+      "title": "RAG : chunking, embeddings et génération ancrée",
+      "keywords": "rag retrieval augmented generation chunking récursif sémantique hiérarchique embeddings dense sparse hallucination ragas fidélité",
+      "prerequisites": [
+        "tfidf"
+      ],
+      "related": [
+        "rrf",
+        "hnsw",
+        "agentic_rag"
+      ],
+      "sources": [
+        "hf_llm",
+        "arxiv_rag",
+        "bge_m3"
+      ],
+      "subject_name": "IA générative textuelle"
+    },
+    {
+      "id": "rrf",
+      "subject": "genai_text",
+      "chapter": "Retrieval",
+      "title": "Recherche hybride, RRF et reranking",
+      "keywords": "rrf reciprocal rank fusion bm25 recherche hybride dense sparse reranking cross-encoder bi-encoder bge-m3 reranker",
+      "prerequisites": [
+        "tfidf",
+        "word2vec"
+      ],
+      "related": [
+        "rag",
+        "hnsw"
+      ],
+      "sources": [
+        "bge_m3",
+        "bge_reranker"
+      ],
+      "subject_name": "IA générative textuelle"
+    },
+    {
+      "id": "hnsw",
+      "subject": "genai_text",
+      "chapter": "Indexation",
+      "title": "Indexation vectorielle : HNSW et Qdrant",
+      "keywords": "hnsw qdrant index vectoriel plus proches voisins approchés graphe ef m distance cosinus base vectorielle",
+      "prerequisites": [],
+      "related": [
+        "rag",
+        "rrf"
+      ],
+      "sources": [
+        "arxiv_hnsw",
+        "bge_m3"
+      ],
+      "subject_name": "IA générative textuelle"
+    },
+    {
+      "id": "sampling",
+      "subject": "genai_text",
+      "chapter": "Génération",
+      "title": "Génération : température, Top-K, Top-P",
+      "keywords": "température temperature top-k top-p nucleus sampling décodage glouton beam search logits softmax",
+      "prerequisites": [
+        "transformer"
+      ],
+      "related": [],
+      "sources": [
+        "hf_llm"
+      ],
+      "subject_name": "IA générative textuelle"
+    },
+    {
+      "id": "decorators",
+      "subject": "python",
+      "chapter": "Programmation avancée",
+      "title": "Décorateurs",
+      "keywords": "décorateur decorator functools wraps fermeture closure fonction de première classe",
+      "prerequisites": [],
+      "related": [
+        "generators"
+      ],
+      "sources": [
+        "python_tuto"
+      ],
+      "subject_name": "Python"
+    },
+    {
+      "id": "generators",
+      "subject": "python",
+      "chapter": "Programmation avancée",
+      "title": "Générateurs et itérateurs",
+      "keywords": "générateur generator yield itérateur iterator next stopiteration yield from paresseux expression génératrice",
+      "prerequisites": [],
+      "related": [
+        "asyncio"
+      ],
+      "sources": [
+        "python_tuto"
+      ],
+      "subject_name": "Python"
+    },
+    {
+      "id": "context_managers",
+      "subject": "python",
+      "chapter": "Fichiers",
+      "title": "Gestionnaires de contexte (with)",
+      "keywords": "context manager with enter exit contextlib contextmanager ressource fichier exception",
+      "prerequisites": [
+        "decorators"
+      ],
+      "related": [],
+      "sources": [
+        "python_tuto"
+      ],
+      "subject_name": "Python"
+    },
+    {
+      "id": "asyncio",
+      "subject": "python",
+      "chapter": "Asynchrone",
+      "title": "Programmation asynchrone : async, await, asyncio",
+      "keywords": "asyncio async await coroutine boucle d'événements concurrence gather taskgroup gil entrées sorties",
+      "prerequisites": [
+        "generators"
+      ],
+      "related": [],
+      "sources": [
+        "python_tuto"
+      ],
+      "subject_name": "Python"
+    },
+    {
+      "id": "pytest",
+      "subject": "python",
+      "chapter": "Tests",
+      "title": "Tests unitaires avec pytest",
+      "keywords": "pytest test unitaire fixture parametrize raises monkeypatch mock assert couverture arrange act assert",
+      "prerequisites": [
+        "decorators"
+      ],
+      "related": [],
+      "sources": [
+        "python_tuto"
+      ],
+      "subject_name": "Python"
+    },
+    {
+      "id": "logistic_regression",
+      "subject": "ml",
+      "chapter": "Modèles linéaires",
+      "title": "Régression logistique",
+      "keywords": "régression logistique logistic regression sigmoïde entropie croisée maximum de vraisemblance log-odds rapport de cotes classification binaire softmax",
+      "prerequisites": [
+        "gradient_descent",
+        "regularization"
+      ],
+      "related": [
+        "roc_auc",
+        "svm"
+      ],
+      "sources": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "subject_name": "Machine Learning"
+    },
+    {
+      "id": "xgboost",
+      "subject": "ml",
+      "chapter": "Ensemble Learning",
+      "title": "Gradient Boosting et XGBoost",
+      "keywords": "xgboost gradient boosting lightgbm catboost arbres hessien taylor second ordre régularisation boosting histogramme early stopping",
+      "prerequisites": [
+        "random_forest",
+        "gradient_descent",
+        "regularization"
+      ],
+      "related": [
+        "random_forest",
+        "roc_auc",
+        "regularization"
+      ],
+      "sources": [
+        "arxiv_xgboost",
+        "xgboost_docs",
+        "lightgbm_docs",
+        "sklearn"
+      ],
+      "subject_name": "Machine Learning"
+    },
+    {
+      "id": "clustering",
+      "subject": "ml",
+      "chapter": "Non supervisé",
+      "title": "Clustering : K-means, DBSCAN, hiérarchique",
+      "keywords": "clustering k-means kmeans dbscan clustering hiérarchique silhouette inertie non supervisé densité dendrogramme ward",
+      "prerequisites": [],
+      "related": [
+        "pca",
+        "als"
+      ],
+      "sources": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "subject_name": "Machine Learning"
+    },
+    {
+      "id": "als",
+      "subject": "ml",
+      "chapter": "Systèmes de recommandation",
+      "title": "Factorisation matricielle et ALS",
+      "keywords": "als alternating least squares factorisation matricielle recommandation filtrage collaboratif svd retours implicites démarrage à froid",
+      "prerequisites": [
+        "pca",
+        "regularization"
+      ],
+      "related": [
+        "pca",
+        "clustering"
+      ],
+      "sources": [
+        "spark_cf",
+        "google_mlcc"
+      ],
+      "subject_name": "Machine Learning"
+    },
+    {
+      "id": "tokenization",
+      "subject": "nlp",
+      "chapter": "Prétraitement",
+      "title": "Tokenisation (BPE, WordPiece), stemming et lemmatisation",
+      "keywords": "tokenisation tokenization bpe byte pair encoding wordpiece unigram sous-mots stemming lemmatisation vocabulaire tokenizer",
+      "prerequisites": [],
+      "related": [
+        "word2vec",
+        "bert"
+      ],
+      "sources": [
+        "cs224n",
+        "hf_llm",
+        "arxiv_bpe"
+      ],
+      "subject_name": "NLP"
+    },
+    {
+      "id": "cag",
+      "subject": "genai_text",
+      "chapter": "CAG",
+      "title": "CAG et KV Cache",
+      "keywords": "cag cache augmented generation kv cache prefix caching contexte long mémoire gpu vllm clés valeurs",
+      "prerequisites": [
+        "transformer",
+        "rag"
+      ],
+      "related": [
+        "rag",
+        "transformer"
+      ],
+      "sources": [
+        "hf_llm",
+        "arxiv_cag"
+      ],
+      "subject_name": "IA générative textuelle"
+    },
+    {
+      "id": "agent_middleware",
+      "subject": "agentic",
+      "chapter": "Middleware",
+      "title": "Middleware et garde-fous d'agents",
+      "keywords": "middleware guardrails garde-fous agent sécurité monitoring contrôle des appels human-in-the-loop quotas injection de prompt",
+      "prerequisites": [
+        "tool_calling",
+        "langgraph"
+      ],
+      "related": [
+        "mcp",
+        "agent_memory"
+      ],
+      "sources": [
+        "langchain",
+        "hf_agents"
+      ],
+      "subject_name": "Agentic AI"
+    },
+    {
+      "id": "oop",
+      "subject": "python",
+      "chapter": "POO",
+      "title": "Programmation orientée objet : classes, héritage, polymorphisme",
+      "keywords": "poo oop classe héritage polymorphisme encapsulation mro super dataclass abc classe abstraite property duck typing",
+      "prerequisites": [],
+      "related": [
+        "decorators",
+        "pytest"
+      ],
+      "sources": [
+        "python_tuto"
+      ],
+      "subject_name": "Python"
+    }
+  ],
+  "fiches": [
+    {
+      "id": "gradient_descent:theoretical",
+      "concept_id": "gradient_descent",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Optimisation",
+      "title": "Descente de gradient (GD, SGD) - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "La descente de gradient minimise une fonction de coût différentiable J(θ) en déplaçant les paramètres dans la direction opposée au gradient : θ ← θ − η ∇J(θ), où η est le pas d'apprentissage. Pour une fonction convexe et L-lisse, un pas η ≤ 1/L garantit la décroissance de J et une convergence en O(1/k) ; si J est fortement convexe, la convergence est linéaire. Un pas trop grand fait diverger l'algorithme, un pas trop petit le rend très lent.",
+      "keywords": "gradient descent SGD mini-batch momentum Adam pas d'apprentissage learning rate optimisation coût",
+      "source_ids": [
+        "google_mlcc",
+        "d2l"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "gradient_descent:technical",
+      "concept_id": "gradient_descent",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Optimisation",
+      "title": "Descente de gradient (GD, SGD) - Technique",
+      "dimension": "technical",
+      "text": "Variantes : batch (gradient sur tout le jeu de données), SGD (un exemple à la fois) et mini-batch (compromis, standard en pratique). Le momentum accumule une moyenne mobile des gradients pour amortir les oscillations ; Adam combine momentum et normalisation par la moyenne mobile des carrés des gradients. Un planificateur de pas (learning-rate schedule) réduit η au cours de l'entraînement.",
+      "keywords": "gradient descent SGD mini-batch momentum Adam pas d'apprentissage learning rate optimisation coût",
+      "source_ids": [
+        "google_mlcc",
+        "d2l"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "gradient_descent:practical",
+      "concept_id": "gradient_descent",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Optimisation",
+      "title": "Descente de gradient (GD, SGD) - Pratique (code)",
+      "dimension": "practical",
+      "text": "import numpy as np\nx = np.random.randn(100)\nX = np.c_[np.ones(100), x]\ny = 3 + 2 * x + 0.1 * np.random.randn(100)\ntheta = np.zeros(2)\nfor _ in range(500):\n    grad = 2 / len(y) * X.T @ (X @ theta - y)   # gradient de l'erreur quadratique moyenne\n    theta -= 0.1 * grad\nprint(theta)  # proche de [3, 2]",
+      "keywords": "gradient descent SGD mini-batch momentum Adam pas d'apprentissage learning rate optimisation coût",
+      "source_ids": [
+        "google_mlcc",
+        "d2l"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "regularization:theoretical",
+      "concept_id": "regularization",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Modèles linéaires",
+      "title": "Régularisation Ridge et Lasso - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Ridge ajoute une pénalité λ‖w‖₂² à la perte, Lasso ajoute λ‖w‖₁. Ridge admet une solution fermée w = (XᵀX + λI)⁻¹Xᵀy et réduit les coefficients sans les annuler. Lasso produit des solutions parcimonieuses (certains coefficients exactement nuls) parce que la pénalité L1 n'est pas différentiable en zéro : il réalise donc une sélection de variables. Du point de vue bayésien, Ridge correspond à un a priori gaussien et Lasso à un a priori de Laplace sur les poids.",
+      "keywords": "ridge lasso régularisation L1 L2 elasticnet surapprentissage overfitting pénalité coefficients",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "regularization:technical",
+      "concept_id": "regularization",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Modèles linéaires",
+      "title": "Régularisation Ridge et Lasso - Technique",
+      "dimension": "technical",
+      "text": "En scikit-learn : Ridge(alpha) et Lasso(alpha), où alpha joue le rôle de λ. Il faut standardiser les variables au préalable car les pénalités dépendent de l'échelle. ElasticNet combine L1 et L2. Le choix de alpha se fait par validation croisée (RidgeCV, LassoCV). Lasso est résolu par descente de coordonnées.",
+      "keywords": "ridge lasso régularisation L1 L2 elasticnet surapprentissage overfitting pénalité coefficients",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "regularization:practical",
+      "concept_id": "regularization",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Modèles linéaires",
+      "title": "Régularisation Ridge et Lasso - Pratique (code)",
+      "dimension": "practical",
+      "text": "from sklearn.linear_model import LassoCV\nfrom sklearn.pipeline import make_pipeline\nfrom sklearn.preprocessing import StandardScaler\nmodel = make_pipeline(StandardScaler(), LassoCV(cv=5))\nmodel.fit(X_train, y_train)\nprint(model[-1].alpha_, model[-1].coef_)  # les coefficients nuls indiquent les variables écartées",
+      "keywords": "ridge lasso régularisation L1 L2 elasticnet surapprentissage overfitting pénalité coefficients",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "svm:theoretical",
+      "concept_id": "svm",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Classification",
+      "title": "Machines à vecteurs de support (SVM) - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Le SVM linéaire à marge dure cherche l'hyperplan wᵀx + b = 0 de marge maximale 2/‖w‖, c'est-à-dire qu'il minimise ½‖w‖² sous les contraintes yᵢ(wᵀxᵢ + b) ≥ 1. À marge souple, on ajoute des variables d'écart ξᵢ et un terme C·Σξᵢ : C arbitre entre une marge large et les erreurs d'entraînement. Le problème dual ne dépend que des produits scalaires xᵢᵀxⱼ, ce qui permet l'astuce du noyau.",
+      "keywords": "svm support vector machine marge noyau kernel rbf hyperplan vecteurs de support classification",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "svm:technical",
+      "concept_id": "svm",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Classification",
+      "title": "Machines à vecteurs de support (SVM) - Technique",
+      "dimension": "technical",
+      "text": "Noyaux courants : linéaire, polynomial, RBF K(x, x') = exp(−γ‖x − x'‖²). Seuls les vecteurs de support (αᵢ > 0) définissent la frontière. L'entraînement coûte entre O(n²) et O(n³) : SVC devient lent au-delà de quelques dizaines de milliers d'exemples, LinearSVC est alors une alternative. Les variables doivent être normalisées.",
+      "keywords": "svm support vector machine marge noyau kernel rbf hyperplan vecteurs de support classification",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "svm:practical",
+      "concept_id": "svm",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Classification",
+      "title": "Machines à vecteurs de support (SVM) - Pratique (code)",
+      "dimension": "practical",
+      "text": "from sklearn.svm import SVC\nfrom sklearn.pipeline import make_pipeline\nfrom sklearn.preprocessing import StandardScaler\nfrom sklearn.model_selection import GridSearchCV\npipe = make_pipeline(StandardScaler(), SVC(kernel=\"rbf\"))\ngrid = GridSearchCV(pipe, {\"svc__C\": [0.1, 1, 10], \"svc__gamma\": [\"scale\", 0.01, 0.1]}, cv=5)\ngrid.fit(X_train, y_train)\nprint(grid.best_params_)",
+      "keywords": "svm support vector machine marge noyau kernel rbf hyperplan vecteurs de support classification",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "random_forest:theoretical",
+      "concept_id": "random_forest",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Ensemble Learning",
+      "title": "Forêts aléatoires et bagging - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Une forêt aléatoire moyenne B arbres de décision entraînés sur des échantillons bootstrap (bagging), en tirant à chaque nœud un sous-ensemble aléatoire de variables candidates. La variance de la moyenne de B variables de variance σ² et de corrélation ρ vaut ρσ² + (1 − ρ)σ²/B : décorréler les arbres réduit la variance sans augmenter beaucoup le biais.",
+      "keywords": "random forest forêt aléatoire bagging bootstrap arbres de décision out-of-bag importance variables variance",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "random_forest:technical",
+      "concept_id": "random_forest",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Ensemble Learning",
+      "title": "Forêts aléatoires et bagging - Technique",
+      "dimension": "technical",
+      "text": "Hyperparamètres : n_estimators, max_features (√p par défaut en classification), max_depth, min_samples_leaf. Environ 37 % des exemples (1/e) ne figurent pas dans un échantillon bootstrap ; l'erreur out-of-bag fournit donc une estimation de généralisation sans jeu de validation. L'importance des variables se mesure par diminution d'impureté ou par permutation.",
+      "keywords": "random forest forêt aléatoire bagging bootstrap arbres de décision out-of-bag importance variables variance",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "random_forest:practical",
+      "concept_id": "random_forest",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Ensemble Learning",
+      "title": "Forêts aléatoires et bagging - Pratique (code)",
+      "dimension": "practical",
+      "text": "from sklearn.ensemble import RandomForestClassifier\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.datasets import load_breast_cancer\nX, y = load_breast_cancer(return_X_y=True)\nX_tr, X_te, y_tr, y_te = train_test_split(X, y, random_state=0)\nrf = RandomForestClassifier(n_estimators=300, oob_score=True, random_state=0).fit(X_tr, y_tr)\nprint(\"OOB :\", rf.oob_score_, \"test :\", rf.score(X_te, y_te))",
+      "keywords": "random forest forêt aléatoire bagging bootstrap arbres de décision out-of-bag importance variables variance",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "pca:theoretical",
+      "concept_id": "pca",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Réduction de dimension",
+      "title": "Analyse en composantes principales (PCA) - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "L'ACP projette les données centrées sur les directions de variance maximale. Ce sont les vecteurs propres de la matrice de covariance Σ = XᵀX/(n − 1) ; la variance expliquée par la k-ième composante est la valeur propre λₖ. Elle est équivalente à la SVD X = UΣVᵀ : les composantes principales sont les colonnes de V.",
+      "keywords": "pca acp composantes principales variance expliquée svd valeurs propres réduction de dimension covariance",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "pca:technical",
+      "concept_id": "pca",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Réduction de dimension",
+      "title": "Analyse en composantes principales (PCA) - Technique",
+      "dimension": "technical",
+      "text": "En pratique on utilise la SVD plutôt que la diagonalisation de Σ (stabilité numérique). Il faut centrer les données et, le plus souvent, standardiser les variables. On choisit k d'après le ratio cumulé de variance expliquée (par exemple 95 %). L'ACP est linéaire ; pour des structures non linéaires : Kernel PCA, t-SNE, UMAP (surtout pour la visualisation).",
+      "keywords": "pca acp composantes principales variance expliquée svd valeurs propres réduction de dimension covariance",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "pca:practical",
+      "concept_id": "pca",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Réduction de dimension",
+      "title": "Analyse en composantes principales (PCA) - Pratique (code)",
+      "dimension": "practical",
+      "text": "from sklearn.decomposition import PCA\nfrom sklearn.preprocessing import StandardScaler\nfrom sklearn.datasets import load_wine\nX, _ = load_wine(return_X_y=True)\nX = StandardScaler().fit_transform(X)\npca = PCA(n_components=0.95).fit(X)   # garde 95 % de la variance\nprint(pca.n_components_, pca.explained_variance_ratio_.cumsum())",
+      "keywords": "pca acp composantes principales variance expliquée svd valeurs propres réduction de dimension covariance",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "roc_auc:theoretical",
+      "concept_id": "roc_auc",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Évaluation",
+      "title": "Évaluation : F1, ROC-AUC et validation croisée - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Pour un classifieur à score, la courbe ROC trace le taux de vrais positifs TPR = TP/(TP + FN) en fonction du taux de faux positifs FPR = FP/(FP + TN) quand le seuil varie. L'AUC est la probabilité qu'un exemple positif tiré au hasard reçoive un score supérieur à celui d'un négatif tiré au hasard ; 0,5 correspond au hasard.",
+      "keywords": "roc auc f1 précision rappel validation croisée cross-validation seuil classes déséquilibrées fuite de données",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "roc_auc:technical",
+      "concept_id": "roc_auc",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Évaluation",
+      "title": "Évaluation : F1, ROC-AUC et validation croisée - Technique",
+      "dimension": "technical",
+      "text": "Le F1 = 2PR/(P + R) dépend du seuil de décision ; l'AUC en est indépendante. Sur des classes très déséquilibrées, la courbe précision-rappel (average precision) est plus informative que la ROC. On estime ces métriques par validation croisée stratifiée, en veillant à éviter la fuite de données : tout prétraitement doit être ajusté uniquement sur la partie entraînement de chaque pli.",
+      "keywords": "roc auc f1 précision rappel validation croisée cross-validation seuil classes déséquilibrées fuite de données",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "roc_auc:practical",
+      "concept_id": "roc_auc",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Évaluation",
+      "title": "Évaluation : F1, ROC-AUC et validation croisée - Pratique (code)",
+      "dimension": "practical",
+      "text": "from sklearn.linear_model import LogisticRegression\nfrom sklearn.model_selection import cross_val_score, StratifiedKFold\ncv = StratifiedKFold(n_splits=5, shuffle=True, random_state=0)\nscores = cross_val_score(LogisticRegression(max_iter=1000), X, y, cv=cv, scoring=\"roc_auc\")\nprint(scores.mean(), scores.std())",
+      "keywords": "roc auc f1 précision rappel validation croisée cross-validation seuil classes déséquilibrées fuite de données",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "autoencoder:theoretical",
+      "concept_id": "autoencoder",
+      "subject": "genai",
+      "subject_name": "IA générative",
+      "chapter": "Autoencodeurs",
+      "title": "Autoencodeurs (AE, CAE) - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Un autoencodeur apprend un encodeur z = f(x) vers un espace latent de dimension réduite et un décodeur x̂ = g(z), en minimisant une perte de reconstruction, par exemple L = ‖x − g(f(x))‖². Le goulot d'étranglement force le modèle à capturer la structure essentielle des données. Un autoencodeur linéaire à erreur quadratique retrouve le sous-espace de l'ACP.",
+      "keywords": "autoencodeur autoencoder espace latent reconstruction encodeur décodeur convolutif débruitant",
+      "source_ids": [
+        "d2l"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "autoencoder:technical",
+      "concept_id": "autoencoder",
+      "subject": "genai",
+      "subject_name": "IA générative",
+      "chapter": "Autoencodeurs",
+      "title": "Autoencodeurs (AE, CAE) - Technique",
+      "dimension": "technical",
+      "text": "Variantes : autoencodeur convolutif (CAE) pour les images, débruitant (entrée bruitée, cible propre), parcimonieux (pénalité sur les activations). Sortie sigmoïde et entropie croisée binaire pour des pixels dans [0, 1], sinon erreur quadratique. Un autoencodeur classique n'impose aucune régularité à l'espace latent : il génère donc mal de nouveaux exemples.",
+      "keywords": "autoencodeur autoencoder espace latent reconstruction encodeur décodeur convolutif débruitant",
+      "source_ids": [
+        "d2l"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "autoencoder:practical",
+      "concept_id": "autoencoder",
+      "subject": "genai",
+      "subject_name": "IA générative",
+      "chapter": "Autoencodeurs",
+      "title": "Autoencodeurs (AE, CAE) - Pratique (code)",
+      "dimension": "practical",
+      "text": "import torch\nfrom torch import nn\nimport torch.nn.functional as F\nclass AE(nn.Module):\n    def __init__(self, d_in=784, d_z=32):\n        super().__init__()\n        self.enc = nn.Sequential(nn.Linear(d_in, 128), nn.ReLU(), nn.Linear(128, d_z))\n        self.dec = nn.Sequential(nn.Linear(d_z, 128), nn.ReLU(), nn.Linear(128, d_in), nn.Sigmoid())\n    def forward(self, x):\n        return self.dec(self.enc(x))\nx = torch.rand(16, 784)\nloss = F.mse_loss(AE()(x), x)",
+      "keywords": "autoencodeur autoencoder espace latent reconstruction encodeur décodeur convolutif débruitant",
+      "source_ids": [
+        "d2l"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "vae:theoretical",
+      "concept_id": "vae",
+      "subject": "genai",
+      "subject_name": "IA générative",
+      "chapter": "VAE",
+      "title": "Autoencodeur variationnel (VAE, CVAE) et ELBO - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Le VAE modélise p(x) = ∫ p(x|z)p(z)dz avec p(z) = N(0, I). L'encodeur approxime le posterior par qφ(z|x) = N(μ, σ²). On maximise l'ELBO : log p(x) ≥ E_{qφ}[log pθ(x|z)] − KL(qφ(z|x) ‖ p(z)). Le premier terme mesure la qualité de reconstruction, le second régularise l'espace latent vers l'a priori.",
+      "keywords": "vae variational autoencoder elbo divergence kl reparamétrisation espace latent cvae génération conditionnelle",
+      "source_ids": [
+        "d2l",
+        "arxiv_vae"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "vae:technical",
+      "concept_id": "vae",
+      "subject": "genai",
+      "subject_name": "IA générative",
+      "chapter": "VAE",
+      "title": "Autoencodeur variationnel (VAE, CVAE) et ELBO - Technique",
+      "dimension": "technical",
+      "text": "Astuce de reparamétrisation : z = μ + σ ⊙ ε avec ε ~ N(0, I), qui rend l'échantillonnage différentiable. Pour une gaussienne diagonale, KL = −½ Σ (1 + log σ² − μ² − σ²). Le facteur β du β-VAE pondère le terme KL. Le CVAE concatène une étiquette c à l'entrée de l'encodeur et du décodeur pour générer de façon conditionnelle.",
+      "keywords": "vae variational autoencoder elbo divergence kl reparamétrisation espace latent cvae génération conditionnelle",
+      "source_ids": [
+        "d2l",
+        "arxiv_vae"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "vae:practical",
+      "concept_id": "vae",
+      "subject": "genai",
+      "subject_name": "IA générative",
+      "chapter": "VAE",
+      "title": "Autoencodeur variationnel (VAE, CVAE) et ELBO - Pratique (code)",
+      "dimension": "practical",
+      "text": "def reparameterize(mu, logvar):\n    std = torch.exp(0.5 * logvar)\n    return mu + std * torch.randn_like(std)\n\ndef vae_loss(x_hat, x, mu, logvar):\n    rec = nn.functional.binary_cross_entropy(x_hat, x, reduction=\"sum\")\n    kl = -0.5 * torch.sum(1 + logvar - mu.pow(2) - logvar.exp())\n    return rec + kl   # = -ELBO",
+      "keywords": "vae variational autoencoder elbo divergence kl reparamétrisation espace latent cvae génération conditionnelle",
+      "source_ids": [
+        "d2l",
+        "arxiv_vae"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "gan:theoretical",
+      "concept_id": "gan",
+      "subject": "genai",
+      "subject_name": "IA générative",
+      "chapter": "GAN",
+      "title": "Réseaux antagonistes génératifs (GAN, DCGAN, CGAN) - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Un GAN oppose un générateur G(z) et un discriminateur D(x) dans un jeu minimax : min_G max_D E_x[log D(x)] + E_z[log(1 − D(G(z)))]. Pour un discriminateur optimal, ce critère revient à minimiser la divergence de Jensen-Shannon entre la distribution des données et celle du générateur.",
+      "keywords": "gan generative adversarial générateur discriminateur minimax mode collapse dcgan cgan jensen-shannon",
+      "source_ids": [
+        "d2l",
+        "arxiv_gan"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "gan:technical",
+      "concept_id": "gan",
+      "subject": "genai",
+      "subject_name": "IA générative",
+      "chapter": "GAN",
+      "title": "Réseaux antagonistes génératifs (GAN, DCGAN, CGAN) - Technique",
+      "dimension": "technical",
+      "text": "En pratique, G maximise log D(G(z)) (perte non saturante). L'entraînement alterne D et G et reste souvent instable : mode collapse, gradients qui s'annulent. Remèdes : DCGAN (convolutions, batch norm), normalisation spectrale, réglage des taux d'apprentissage. Le CGAN conditionne G et D sur une étiquette.",
+      "keywords": "gan generative adversarial générateur discriminateur minimax mode collapse dcgan cgan jensen-shannon",
+      "source_ids": [
+        "d2l",
+        "arxiv_gan"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "gan:practical",
+      "concept_id": "gan",
+      "subject": "genai",
+      "subject_name": "IA générative",
+      "chapter": "GAN",
+      "title": "Réseaux antagonistes génératifs (GAN, DCGAN, CGAN) - Pratique (code)",
+      "dimension": "practical",
+      "text": "bce = nn.BCEWithLogitsLoss()\n# étape discriminateur\nfake = G(torch.randn(batch, d_z)).detach()\nloss_d = bce(D(real), torch.ones(batch, 1)) + bce(D(fake), torch.zeros(batch, 1))\n# étape générateur (perte non saturante)\nloss_g = bce(D(G(torch.randn(batch, d_z))), torch.ones(batch, 1))",
+      "keywords": "gan generative adversarial générateur discriminateur minimax mode collapse dcgan cgan jensen-shannon",
+      "source_ids": [
+        "d2l",
+        "arxiv_gan"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "wgan:theoretical",
+      "concept_id": "wgan",
+      "subject": "genai",
+      "subject_name": "IA générative",
+      "chapter": "Variantes GAN",
+      "title": "Wasserstein GAN (WGAN, WGAN-GP) - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "WGAN remplace la divergence de Jensen-Shannon par la distance de Wasserstein-1 : W(P, Q) = sup_{‖f‖_L ≤ 1} E_P[f] − E_Q[f]. Le critique f doit être 1-Lipschitzien. Cette distance fournit des gradients utiles même lorsque les supports des deux distributions ne se recouvrent pas.",
+      "keywords": "wgan wasserstein earth mover lipschitz gradient penalty critique clipping",
+      "source_ids": [
+        "arxiv_wgan",
+        "arxiv_wgangp"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "wgan:technical",
+      "concept_id": "wgan",
+      "subject": "genai",
+      "subject_name": "IA générative",
+      "chapter": "Variantes GAN",
+      "title": "Wasserstein GAN (WGAN, WGAN-GP) - Technique",
+      "dimension": "technical",
+      "text": "La contrainte de Lipschitz est imposée par clipping des poids (WGAN original) ou par une pénalité de gradient (WGAN-GP) : λ E[(‖∇f(x̂)‖ − 1)²]. Le critique n'a pas de sigmoïde finale et est mis à jour plusieurs fois (souvent 5) par mise à jour du générateur. Avec la pénalité de gradient, on évite la batch norm dans le critique.",
+      "keywords": "wgan wasserstein earth mover lipschitz gradient penalty critique clipping",
+      "source_ids": [
+        "arxiv_wgan",
+        "arxiv_wgangp"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "wgan:practical",
+      "concept_id": "wgan",
+      "subject": "genai",
+      "subject_name": "IA générative",
+      "chapter": "Variantes GAN",
+      "title": "Wasserstein GAN (WGAN, WGAN-GP) - Pratique (code)",
+      "dimension": "practical",
+      "text": "def gradient_penalty(critic, real, fake):\n    eps = torch.rand(real.size(0), 1, 1, 1, device=real.device)\n    x_hat = (eps * real + (1 - eps) * fake).requires_grad_(True)\n    grads = torch.autograd.grad(critic(x_hat).sum(), x_hat, create_graph=True)[0]\n    return ((grads.flatten(1).norm(2, dim=1) - 1) ** 2).mean()",
+      "keywords": "wgan wasserstein earth mover lipschitz gradient penalty critique clipping",
+      "source_ids": [
+        "arxiv_wgan",
+        "arxiv_wgangp"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "diffusion:theoretical",
+      "concept_id": "diffusion",
+      "subject": "genai",
+      "subject_name": "IA générative",
+      "chapter": "Diffusion",
+      "title": "Modèles de diffusion (DDPM) - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Un modèle de diffusion (DDPM) définit un processus direct qui ajoute du bruit gaussien : q(xₜ|xₜ₋₁) = N(√(1 − βₜ) xₜ₋₁, βₜ I). Avec ᾱₜ = Π(1 − βₛ), on a xₜ = √ᾱₜ x₀ + √(1 − ᾱₜ) ε. Le modèle apprend le processus inverse pθ(xₜ₋₁|xₜ) ; l'objectif simplifié est E‖ε − ε_θ(xₜ, t)‖².",
+      "keywords": "diffusion ddpm ddim débruitage forward process reverse process bruit u-net score latent",
+      "source_ids": [
+        "d2l",
+        "arxiv_ddpm"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "diffusion:technical",
+      "concept_id": "diffusion",
+      "subject": "genai",
+      "subject_name": "IA générative",
+      "chapter": "Diffusion",
+      "title": "Modèles de diffusion (DDPM) - Technique",
+      "dimension": "technical",
+      "text": "Un réseau, souvent un U-Net, prédit le bruit ε à partir de (xₜ, t). L'échantillonnage DDPM demande beaucoup d'étapes (typiquement 1000) ; DDIM permet un échantillonnage déterministe en bien moins d'étapes. La diffusion latente opère dans l'espace d'un autoencodeur pour réduire le coût. Le guidage sans classifieur sert au conditionnement.",
+      "keywords": "diffusion ddpm ddim débruitage forward process reverse process bruit u-net score latent",
+      "source_ids": [
+        "d2l",
+        "arxiv_ddpm"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "diffusion:practical",
+      "concept_id": "diffusion",
+      "subject": "genai",
+      "subject_name": "IA générative",
+      "chapter": "Diffusion",
+      "title": "Modèles de diffusion (DDPM) - Pratique (code)",
+      "dimension": "practical",
+      "text": "T = 1000\nbetas = torch.linspace(1e-4, 0.02, T)\nalpha_bar = torch.cumprod(1 - betas, dim=0)\ndef q_sample(x0, t, eps):\n    a = alpha_bar[t].view(-1, 1, 1, 1)\n    return a.sqrt() * x0 + (1 - a).sqrt() * eps\n# perte d'entraînement : mse(eps_theta(q_sample(x0, t, eps), t), eps)",
+      "keywords": "diffusion ddpm ddim débruitage forward process reverse process bruit u-net score latent",
+      "source_ids": [
+        "d2l",
+        "arxiv_ddpm"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "fid:theoretical",
+      "concept_id": "fid",
+      "subject": "genai",
+      "subject_name": "IA générative",
+      "chapter": "Évaluation",
+      "title": "Évaluation générative : FID et diversité - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Le FID compare les distributions de caractéristiques d'images réelles et générées, extraites d'un réseau Inception-v3 et modélisées par des gaussiennes (μᵣ, Σᵣ) et (μ_g, Σ_g) : FID = ‖μᵣ − μ_g‖² + Tr(Σᵣ + Σ_g − 2(ΣᵣΣ_g)^{1/2}). Plus il est faible, meilleur est le résultat.",
+      "keywords": "fid frechet inception distance diversité qualité génération précision rappel inception",
+      "source_ids": [
+        "d2l"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "fid:technical",
+      "concept_id": "fid",
+      "subject": "genai",
+      "subject_name": "IA générative",
+      "chapter": "Évaluation",
+      "title": "Évaluation générative : FID et diversité - Technique",
+      "dimension": "technical",
+      "text": "Le FID est sensible au nombre d'échantillons (en général au moins 10 000) et à l'implémentation du prétraitement. Il mesure qualité et diversité de façon conjointe ; on le complète par précision/rappel pour séparer fidélité et diversité, et par une évaluation humaine. L'hypothèse gaussienne est discutable.",
+      "keywords": "fid frechet inception distance diversité qualité génération précision rappel inception",
+      "source_ids": [
+        "d2l"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "fid:practical",
+      "concept_id": "fid",
+      "subject": "genai",
+      "subject_name": "IA générative",
+      "chapter": "Évaluation",
+      "title": "Évaluation générative : FID et diversité - Pratique (code)",
+      "dimension": "practical",
+      "text": "from torchmetrics.image.fid import FrechetInceptionDistance\nfid = FrechetInceptionDistance(feature=2048)\nfid.update(real_images_uint8, real=True)\nfid.update(fake_images_uint8, real=False)\nprint(fid.compute())",
+      "keywords": "fid frechet inception distance diversité qualité génération précision rappel inception",
+      "source_ids": [
+        "d2l"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "react:theoretical",
+      "concept_id": "react",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "Architectures",
+      "title": "Architecture ReAct, Plan-and-Execute, Reflection - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "ReAct entrelace raisonnement (Thought) et action (Action) : le modèle produit une pensée, appelle un outil, reçoit une observation, puis recommence jusqu'à une réponse finale. Cette boucle ancre le raisonnement dans des observations externes et réduit les hallucinations par rapport à un raisonnement seul (chain-of-thought).",
+      "keywords": "react agent raisonnement action observation thought plan-and-execute reflection boucle agent",
+      "source_ids": [
+        "hf_agents",
+        "arxiv_react"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "react:technical",
+      "concept_id": "react",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "Architectures",
+      "title": "Architecture ReAct, Plan-and-Execute, Reflection - Technique",
+      "dimension": "technical",
+      "text": "Implémentation : boucle Thought → Action(outil, arguments) → Observation, avec une limite d'itérations et une condition d'arrêt. Plan-and-Execute sépare la planification de l'exécution ; Reflection ajoute une étape d'autocritique. Risques : boucles infinies, coût en jetons, erreurs d'outil.",
+      "keywords": "react agent raisonnement action observation thought plan-and-execute reflection boucle agent",
+      "source_ids": [
+        "hf_agents",
+        "arxiv_react"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "react:practical",
+      "concept_id": "react",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "Architectures",
+      "title": "Architecture ReAct, Plan-and-Execute, Reflection - Pratique (code)",
+      "dimension": "practical",
+      "text": "def react_agent(llm, tools, question, max_steps=5):\n    scratch = f\"Question: {question}\\n\"\n    for _ in range(max_steps):\n        step = llm(scratch)  # dict : {\"thought\", \"action\", \"input\"} ou {\"final\"}\n        if \"final\" in step:\n            return step[\"final\"]\n        obs = tools[step[\"action\"]](step[\"input\"])\n        scratch += f\"Thought: {step['thought']}\\nAction: {step['action']}\\nObservation: {obs}\\n\"\n    return \"Limite d'étapes atteinte\"",
+      "keywords": "react agent raisonnement action observation thought plan-and-execute reflection boucle agent",
+      "source_ids": [
+        "hf_agents",
+        "arxiv_react"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "tool_calling:theoretical",
+      "concept_id": "tool_calling",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "Tool Calling",
+      "title": "Appel d'outils (tool calling) et validation - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Le tool calling consiste à fournir au LLM la description d'outils (nom, description, schéma JSON des arguments). Le modèle n'exécute rien : il produit un appel structuré que l'application exécute, puis elle renvoie le résultat au modèle pour qu'il poursuive.",
+      "keywords": "tool calling function calling outils arguments schéma json validation pydantic sorties structurées",
+      "source_ids": [
+        "hf_agents",
+        "langchain"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "tool_calling:technical",
+      "concept_id": "tool_calling",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "Tool Calling",
+      "title": "Appel d'outils (tool calling) et validation - Technique",
+      "dimension": "technical",
+      "text": "Il faut valider les arguments avec un schéma (Pydantic ou JSON Schema) avant l'exécution, renvoyer les erreurs au modèle pour correction et limiter les droits de l'outil. Les sorties structurées (décodage contraint) améliorent la fiabilité. Des descriptions d'outils claires améliorent la sélection par le modèle.",
+      "keywords": "tool calling function calling outils arguments schéma json validation pydantic sorties structurées",
+      "source_ids": [
+        "hf_agents",
+        "langchain"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "tool_calling:practical",
+      "concept_id": "tool_calling",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "Tool Calling",
+      "title": "Appel d'outils (tool calling) et validation - Pratique (code)",
+      "dimension": "practical",
+      "text": "from pydantic import BaseModel, Field, ValidationError\nclass SearchArgs(BaseModel):\n    query: str = Field(min_length=3)\n    top_k: int = Field(default=5, ge=1, le=20)\ntry:\n    args = SearchArgs.model_validate_json(tool_call[\"arguments\"])\nexcept ValidationError as e:\n    result = f\"Arguments invalides : {e}\"  # renvoyé au modèle",
+      "keywords": "tool calling function calling outils arguments schéma json validation pydantic sorties structurées",
+      "source_ids": [
+        "hf_agents",
+        "langchain"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "langgraph:theoretical",
+      "concept_id": "langgraph",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "Orchestration",
+      "title": "Orchestration avec LangGraph - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "LangGraph modélise un agent comme un graphe d'états : des nœuds (fonctions) lisent et mettent à jour un état partagé, des arêtes (simples ou conditionnelles) définissent le flux. Cela autorise boucles et branches tout en gardant une structure d'exécution explicite et déterministe.",
+      "keywords": "langgraph langchain graphe d'états noeuds arêtes checkpointer orchestration multi-agents supervisor routage",
+      "source_ids": [
+        "langchain"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "langgraph:technical",
+      "concept_id": "langgraph",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "Orchestration",
+      "title": "Orchestration avec LangGraph - Technique",
+      "dimension": "technical",
+      "text": "On définit un State (TypedDict), des nœuds, puis add_edge / add_conditional_edges, et on appelle compile(). Un checkpointer persiste l'état (reprise, mémoire court terme par thread_id) ; les interruptions permettent une validation humaine. Un schéma multi-agents typique utilise un superviseur qui route vers des agents spécialisés.",
+      "keywords": "langgraph langchain graphe d'états noeuds arêtes checkpointer orchestration multi-agents supervisor routage",
+      "source_ids": [
+        "langchain"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "langgraph:practical",
+      "concept_id": "langgraph",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "Orchestration",
+      "title": "Orchestration avec LangGraph - Pratique (code)",
+      "dimension": "practical",
+      "text": "from typing import TypedDict\nfrom langgraph.graph import StateGraph, START, END\nclass State(TypedDict):\n    question: str\n    answer: str\ndef answer(state: State) -> dict:\n    return {\"answer\": f\"Réponse à : {state['question']}\"}\ng = StateGraph(State)\ng.add_node(\"answer\", answer)\ng.add_edge(START, \"answer\")\ng.add_edge(\"answer\", END)\napp = g.compile()\nprint(app.invoke({\"question\": \"Qu'est-ce que le RAG ?\"}))",
+      "keywords": "langgraph langchain graphe d'états noeuds arêtes checkpointer orchestration multi-agents supervisor routage",
+      "source_ids": [
+        "langchain"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "mcp:theoretical",
+      "concept_id": "mcp",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "MCP",
+      "title": "Model Context Protocol (MCP) - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Le Model Context Protocol est un protocole ouvert qui standardise la connexion d'une application d'IA à des sources de données et à des outils. Un hôte (l'application) embarque un client MCP qui maintient une connexion avec un serveur MCP ; le serveur expose trois primitives : tools (actions), resources (données en lecture) et prompts (modèles de prompts).",
+      "keywords": "mcp model context protocol host client server tools resources prompts json-rpc stdio inspector",
+      "source_ids": [
+        "mcp_sdk"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "mcp:technical",
+      "concept_id": "mcp",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "MCP",
+      "title": "Model Context Protocol (MCP) - Technique",
+      "dimension": "technical",
+      "text": "La communication repose sur JSON-RPC 2.0 avec des transports stdio (serveur local) ou HTTP. Le client découvre les capacités (tools/list) puis les invoque (tools/call). L'outil MCP Inspector (commande mcp dev serveur.py) permet de tester un serveur interactivement.",
+      "keywords": "mcp model context protocol host client server tools resources prompts json-rpc stdio inspector",
+      "source_ids": [
+        "mcp_sdk"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "mcp:practical",
+      "concept_id": "mcp",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "MCP",
+      "title": "Model Context Protocol (MCP) - Pratique (code)",
+      "dimension": "practical",
+      "text": "from mcp.server.fastmcp import FastMCP\nmcp = FastMCP(\"demo\")\n\n@mcp.tool()\ndef add(a: int, b: int) -> int:\n    \"\"\"Additionne deux entiers.\"\"\"\n    return a + b\n\nif __name__ == \"__main__\":\n    mcp.run()",
+      "keywords": "mcp model context protocol host client server tools resources prompts json-rpc stdio inspector",
+      "source_ids": [
+        "mcp_sdk"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "agent_memory:theoretical",
+      "concept_id": "agent_memory",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "Mémoire",
+      "title": "Mémoire des agents (court terme, long terme) - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "La mémoire à court terme est le contexte de la conversation en cours, limité par la fenêtre de contexte du modèle. La mémoire à long terme persiste entre les sessions (profil, préférences, faits) et se stocke en général dans une base externe, vectorielle ou relationnelle, d'où elle est rappelée par recherche.",
+      "keywords": "mémoire agent court terme long terme contexte résumé checkpointer store externe fenêtre de contexte",
+      "source_ids": [
+        "langchain",
+        "hf_agents"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "agent_memory:technical",
+      "concept_id": "agent_memory",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "Mémoire",
+      "title": "Mémoire des agents (court terme, long terme) - Technique",
+      "dimension": "technical",
+      "text": "Stratégies : fenêtre glissante, résumé progressif, extraction de faits, recherche sémantique de souvenirs. Avec LangGraph, le checkpointer gère l'état par fil de discussion et un store gère la mémoire entre fils. Il faut prévoir l'oubli, la confidentialité et la gestion des contradictions.",
+      "keywords": "mémoire agent court terme long terme contexte résumé checkpointer store externe fenêtre de contexte",
+      "source_ids": [
+        "langchain",
+        "hf_agents"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "agent_memory:practical",
+      "concept_id": "agent_memory",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "Mémoire",
+      "title": "Mémoire des agents (court terme, long terme) - Pratique (code)",
+      "dimension": "practical",
+      "text": "history = []\ndef remember(msg, max_turns=6):\n    history.append(msg)\n    if len(history) > max_turns:\n        summary = llm(\"Résume : \" + \" \".join(history[:-max_turns]))\n        history[:] = [summary] + history[-max_turns:]",
+      "keywords": "mémoire agent court terme long terme contexte résumé checkpointer store externe fenêtre de contexte",
+      "source_ids": [
+        "langchain",
+        "hf_agents"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "agentic_rag:theoretical",
+      "concept_id": "agentic_rag",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "Agentic RAG",
+      "title": "RAG agentique (recherche dynamique, planification) - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Le RAG classique effectue une récupération unique avant la génération. Le RAG agentique laisse l'agent décider s'il faut chercher, reformuler la requête, choisir la source, décomposer la question en sous-questions et vérifier que les preuves suffisent avant de répondre.",
+      "keywords": "agentic rag recherche dynamique planification reformulation requête routage évaluation task success rate tool accuracy",
+      "source_ids": [
+        "hf_agents",
+        "langchain"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "agentic_rag:technical",
+      "concept_id": "agentic_rag",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "Agentic RAG",
+      "title": "RAG agentique (recherche dynamique, planification) - Technique",
+      "dimension": "technical",
+      "text": "Boucle typique : router → récupérer → évaluer la pertinence des documents → (reformuler et reboucler | générer) → vérifier l'ancrage de la réponse. Le coût en latence et en jetons augmente : il faut plafonner le nombre d'itérations. Évaluation : task success rate, tool accuracy, fidélité aux sources.",
+      "keywords": "agentic rag recherche dynamique planification reformulation requête routage évaluation task success rate tool accuracy",
+      "source_ids": [
+        "hf_agents",
+        "langchain"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "agentic_rag:practical",
+      "concept_id": "agentic_rag",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "Agentic RAG",
+      "title": "RAG agentique (recherche dynamique, planification) - Pratique (code)",
+      "dimension": "practical",
+      "text": "def agentic_rag(question, retriever, llm, max_loops=3):\n    query = question\n    for _ in range(max_loops):\n        docs = retriever(query)\n        if llm.judge_relevance(question, docs):\n            return llm.answer(question, docs)\n        query = llm.rewrite(question, docs)\n    return \"Informations insuffisantes dans le cours.\"",
+      "keywords": "agentic rag recherche dynamique planification reformulation requête routage évaluation task success rate tool accuracy",
+      "source_ids": [
+        "hf_agents",
+        "langchain"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "tfidf:theoretical",
+      "concept_id": "tfidf",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Représentation statistique",
+      "title": "TF-IDF, n-grammes et similarité cosinus - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "TF-IDF pondère un terme t dans un document d par tf(t, d) × idf(t), avec idf(t) = log(N/df(t)) : un terme fréquent dans le document mais rare dans le corpus est discriminant. La similarité entre deux vecteurs se mesure par le cosinus : cos(a, b) = a·b / (‖a‖‖b‖).",
+      "keywords": "tf-idf tfidf bag of words bow n-grammes cosinus similarité idf pondération recherche",
+      "source_ids": [
+        "cs224n",
+        "sklearn"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "tfidf:technical",
+      "concept_id": "tfidf",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Représentation statistique",
+      "title": "TF-IDF, n-grammes et similarité cosinus - Technique",
+      "dimension": "technical",
+      "text": "scikit-learn utilise une idf lissée : idf = ln((1 + N)/(1 + df)) + 1, suivie d'une normalisation L2. Options : n-grammes, sublinear_tf, mots vides. Limites : aucune sémantique (synonymes ignorés), vecteurs creux de grande dimension ; BM25 en est une variante plus robuste pour la recherche d'information.",
+      "keywords": "tf-idf tfidf bag of words bow n-grammes cosinus similarité idf pondération recherche",
+      "source_ids": [
+        "cs224n",
+        "sklearn"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "tfidf:practical",
+      "concept_id": "tfidf",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Représentation statistique",
+      "title": "TF-IDF, n-grammes et similarité cosinus - Pratique (code)",
+      "dimension": "practical",
+      "text": "from sklearn.feature_extraction.text import TfidfVectorizer\nfrom sklearn.metrics.pairwise import cosine_similarity\ndocs = [\"le chat dort\", \"le chien court\", \"un chat joue\"]\nvec = TfidfVectorizer()\nX = vec.fit_transform(docs)\nprint(cosine_similarity(vec.transform([\"chat\"]), X))",
+      "keywords": "tf-idf tfidf bag of words bow n-grammes cosinus similarité idf pondération recherche",
+      "source_ids": [
+        "cs224n",
+        "sklearn"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "word2vec:theoretical",
+      "concept_id": "word2vec",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Word Embeddings",
+      "title": "Word2Vec, GloVe et FastText - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Word2Vec apprend des vecteurs denses de mots à partir de l'hypothèse distributionnelle. Skip-gram prédit les mots du contexte à partir du mot central ; CBOW prédit le mot central à partir du contexte moyen. Avec échantillonnage négatif, Skip-gram maximise log σ(u_o·v_c) + Σₖ log σ(−uₖ·v_c) sur k mots négatifs.",
+      "keywords": "word2vec cbow skip-gram glove fasttext embeddings négative sampling plongements lexicaux hypothèse distributionnelle",
+      "source_ids": [
+        "cs224n",
+        "arxiv_w2v"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "word2vec:technical",
+      "concept_id": "word2vec",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Word Embeddings",
+      "title": "Word2Vec, GloVe et FastText - Technique",
+      "dimension": "technical",
+      "text": "Hyperparamètres : dimension (100 à 300), fenêtre, nombre d'exemples négatifs, sous-échantillonnage des mots fréquents. GloVe factorise les statistiques de cooccurrence globales ; FastText ajoute des sous-mots (n-grammes de caractères) et gère les mots hors vocabulaire. Ces embeddings sont statiques : un mot a un seul vecteur quelle que soit sa polysémie.",
+      "keywords": "word2vec cbow skip-gram glove fasttext embeddings négative sampling plongements lexicaux hypothèse distributionnelle",
+      "source_ids": [
+        "cs224n",
+        "arxiv_w2v"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "word2vec:practical",
+      "concept_id": "word2vec",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Word Embeddings",
+      "title": "Word2Vec, GloVe et FastText - Pratique (code)",
+      "dimension": "practical",
+      "text": "from gensim.models import Word2Vec\nsentences = [[\"le\", \"chat\", \"dort\"], [\"le\", \"chien\", \"dort\"]]\nmodel = Word2Vec(sentences, vector_size=100, window=5, min_count=1, sg=1, negative=5)\nprint(model.wv.most_similar(\"chat\", topn=3))",
+      "keywords": "word2vec cbow skip-gram glove fasttext embeddings négative sampling plongements lexicaux hypothèse distributionnelle",
+      "source_ids": [
+        "cs224n",
+        "arxiv_w2v"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "lstm:theoretical",
+      "concept_id": "lstm",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Modèles séquentiels",
+      "title": "RNN, LSTM et GRU - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Un RNN met à jour hₜ = tanh(W hₜ₋₁ + U xₜ) mais souffre de la disparition ou de l'explosion du gradient sur les longues séquences. Le LSTM ajoute une cellule mémoire cₜ et trois portes (oubli f, entrée i, sortie o) : cₜ = fₜ ⊙ cₜ₋₁ + iₜ ⊙ c̃ₜ et hₜ = oₜ ⊙ tanh(cₜ). Le chemin additif de cₜ facilite la propagation du gradient.",
+      "keywords": "rnn lstm gru récurrent séquence portes oubli gradient disparition mémoire cellule",
+      "source_ids": [
+        "cs224n",
+        "d2l"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "lstm:technical",
+      "concept_id": "lstm",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Modèles séquentiels",
+      "title": "RNN, LSTM et GRU - Technique",
+      "dimension": "technical",
+      "text": "Le GRU fusionne les portes (reset, update) et n'a pas de cellule séparée : il a moins de paramètres. Le calcul est séquentiel, donc peu parallélisable, ce qui a motivé les Transformers. Le gradient clipping est recommandé. Un LSTM bidirectionnel lit la séquence dans les deux sens.",
+      "keywords": "rnn lstm gru récurrent séquence portes oubli gradient disparition mémoire cellule",
+      "source_ids": [
+        "cs224n",
+        "d2l"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "lstm:practical",
+      "concept_id": "lstm",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Modèles séquentiels",
+      "title": "RNN, LSTM et GRU - Pratique (code)",
+      "dimension": "practical",
+      "text": "class LSTMClassifier(nn.Module):\n    def __init__(self, vocab, d_emb=100, d_h=128, n_classes=2):\n        super().__init__()\n        self.emb = nn.Embedding(vocab, d_emb)\n        self.lstm = nn.LSTM(d_emb, d_h, batch_first=True, bidirectional=True)\n        self.out = nn.Linear(2 * d_h, n_classes)\n    def forward(self, ids):\n        _, (h, _) = self.lstm(self.emb(ids))\n        return self.out(torch.cat([h[-2], h[-1]], dim=1))",
+      "keywords": "rnn lstm gru récurrent séquence portes oubli gradient disparition mémoire cellule",
+      "source_ids": [
+        "cs224n",
+        "d2l"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "self_attention:theoretical",
+      "concept_id": "self_attention",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Attention",
+      "title": "Self-Attention et Multi-Head Attention - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "L'attention par produit scalaire normalisé s'écrit Attention(Q, K, V) = softmax(QKᵀ/√d_k)V, avec Q = XW_Q, K = XW_K, V = XW_V. Chaque position calcule une moyenne pondérée des valeurs de toutes les positions. La division par √d_k évite que les produits scalaires ne saturent le softmax.",
+      "keywords": "self-attention attention multi-head multi-tête query key value q k v softmax produit scalaire positions masque causal",
+      "source_ids": [
+        "cs224n",
+        "arxiv_attention"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "self_attention:technical",
+      "concept_id": "self_attention",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Attention",
+      "title": "Self-Attention et Multi-Head Attention - Technique",
+      "dimension": "technical",
+      "text": "Multi-head : h têtes travaillent en parallèle sur des sous-espaces de dimension d_model/h, puis leurs sorties sont concaténées et projetées par W_O. La complexité est O(n²·d) en la longueur n de la séquence. Un masque causal (triangulaire) empêche de voir le futur dans les décodeurs. Les positions doivent être injectées (sinusoïdales, apprises, RoPE) car l'attention est invariante à la permutation.",
+      "keywords": "self-attention attention multi-head multi-tête query key value q k v softmax produit scalaire positions masque causal",
+      "source_ids": [
+        "cs224n",
+        "arxiv_attention"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "self_attention:practical",
+      "concept_id": "self_attention",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Attention",
+      "title": "Self-Attention et Multi-Head Attention - Pratique (code)",
+      "dimension": "practical",
+      "text": "import numpy as np\ndef attention(Q, K, V, mask=None):\n    scores = Q @ K.T / np.sqrt(K.shape[-1])\n    if mask is not None:\n        scores = np.where(mask, scores, -1e9)\n    w = np.exp(scores - scores.max(axis=-1, keepdims=True))\n    w /= w.sum(axis=-1, keepdims=True)\n    return w @ V",
+      "keywords": "self-attention attention multi-head multi-tête query key value q k v softmax produit scalaire positions masque causal",
+      "source_ids": [
+        "cs224n",
+        "arxiv_attention"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "bert:theoretical",
+      "concept_id": "bert",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Modèles contextualisés",
+      "title": "BERT, RoBERTa et CamemBERT - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "BERT est un encodeur Transformer bidirectionnel pré-entraîné par modélisation de langage masqué (MLM : environ 15 % des tokens sont masqués et à prédire) et, dans l'article original, par prédiction de la phrase suivante. Chaque token reçoit une représentation contextuelle qui dépend de toute la phrase.",
+      "keywords": "bert roberta camembert encodeur bidirectionnel masked language model mlm fine-tuning ner classification",
+      "source_ids": [
+        "cs224n",
+        "arxiv_bert",
+        "hf_llm"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "bert:technical",
+      "concept_id": "bert",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Modèles contextualisés",
+      "title": "BERT, RoBERTa et CamemBERT - Technique",
+      "dimension": "technical",
+      "text": "Pour une tâche donnée, on ajoute une tête (classification sur [CLS], étiquetage de tokens pour le NER) et on affine l'ensemble du modèle. RoBERTa retire la prédiction de la phrase suivante et entraîne plus longtemps ; CamemBERT est un modèle de type RoBERTa pour le français. La longueur maximale typique est de 512 tokens.",
+      "keywords": "bert roberta camembert encodeur bidirectionnel masked language model mlm fine-tuning ner classification",
+      "source_ids": [
+        "cs224n",
+        "arxiv_bert",
+        "hf_llm"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "bert:practical",
+      "concept_id": "bert",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Modèles contextualisés",
+      "title": "BERT, RoBERTa et CamemBERT - Pratique (code)",
+      "dimension": "practical",
+      "text": "from transformers import pipeline\nner = pipeline(\"ner\", model=\"Jean-Baptiste/camembert-ner\", aggregation_strategy=\"simple\")\nprint(ner(\"Youssef étudie à Casablanca.\"))",
+      "keywords": "bert roberta camembert encodeur bidirectionnel masked language model mlm fine-tuning ner classification",
+      "source_ids": [
+        "cs224n",
+        "arxiv_bert",
+        "hf_llm"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "bleu_rouge:theoretical",
+      "concept_id": "bleu_rouge",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Évaluation",
+      "title": "Évaluation NLP : BLEU, ROUGE, BERTScore - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "BLEU mesure la précision des n-grammes du candidat par rapport à une ou plusieurs références, avec une pénalité de brièveté : BLEU = BP · exp(Σ wₙ log pₙ). ROUGE est orienté rappel : ROUGE-N compte les n-grammes de la référence retrouvés dans le candidat, ROUGE-L utilise la plus longue sous-séquence commune.",
+      "keywords": "bleu rouge bertscore évaluation résumé traduction n-grammes précision rappel métrique",
+      "source_ids": [
+        "cs224n"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "bleu_rouge:technical",
+      "concept_id": "bleu_rouge",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Évaluation",
+      "title": "Évaluation NLP : BLEU, ROUGE, BERTScore - Technique",
+      "dimension": "technical",
+      "text": "BERTScore compare les embeddings contextuels des tokens (similarité cosinus, appariement glouton) et capture mieux les paraphrases. BLEU est surtout utilisé en traduction, ROUGE en résumé. Ces métriques corrèlent imparfaitement avec le jugement humain ; on utilise sacreBLEU pour la reproductibilité.",
+      "keywords": "bleu rouge bertscore évaluation résumé traduction n-grammes précision rappel métrique",
+      "source_ids": [
+        "cs224n"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "bleu_rouge:practical",
+      "concept_id": "bleu_rouge",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Évaluation",
+      "title": "Évaluation NLP : BLEU, ROUGE, BERTScore - Pratique (code)",
+      "dimension": "practical",
+      "text": "import sacrebleu\nfrom rouge_score import rouge_scorer\nhyp, ref = \"le chat dort sur le canapé\", \"le chat dort sur le sofa\"\nprint(sacrebleu.corpus_bleu([hyp], [[ref]]).score)\nprint(rouge_scorer.RougeScorer([\"rouge1\", \"rougeL\"]).score(ref, hyp))",
+      "keywords": "bleu rouge bertscore évaluation résumé traduction n-grammes précision rappel métrique",
+      "source_ids": [
+        "cs224n"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "transformer:theoretical",
+      "concept_id": "transformer",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "Transformers",
+      "title": "Architecture Transformer et LLM - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Le Transformer (Vaswani et al., 2017) remplace la récurrence par l'attention. Un bloc combine auto-attention multi-têtes, réseau feed-forward position par position, connexions résiduelles et normalisation de couche. Les modèles encodeur seul (BERT), décodeur seul (GPT, Llama, Qwen, Mistral) et encodeur-décodeur (T5) en dérivent.",
+      "keywords": "transformer encodeur décodeur llm gpt llama qwen mistral kv cache rope gqa pretraining sft rlhf dpo",
+      "source_ids": [
+        "hf_llm",
+        "arxiv_attention"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "transformer:technical",
+      "concept_id": "transformer",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "Transformers",
+      "title": "Architecture Transformer et LLM - Technique",
+      "dimension": "technical",
+      "text": "Les LLM décodeurs sont entraînés à prédire le token suivant avec un masque causal ; viennent ensuite le réglage supervisé (SFT) puis l'alignement (RLHF, DPO). Le KV cache stocke les clés et valeurs déjà calculées pour accélérer la génération. Les positions rotatives (RoPE) et l'attention groupée (GQA) sont courantes dans les modèles récents. Le coût de l'attention croît quadratiquement avec la longueur.",
+      "keywords": "transformer encodeur décodeur llm gpt llama qwen mistral kv cache rope gqa pretraining sft rlhf dpo",
+      "source_ids": [
+        "hf_llm",
+        "arxiv_attention"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "transformer:practical",
+      "concept_id": "transformer",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "Transformers",
+      "title": "Architecture Transformer et LLM - Pratique (code)",
+      "dimension": "practical",
+      "text": "import torch\nn = 5\nmask = torch.triu(torch.ones(n, n, dtype=torch.bool), diagonal=1)  # True = position masquée\nscores = torch.randn(n, n).masked_fill(mask, float(\"-inf\"))\nweights = scores.softmax(dim=-1)   # chaque ligne ne voit que le passé",
+      "keywords": "transformer encodeur décodeur llm gpt llama qwen mistral kv cache rope gqa pretraining sft rlhf dpo",
+      "source_ids": [
+        "hf_llm",
+        "arxiv_attention"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "lora:theoretical",
+      "concept_id": "lora",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "Fine-tuning",
+      "title": "Fine-tuning efficace : LoRA, QLoRA, PEFT - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "LoRA gèle les poids W₀ d'une couche et apprend une mise à jour de rang faible ΔW = BA avec B ∈ ℝ^{d×r}, A ∈ ℝ^{r×k} et r ≪ min(d, k). La sortie devient h = W₀x + (α/r)·BAx. Le nombre de paramètres entraînables passe de d·k à r(d + k).",
+      "keywords": "lora qlora peft fine-tuning adaptateurs rang faible quantification 4 bits paramètres entraînables",
+      "source_ids": [
+        "hf_llm",
+        "arxiv_lora",
+        "arxiv_qlora"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "lora:technical",
+      "concept_id": "lora",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "Fine-tuning",
+      "title": "Fine-tuning efficace : LoRA, QLoRA, PEFT - Technique",
+      "dimension": "technical",
+      "text": "QLoRA quantifie le modèle de base en 4 bits (NF4) et entraîne des adaptateurs LoRA en haute précision, ce qui réduit fortement la mémoire. Hyperparamètres : r, alpha, dropout, modules ciblés (q_proj, v_proj...). La bibliothèque PEFT de Hugging Face fournit LoraConfig et get_peft_model. Les adaptateurs peuvent ensuite être fusionnés dans le modèle de base.",
+      "keywords": "lora qlora peft fine-tuning adaptateurs rang faible quantification 4 bits paramètres entraînables",
+      "source_ids": [
+        "hf_llm",
+        "arxiv_lora",
+        "arxiv_qlora"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "lora:practical",
+      "concept_id": "lora",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "Fine-tuning",
+      "title": "Fine-tuning efficace : LoRA, QLoRA, PEFT - Pratique (code)",
+      "dimension": "practical",
+      "text": "from peft import LoraConfig, get_peft_model\nfrom transformers import AutoModelForCausalLM\nmodel = AutoModelForCausalLM.from_pretrained(\"Qwen/Qwen2.5-0.5B\")\ncfg = LoraConfig(r=8, lora_alpha=16, lora_dropout=0.05,\n                 target_modules=[\"q_proj\", \"v_proj\"], task_type=\"CAUSAL_LM\")\nmodel = get_peft_model(model, cfg)\nmodel.print_trainable_parameters()",
+      "keywords": "lora qlora peft fine-tuning adaptateurs rang faible quantification 4 bits paramètres entraînables",
+      "source_ids": [
+        "hf_llm",
+        "arxiv_lora",
+        "arxiv_qlora"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "rag:theoretical",
+      "concept_id": "rag",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "RAG",
+      "title": "RAG : chunking, embeddings et génération ancrée - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Le RAG (Retrieval-Augmented Generation) conditionne la génération sur des passages récupérés dans une base externe : p(y|x) ≈ Σ_d p(d|x)·p(y|x, d). Il apporte des connaissances à jour, vérifiables et spécifiques sans réentraîner le modèle, et réduit les hallucinations lorsque la réponse est bien ancrée dans les passages.",
+      "keywords": "rag retrieval augmented generation chunking récursif sémantique hiérarchique embeddings dense sparse hallucination ragas fidélité",
+      "source_ids": [
+        "hf_llm",
+        "arxiv_rag",
+        "bge_m3"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "rag:technical",
+      "concept_id": "rag",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "RAG",
+      "title": "RAG : chunking, embeddings et génération ancrée - Technique",
+      "dimension": "technical",
+      "text": "Pipeline : ingestion → découpage (chunking récursif, sémantique, hiérarchique) → embeddings → indexation → récupération → reranking → génération avec citations. Variantes : naive, advanced (réécriture de requête, reranking), hybrid (dense + sparse), agentic. La taille des chunks et leur chevauchement influencent fortement la qualité. Évaluation : RAGAS (fidélité, pertinence de la réponse et du contexte).",
+      "keywords": "rag retrieval augmented generation chunking récursif sémantique hiérarchique embeddings dense sparse hallucination ragas fidélité",
+      "source_ids": [
+        "hf_llm",
+        "arxiv_rag",
+        "bge_m3"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "rag:practical",
+      "concept_id": "rag",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "RAG",
+      "title": "RAG : chunking, embeddings et génération ancrée - Pratique (code)",
+      "dimension": "practical",
+      "text": "def rag_answer(question, retriever, llm, k=4):\n    passages = retriever(question, top_k=k)\n    context = \"\\n\\n\".join(f\"[{p['id']}] {p['text']}\" for p in passages)\n    prompt = (\"Réponds uniquement avec le contexte et cite les sources.\\n\\n\"\n              f\"Contexte:\\n{context}\\n\\nQuestion: {question}\")\n    return llm(prompt)",
+      "keywords": "rag retrieval augmented generation chunking récursif sémantique hiérarchique embeddings dense sparse hallucination ragas fidélité",
+      "source_ids": [
+        "hf_llm",
+        "arxiv_rag",
+        "bge_m3"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "rrf:theoretical",
+      "concept_id": "rrf",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "Retrieval",
+      "title": "Recherche hybride, RRF et reranking - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "La recherche hybride combine une récupération lexicale (BM25, représentation creuse) et une récupération dense (embeddings). La Reciprocal Rank Fusion fusionne les classements sans calibrer les scores : RRF(d) = Σ_r 1/(k + rang_r(d)), avec k ≈ 60.",
+      "keywords": "rrf reciprocal rank fusion bm25 recherche hybride dense sparse reranking cross-encoder bi-encoder bge-m3 reranker",
+      "source_ids": [
+        "bge_m3",
+        "bge_reranker"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "rrf:technical",
+      "concept_id": "rrf",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "Retrieval",
+      "title": "Recherche hybride, RRF et reranking - Technique",
+      "dimension": "technical",
+      "text": "BM25 excelle sur les termes exacts, identifiants et sigles ; la recherche dense sur les paraphrases. La RRF est robuste car elle n'utilise que les rangs. Un cross-encodeur (par exemple bge-reranker) reclasse ensuite les k premiers candidats : plus précis qu'un bi-encodeur, mais plus coûteux. BGE-M3 produit des représentations denses, creuses et multi-vecteurs.",
+      "keywords": "rrf reciprocal rank fusion bm25 recherche hybride dense sparse reranking cross-encoder bi-encoder bge-m3 reranker",
+      "source_ids": [
+        "bge_m3",
+        "bge_reranker"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "rrf:practical",
+      "concept_id": "rrf",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "Retrieval",
+      "title": "Recherche hybride, RRF et reranking - Pratique (code)",
+      "dimension": "practical",
+      "text": "def rrf(rankings, k=60):\n    scores = {}\n    for ranking in rankings:   # chaque classement : liste d'identifiants triés\n        for rank, doc_id in enumerate(ranking, start=1):\n            scores[doc_id] = scores.get(doc_id, 0.0) + 1.0 / (k + rank)\n    return sorted(scores, key=scores.get, reverse=True)\nprint(rrf([[\"a\", \"b\", \"c\"], [\"b\", \"c\", \"a\"]]))",
+      "keywords": "rrf reciprocal rank fusion bm25 recherche hybride dense sparse reranking cross-encoder bi-encoder bge-m3 reranker",
+      "source_ids": [
+        "bge_m3",
+        "bge_reranker"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "hnsw:theoretical",
+      "concept_id": "hnsw",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "Indexation",
+      "title": "Indexation vectorielle : HNSW et Qdrant - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "HNSW (Hierarchical Navigable Small World) est un index de plus proches voisins approchés fondé sur un graphe à plusieurs couches : les couches hautes, éparses, permettent de naviguer vite vers la bonne région ; la couche 0 contient tous les points. La recherche est gloutonne et descend de couche en couche, avec une complexité empirique logarithmique.",
+      "keywords": "hnsw qdrant index vectoriel plus proches voisins approchés graphe ef m distance cosinus base vectorielle",
+      "source_ids": [
+        "arxiv_hnsw",
+        "bge_m3"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "hnsw:technical",
+      "concept_id": "hnsw",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "Indexation",
+      "title": "Indexation vectorielle : HNSW et Qdrant - Technique",
+      "dimension": "technical",
+      "text": "Paramètres : M (nombre de voisins par nœud), ef_construction et ef (taille de la liste de candidats à la recherche) : plus ef est grand, meilleur est le rappel, mais plus la requête est lente. Qdrant utilise HNSW pour ses index vectoriels ; la distance (cosinus, produit scalaire, euclidienne) est fixée à la création de la collection.",
+      "keywords": "hnsw qdrant index vectoriel plus proches voisins approchés graphe ef m distance cosinus base vectorielle",
+      "source_ids": [
+        "arxiv_hnsw",
+        "bge_m3"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "hnsw:practical",
+      "concept_id": "hnsw",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "Indexation",
+      "title": "Indexation vectorielle : HNSW et Qdrant - Pratique (code)",
+      "dimension": "practical",
+      "text": "from qdrant_client import QdrantClient\nfrom qdrant_client.models import Distance, VectorParams, PointStruct\nclient = QdrantClient(\":memory:\")\nclient.create_collection(\"cours\", vectors_config=VectorParams(size=4, distance=Distance.COSINE))\nclient.upsert(\"cours\", points=[PointStruct(id=1, vector=[0.1, 0.2, 0.3, 0.4], payload={\"texte\": \"...\"})])\nhits = client.query_points(\"cours\", query=[0.1, 0.2, 0.3, 0.4], limit=3).points",
+      "keywords": "hnsw qdrant index vectoriel plus proches voisins approchés graphe ef m distance cosinus base vectorielle",
+      "source_ids": [
+        "arxiv_hnsw",
+        "bge_m3"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "sampling:theoretical",
+      "concept_id": "sampling",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "Génération",
+      "title": "Génération : température, Top-K, Top-P - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "À chaque étape, le LLM produit des logits zᵢ ; la probabilité du token i est softmax(zᵢ/T). Une température T < 1 rend la distribution plus piquée (plus déterministe), T > 1 l'aplatit. Top-K ne conserve que les K tokens les plus probables ; Top-P (nucleus) conserve le plus petit ensemble dont la probabilité cumulée dépasse P.",
+      "keywords": "température temperature top-k top-p nucleus sampling décodage glouton beam search logits softmax",
+      "source_ids": [
+        "hf_llm"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "sampling:technical",
+      "concept_id": "sampling",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "Génération",
+      "title": "Génération : température, Top-K, Top-P - Technique",
+      "dimension": "technical",
+      "text": "Quand T tend vers 0, on retrouve le décodage glouton. Top-K et Top-P se combinent avec la température ; on renormalise après le filtrage. Pour des sorties factuelles ou structurées, on choisit une température basse ; pour la créativité, plus élevée. Le beam search est surtout employé en traduction et en résumé.",
+      "keywords": "température temperature top-k top-p nucleus sampling décodage glouton beam search logits softmax",
+      "source_ids": [
+        "hf_llm"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "sampling:practical",
+      "concept_id": "sampling",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "Génération",
+      "title": "Génération : température, Top-K, Top-P - Pratique (code)",
+      "dimension": "practical",
+      "text": "import numpy as np\ndef sample(logits, T=0.8, top_k=50, top_p=0.9):\n    logits = np.asarray(logits, dtype=float) / T\n    if top_k:\n        kth = np.sort(logits)[-min(top_k, len(logits))]\n        logits = np.where(logits < kth, -np.inf, logits)\n    p = np.exp(logits - logits.max()); p /= p.sum()\n    order = np.argsort(-p); cum = np.cumsum(p[order])\n    keep = order[: np.searchsorted(cum, top_p) + 1]\n    q = np.zeros_like(p); q[keep] = p[keep]; q /= q.sum()\n    return np.random.choice(len(q), p=q)",
+      "keywords": "température temperature top-k top-p nucleus sampling décodage glouton beam search logits softmax",
+      "source_ids": [
+        "hf_llm"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "decorators:theoretical",
+      "concept_id": "decorators",
+      "subject": "python",
+      "subject_name": "Python",
+      "chapter": "Programmation avancée",
+      "title": "Décorateurs - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Un décorateur est un appelable qui prend une fonction et en renvoie une autre ; la syntaxe @deco placée au-dessus de def f équivaut à f = deco(f). Il repose sur le fait que les fonctions sont des objets de première classe et sur les fermetures (closures).",
+      "keywords": "décorateur decorator functools wraps fermeture closure fonction de première classe",
+      "source_ids": [
+        "python_tuto"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "decorators:technical",
+      "concept_id": "decorators",
+      "subject": "python",
+      "subject_name": "Python",
+      "chapter": "Programmation avancée",
+      "title": "Décorateurs - Technique",
+      "dimension": "technical",
+      "text": "On utilise functools.wraps pour conserver le nom et la docstring de la fonction décorée. Un décorateur paramétré est une fonction qui retourne un décorateur (trois niveaux d'imbrication). Un décorateur peut aussi être une classe qui définit __call__.",
+      "keywords": "décorateur decorator functools wraps fermeture closure fonction de première classe",
+      "source_ids": [
+        "python_tuto"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "decorators:practical",
+      "concept_id": "decorators",
+      "subject": "python",
+      "subject_name": "Python",
+      "chapter": "Programmation avancée",
+      "title": "Décorateurs - Pratique (code)",
+      "dimension": "practical",
+      "text": "import functools, time\ndef timer(fn):\n    @functools.wraps(fn)\n    def wrapper(*args, **kwargs):\n        t0 = time.perf_counter()\n        try:\n            return fn(*args, **kwargs)\n        finally:\n            print(f\"{fn.__name__}: {time.perf_counter() - t0:.4f}s\")\n    return wrapper\n\n@timer\ndef work(n):\n    return sum(range(n))",
+      "keywords": "décorateur decorator functools wraps fermeture closure fonction de première classe",
+      "source_ids": [
+        "python_tuto"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "generators:theoretical",
+      "concept_id": "generators",
+      "subject": "python",
+      "subject_name": "Python",
+      "chapter": "Programmation avancée",
+      "title": "Générateurs et itérateurs - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Un générateur est un itérateur défini par une fonction contenant yield. L'exécution est suspendue à chaque yield et reprise à l'appel suivant de next() : les valeurs sont produites paresseusement, sans stocker toute la séquence en mémoire.",
+      "keywords": "générateur generator yield itérateur iterator next stopiteration yield from paresseux expression génératrice",
+      "source_ids": [
+        "python_tuto"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "generators:technical",
+      "concept_id": "generators",
+      "subject": "python",
+      "subject_name": "Python",
+      "chapter": "Programmation avancée",
+      "title": "Générateurs et itérateurs - Technique",
+      "dimension": "technical",
+      "text": "Protocole d'itération : __iter__ et __next__, StopIteration à la fin. Les expressions génératrices (x*x for x in data) en sont la forme compacte. yield from délègue à un sous-générateur. Cas d'usage : lire de gros fichiers par blocs, traiter des flux de données.",
+      "keywords": "générateur generator yield itérateur iterator next stopiteration yield from paresseux expression génératrice",
+      "source_ids": [
+        "python_tuto"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "generators:practical",
+      "concept_id": "generators",
+      "subject": "python",
+      "subject_name": "Python",
+      "chapter": "Programmation avancée",
+      "title": "Générateurs et itérateurs - Pratique (code)",
+      "dimension": "practical",
+      "text": "def read_chunks(path, size=1000):\n    with open(path, encoding=\"utf-8\") as f:\n        buf = []\n        for line in f:\n            buf.append(line)\n            if len(buf) == size:\n                yield buf\n                buf = []\n        if buf:\n            yield buf\n\nsquares = (x * x for x in range(10**6))   # rien n'est calculé tant qu'on n'itère pas\nprint(next(squares))",
+      "keywords": "générateur generator yield itérateur iterator next stopiteration yield from paresseux expression génératrice",
+      "source_ids": [
+        "python_tuto"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "context_managers:theoretical",
+      "concept_id": "context_managers",
+      "subject": "python",
+      "subject_name": "Python",
+      "chapter": "Fichiers",
+      "title": "Gestionnaires de contexte (with) - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Un gestionnaire de contexte garantit la libération d'une ressource : with obj as x: appelle obj.__enter__() à l'entrée et obj.__exit__(exc_type, exc, tb) à la sortie, même en cas d'exception dans le bloc.",
+      "keywords": "context manager with enter exit contextlib contextmanager ressource fichier exception",
+      "source_ids": [
+        "python_tuto"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "context_managers:technical",
+      "concept_id": "context_managers",
+      "subject": "python",
+      "subject_name": "Python",
+      "chapter": "Fichiers",
+      "title": "Gestionnaires de contexte (with) - Technique",
+      "dimension": "technical",
+      "text": "On les écrit avec une classe (__enter__ / __exit__) ou avec @contextlib.contextmanager et un yield dans un try/finally. __exit__ peut supprimer l'exception en renvoyant True (à utiliser avec précaution). contextlib.ExitStack gère un nombre dynamique de contextes.",
+      "keywords": "context manager with enter exit contextlib contextmanager ressource fichier exception",
+      "source_ids": [
+        "python_tuto"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "context_managers:practical",
+      "concept_id": "context_managers",
+      "subject": "python",
+      "subject_name": "Python",
+      "chapter": "Fichiers",
+      "title": "Gestionnaires de contexte (with) - Pratique (code)",
+      "dimension": "practical",
+      "text": "from contextlib import contextmanager\nimport time\n\n@contextmanager\ndef chrono(label):\n    t0 = time.perf_counter()\n    try:\n        yield\n    finally:\n        print(label, time.perf_counter() - t0)\n\nwith chrono(\"somme\"):\n    sum(range(10**6))",
+      "keywords": "context manager with enter exit contextlib contextmanager ressource fichier exception",
+      "source_ids": [
+        "python_tuto"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "asyncio:theoretical",
+      "concept_id": "asyncio",
+      "subject": "python",
+      "subject_name": "Python",
+      "chapter": "Asynchrone",
+      "title": "Programmation asynchrone : async, await, asyncio - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "asyncio fournit une concurrence coopérative sur un seul thread : une coroutine (async def) s'exécute jusqu'à un await, où elle rend la main à la boucle d'événements. C'est efficace pour les tâches liées aux entrées/sorties, mais pas pour le calcul intensif (limité par le GIL).",
+      "keywords": "asyncio async await coroutine boucle d'événements concurrence gather taskgroup gil entrées sorties",
+      "source_ids": [
+        "python_tuto"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "asyncio:technical",
+      "concept_id": "asyncio",
+      "subject": "python",
+      "subject_name": "Python",
+      "chapter": "Asynchrone",
+      "title": "Programmation asynchrone : async, await, asyncio - Technique",
+      "dimension": "technical",
+      "text": "asyncio.run() lance la boucle ; asyncio.gather() et asyncio.TaskGroup (Python 3.11+) exécutent des coroutines de façon concurrente. Il ne faut jamais bloquer la boucle avec du code synchrone (time.sleep, requests) : on utilise asyncio.sleep, une bibliothèque asynchrone ou asyncio.to_thread. Les sémaphores limitent la concurrence.",
+      "keywords": "asyncio async await coroutine boucle d'événements concurrence gather taskgroup gil entrées sorties",
+      "source_ids": [
+        "python_tuto"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "asyncio:practical",
+      "concept_id": "asyncio",
+      "subject": "python",
+      "subject_name": "Python",
+      "chapter": "Asynchrone",
+      "title": "Programmation asynchrone : async, await, asyncio - Pratique (code)",
+      "dimension": "practical",
+      "text": "import asyncio\nasync def fetch(i):\n    await asyncio.sleep(1)\n    return i * 2\n\nasync def main():\n    return await asyncio.gather(*(fetch(i) for i in range(5)))\n\nprint(asyncio.run(main()))   # environ 1 s au lieu de 5 s",
+      "keywords": "asyncio async await coroutine boucle d'événements concurrence gather taskgroup gil entrées sorties",
+      "source_ids": [
+        "python_tuto"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "pytest:theoretical",
+      "concept_id": "pytest",
+      "subject": "python",
+      "subject_name": "Python",
+      "chapter": "Tests",
+      "title": "Tests unitaires avec pytest - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Un test unitaire vérifie une petite unité de code de façon isolée, déterministe et automatisée. Le schéma Arrange-Act-Assert structure le test. pytest découvre les fichiers test_*.py et les fonctions test_*, et utilise l'instruction assert native.",
+      "keywords": "pytest test unitaire fixture parametrize raises monkeypatch mock assert couverture arrange act assert",
+      "source_ids": [
+        "python_tuto"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "pytest:technical",
+      "concept_id": "pytest",
+      "subject": "python",
+      "subject_name": "Python",
+      "chapter": "Tests",
+      "title": "Tests unitaires avec pytest - Technique",
+      "dimension": "technical",
+      "text": "Les fixtures (@pytest.fixture) fournissent des ressources partagées ; @pytest.mark.parametrize exécute un même test avec plusieurs jeux de données ; pytest.raises vérifie qu'une exception est levée ; monkeypatch et unittest.mock isolent les dépendances externes. Le plugin pytest-cov mesure la couverture.",
+      "keywords": "pytest test unitaire fixture parametrize raises monkeypatch mock assert couverture arrange act assert",
+      "source_ids": [
+        "python_tuto"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "pytest:practical",
+      "concept_id": "pytest",
+      "subject": "python",
+      "subject_name": "Python",
+      "chapter": "Tests",
+      "title": "Tests unitaires avec pytest - Pratique (code)",
+      "dimension": "practical",
+      "text": "import pytest\n\ndef diviser(a, b):\n    if b == 0:\n        raise ZeroDivisionError(\"b nul\")\n    return a / b\n\n@pytest.mark.parametrize(\"a,b,attendu\", [(4, 2, 2), (9, 3, 3)])\ndef test_diviser(a, b, attendu):\n    assert diviser(a, b) == attendu\n\ndef test_zero():\n    with pytest.raises(ZeroDivisionError):\n        diviser(1, 0)",
+      "keywords": "pytest test unitaire fixture parametrize raises monkeypatch mock assert couverture arrange act assert",
+      "source_ids": [
+        "python_tuto"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "logistic_regression:theoretical",
+      "concept_id": "logistic_regression",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Modèles linéaires",
+      "title": "Régression logistique - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "La régression logistique modélise P(y=1|x) = σ(wᵀx + b) avec σ(z) = 1/(1 + e^{−z}). Les paramètres maximisent la vraisemblance, c'est-à-dire minimisent l'entropie croisée L = −(1/n) Σ [yᵢ log pᵢ + (1 − yᵢ) log(1 − pᵢ)]. Cette perte est convexe et son gradient vaut (1/n) Xᵀ(p − y). Le log-odds log(p/(1 − p)) = wᵀx + b est linéaire en x : exp(wⱼ) est le rapport de cotes associé à une unité de xⱼ.",
+      "keywords": "régression logistique logistic regression sigmoïde entropie croisée maximum de vraisemblance log-odds rapport de cotes classification binaire softmax",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "logistic_regression:technical",
+      "concept_id": "logistic_regression",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Modèles linéaires",
+      "title": "Régression logistique - Technique",
+      "dimension": "technical",
+      "text": "Il n'existe pas de solution fermée : on optimise par descente de gradient, L-BFGS ou Newton (IRLS). Le cas multiclasse utilise le softmax. En scikit-learn, LogisticRegression applique par défaut une pénalité L2 (paramètre C = 1/λ). Sur des données linéairement séparables, les poids divergent sans régularisation. Le seuil de décision par défaut est 0,5 ; on l'ajuste selon le coût des erreurs.",
+      "keywords": "régression logistique logistic regression sigmoïde entropie croisée maximum de vraisemblance log-odds rapport de cotes classification binaire softmax",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "logistic_regression:practical",
+      "concept_id": "logistic_regression",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Modèles linéaires",
+      "title": "Régression logistique - Pratique (code)",
+      "dimension": "practical",
+      "text": "from sklearn.linear_model import LogisticRegression\nfrom sklearn.pipeline import make_pipeline\nfrom sklearn.preprocessing import StandardScaler\nfrom sklearn.datasets import load_breast_cancer\nX, y = load_breast_cancer(return_X_y=True)\nclf = make_pipeline(StandardScaler(), LogisticRegression(C=1.0, max_iter=1000)).fit(X, y)\nprint(clf.predict_proba(X[:2]))",
+      "keywords": "régression logistique logistic regression sigmoïde entropie croisée maximum de vraisemblance log-odds rapport de cotes classification binaire softmax",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "logistic_regression:comparative",
+      "concept_id": "logistic_regression",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Modèles linéaires",
+      "title": "Régression logistique - Comparatif",
+      "dimension": "comparative",
+      "text": "Contrairement à la régression linéaire, la sortie est une probabilité et la perte est l'entropie croisée, non l'erreur quadratique. Face au SVM, elle fournit naturellement des probabilités mais optimise la perte logistique plutôt que la marge. Face aux forêts aléatoires ou au boosting, elle est plus interprétable mais ne capture pas d'interactions non linéaires sans ingénierie des variables.",
+      "keywords": "régression logistique logistic regression sigmoïde entropie croisée maximum de vraisemblance log-odds rapport de cotes classification binaire softmax",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "logistic_regression:critical",
+      "concept_id": "logistic_regression",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Modèles linéaires",
+      "title": "Régression logistique - Limites et bonnes pratiques",
+      "dimension": "critical",
+      "text": "Limites : frontière de décision linéaire, sensibilité à la multicolinéarité et aux valeurs aberrantes, probabilités mal calibrées si le modèle est mal spécifié. Erreurs fréquentes : oublier de standardiser avec une pénalité, interpréter les coefficients sans tenir compte de l'échelle, utiliser l'exactitude sur des classes déséquilibrées.",
+      "keywords": "régression logistique logistic regression sigmoïde entropie croisée maximum de vraisemblance log-odds rapport de cotes classification binaire softmax",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "xgboost:theoretical",
+      "concept_id": "xgboost",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Ensemble Learning",
+      "title": "Gradient Boosting et XGBoost - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Le gradient boosting construit un modèle additif F_m(x) = F_{m−1}(x) + η f_m(x) où chaque arbre f_m corrige les erreurs du précédent. XGBoost minimise un objectif régularisé Obj = Σ l(yᵢ, ŷᵢ) + Σ_k Ω(f_k) avec Ω(f) = γT + ½λΣ wⱼ² (T feuilles de poids wⱼ). Par approximation de Taylor du second ordre, avec gᵢ = ∂l/∂ŷ et hᵢ = ∂²l/∂ŷ², le poids optimal d'une feuille est w* = −G/(H + λ) et le gain d'une séparation vaut ½[G_L²/(H_L + λ) + G_R²/(H_R + λ) − (G_L + G_R)²/(H_L + H_R + λ)] − γ.",
+      "keywords": "xgboost gradient boosting lightgbm catboost arbres hessien taylor second ordre régularisation boosting histogramme early stopping",
+      "source_ids": [
+        "arxiv_xgboost",
+        "xgboost_docs",
+        "lightgbm_docs",
+        "sklearn"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "xgboost:technical",
+      "concept_id": "xgboost",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Ensemble Learning",
+      "title": "Gradient Boosting et XGBoost - Technique",
+      "dimension": "technical",
+      "text": "À chaque nœud, l'algorithme cherche gloutonnement la meilleure séparation, par recherche exacte ou par histogrammes (tree_method=\"hist\"). Il gère nativement les valeurs manquantes (direction par défaut apprise), le shrinkage (learning_rate), le sous-échantillonnage des lignes et des colonnes et l'arrêt anticipé sur un jeu de validation. Hyperparamètres clés : n_estimators, learning_rate, max_depth, min_child_weight, subsample, colsample_bytree, reg_lambda, gamma. scale_pos_weight compense le déséquilibre des classes.",
+      "keywords": "xgboost gradient boosting lightgbm catboost arbres hessien taylor second ordre régularisation boosting histogramme early stopping",
+      "source_ids": [
+        "arxiv_xgboost",
+        "xgboost_docs",
+        "lightgbm_docs",
+        "sklearn"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "xgboost:practical",
+      "concept_id": "xgboost",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Ensemble Learning",
+      "title": "Gradient Boosting et XGBoost - Pratique (code)",
+      "dimension": "practical",
+      "text": "import xgboost as xgb\nfrom sklearn.datasets import load_breast_cancer\nfrom sklearn.model_selection import train_test_split\nX, y = load_breast_cancer(return_X_y=True)\nX_tr, X_va, y_tr, y_va = train_test_split(X, y, random_state=0)\nmodel = xgb.XGBClassifier(n_estimators=500, learning_rate=0.05, max_depth=4, subsample=0.8,\n                          colsample_bytree=0.8, eval_metric=\"auc\", early_stopping_rounds=30)\nmodel.fit(X_tr, y_tr, eval_set=[(X_va, y_va)], verbose=False)\nprint(model.best_iteration, model.score(X_va, y_va))",
+      "keywords": "xgboost gradient boosting lightgbm catboost arbres hessien taylor second ordre régularisation boosting histogramme early stopping",
+      "source_ids": [
+        "arxiv_xgboost",
+        "xgboost_docs",
+        "lightgbm_docs",
+        "sklearn"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "xgboost:comparative",
+      "concept_id": "xgboost",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Ensemble Learning",
+      "title": "Gradient Boosting et XGBoost - Comparatif",
+      "dimension": "comparative",
+      "text": "XGBoost, LightGBM et CatBoost sont trois implémentations du gradient boosting d'arbres. XGBoost croît les arbres par niveau (level-wise) par défaut ; LightGBM les croît feuille par feuille (leaf-wise) et accélère l'apprentissage sur de gros volumes avec GOSS et EFB ; CatBoost traite nativement les variables catégorielles par un encodage ordonné et des arbres symétriques. Contrairement à la forêt aléatoire, qui moyenne des arbres indépendants pour réduire la variance, le boosting entraîne les arbres séquentiellement pour réduire le biais, avec un risque de surapprentissage plus élevé.",
+      "keywords": "xgboost gradient boosting lightgbm catboost arbres hessien taylor second ordre régularisation boosting histogramme early stopping",
+      "source_ids": [
+        "arxiv_xgboost",
+        "xgboost_docs",
+        "lightgbm_docs",
+        "sklearn"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "xgboost:critical",
+      "concept_id": "xgboost",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Ensemble Learning",
+      "title": "Gradient Boosting et XGBoost - Limites et bonnes pratiques",
+      "dimension": "critical",
+      "text": "Limites : réglage délicat des hyperparamètres, surapprentissage sans arrêt anticipé, entraînement séquentiel moins parallélisable que la forêt aléatoire, résultats moins bons que le deep learning sur images ou texte brut. Bonnes pratiques : learning_rate faible avec arrêt anticipé, validation croisée stratifiée, aucune fuite de données dans l'encodage, mesurer l'AUC ou l'average precision sur des classes déséquilibrées.",
+      "keywords": "xgboost gradient boosting lightgbm catboost arbres hessien taylor second ordre régularisation boosting histogramme early stopping",
+      "source_ids": [
+        "arxiv_xgboost",
+        "xgboost_docs",
+        "lightgbm_docs",
+        "sklearn"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "clustering:theoretical",
+      "concept_id": "clustering",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Non supervisé",
+      "title": "Clustering : K-means, DBSCAN, hiérarchique - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "K-means minimise l'inertie Σ_k Σ_{x∈C_k} ‖x − μ_k‖². L'algorithme de Lloyd alterne l'affectation au centre le plus proche et le recalcul des centres ; l'inertie décroît à chaque itération mais converge vers un minimum local, d'où l'initialisation k-means++. DBSCAN regroupe selon la densité : un point cœur a au moins minPts voisins dans un rayon ε ; les clusters sont les ensembles de points denses-accessibles, les autres points sont du bruit. Le clustering hiérarchique agglomératif fusionne itérativement les deux clusters les plus proches selon un critère de liaison (simple, complète, moyenne, Ward).",
+      "keywords": "clustering k-means kmeans dbscan clustering hiérarchique silhouette inertie non supervisé densité dendrogramme ward",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "clustering:technical",
+      "concept_id": "clustering",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Non supervisé",
+      "title": "Clustering : K-means, DBSCAN, hiérarchique - Technique",
+      "dimension": "technical",
+      "text": "K-means : complexité O(n·k·d) par itération, k à fixer (méthode du coude, silhouette), hypothèse de clusters convexes de variance comparable, sensibilité à l'échelle des variables. DBSCAN : pas de k à choisir, formes arbitraires et détection du bruit ; paramètres ε (graphe des k-distances) et min_samples, difficulté avec des densités variables. Hiérarchique : produit un dendrogramme, coût mémoire en O(n²).",
+      "keywords": "clustering k-means kmeans dbscan clustering hiérarchique silhouette inertie non supervisé densité dendrogramme ward",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "clustering:practical",
+      "concept_id": "clustering",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Non supervisé",
+      "title": "Clustering : K-means, DBSCAN, hiérarchique - Pratique (code)",
+      "dimension": "practical",
+      "text": "from sklearn.cluster import KMeans, DBSCAN\nfrom sklearn.datasets import make_moons\nfrom sklearn.metrics import silhouette_score\nX, _ = make_moons(n_samples=300, noise=0.05, random_state=0)\nkm = KMeans(n_clusters=2, n_init=10, random_state=0).fit(X)\ndb = DBSCAN(eps=0.2, min_samples=5).fit(X)\nprint(silhouette_score(X, km.labels_), set(db.labels_))",
+      "keywords": "clustering k-means kmeans dbscan clustering hiérarchique silhouette inertie non supervisé densité dendrogramme ward",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "clustering:comparative",
+      "concept_id": "clustering",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Non supervisé",
+      "title": "Clustering : K-means, DBSCAN, hiérarchique - Comparatif",
+      "dimension": "comparative",
+      "text": "K-means suppose des clusters sphériques et exige k ; DBSCAN trouve des formes quelconques et isole le bruit mais supporte mal les densités hétérogènes ; le hiérarchique donne toute la structure imbriquée mais passe mal à l'échelle. Sur make_moons, K-means découpe mal les deux croissants alors que DBSCAN les retrouve.",
+      "keywords": "clustering k-means kmeans dbscan clustering hiérarchique silhouette inertie non supervisé densité dendrogramme ward",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "clustering:critical",
+      "concept_id": "clustering",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Non supervisé",
+      "title": "Clustering : K-means, DBSCAN, hiérarchique - Limites et bonnes pratiques",
+      "dimension": "critical",
+      "text": "Limites : la qualité dépend fortement de la mise à l'échelle et de la distance choisie, la malédiction de la dimension dégrade les distances (réduire d'abord par ACP), et la silhouette favorise les clusters convexes. Il n'existe pas de vérité terrain : valider avec plusieurs indices et l'interprétation métier.",
+      "keywords": "clustering k-means kmeans dbscan clustering hiérarchique silhouette inertie non supervisé densité dendrogramme ward",
+      "source_ids": [
+        "sklearn",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "als:theoretical",
+      "concept_id": "als",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Systèmes de recommandation",
+      "title": "Factorisation matricielle et ALS - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "La factorisation matricielle approxime la matrice d'évaluations R (utilisateurs × articles) par PQᵀ avec P ∈ ℝ^{m×k} et Q ∈ ℝ^{n×k}. ALS (Alternating Least Squares) minimise Σ_{(u,i) observé} (r_ui − p_uᵀq_i)² + λ(‖p_u‖² + ‖q_i‖²) en alternant : à Q fixé, chaque p_u est la solution d'une régression ridge, p_u = (Q_uᵀQ_u + λI)⁻¹Q_uᵀr_u ; on fait de même pour chaque q_i à P fixé. Chaque sous-problème est convexe, donc la perte ne peut pas augmenter.",
+      "keywords": "als alternating least squares factorisation matricielle recommandation filtrage collaboratif svd retours implicites démarrage à froid",
+      "source_ids": [
+        "spark_cf",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "als:technical",
+      "concept_id": "als",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Systèmes de recommandation",
+      "title": "Factorisation matricielle et ALS - Technique",
+      "dimension": "technical",
+      "text": "ALS se parallélise naturellement car les p_u sont indépendants entre eux (Spark MLlib). Pour des retours implicites (clics, vues), la variante d'Hu, Koren et Volinsky pondère les observations par une confiance c_ui = 1 + αr_ui. Hyperparamètres : rang k, régularisation λ, nombre d'itérations, α. Le démarrage à froid (nouvel utilisateur ou article) n'est pas résolu par la factorisation seule.",
+      "keywords": "als alternating least squares factorisation matricielle recommandation filtrage collaboratif svd retours implicites démarrage à froid",
+      "source_ids": [
+        "spark_cf",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "als:practical",
+      "concept_id": "als",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Systèmes de recommandation",
+      "title": "Factorisation matricielle et ALS - Pratique (code)",
+      "dimension": "practical",
+      "text": "import numpy as np\ndef als(R, mask, k=5, lam=0.1, iters=20):\n    m, n = R.shape\n    rng = np.random.default_rng(0)\n    P, Q = rng.normal(size=(m, k)), rng.normal(size=(n, k))\n    for _ in range(iters):\n        for u in range(m):\n            idx = mask[u]\n            P[u] = np.linalg.solve(Q[idx].T @ Q[idx] + lam * np.eye(k), Q[idx].T @ R[u, idx])\n        for i in range(n):\n            idx = mask[:, i]\n            Q[i] = np.linalg.solve(P[idx].T @ P[idx] + lam * np.eye(k), P[idx].T @ R[idx, i])\n    return P, Q",
+      "keywords": "als alternating least squares factorisation matricielle recommandation filtrage collaboratif svd retours implicites démarrage à froid",
+      "source_ids": [
+        "spark_cf",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "als:comparative",
+      "concept_id": "als",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Systèmes de recommandation",
+      "title": "Factorisation matricielle et ALS - Comparatif",
+      "dimension": "comparative",
+      "text": "ALS et SGD résolvent le même problème : ALS converge en peu d'itérations et se parallélise bien, SGD est plus simple et adapté au flux de données. Face au filtrage collaboratif par voisinage (kNN), la factorisation généralise mieux sur des matrices creuses mais est moins explicable.",
+      "keywords": "als alternating least squares factorisation matricielle recommandation filtrage collaboratif svd retours implicites démarrage à froid",
+      "source_ids": [
+        "spark_cf",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "als:critical",
+      "concept_id": "als",
+      "subject": "ml",
+      "subject_name": "Machine Learning",
+      "chapter": "Systèmes de recommandation",
+      "title": "Factorisation matricielle et ALS - Limites et bonnes pratiques",
+      "dimension": "critical",
+      "text": "Limites : démarrage à froid, biais de popularité, matrice très creuse, hyperparamètres sensibles. Évaluer avec un découpage temporel plutôt qu'aléatoire et des métriques de classement (NDCG@K, MAP@K) plutôt que le seul RMSE.",
+      "keywords": "als alternating least squares factorisation matricielle recommandation filtrage collaboratif svd retours implicites démarrage à froid",
+      "source_ids": [
+        "spark_cf",
+        "google_mlcc"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "tokenization:theoretical",
+      "concept_id": "tokenization",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Prétraitement",
+      "title": "Tokenisation (BPE, WordPiece), stemming et lemmatisation - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "La tokenisation découpe le texte en unités (tokens). Le BPE (Byte Pair Encoding) part des caractères (ou des octets) et fusionne itérativement la paire de symboles adjacents la plus fréquente du corpus jusqu'à atteindre la taille de vocabulaire voulue ; les règles de fusion apprises, appliquées dans l'ordre, tokenisent un nouveau texte. WordPiece choisit les fusions qui maximisent la vraisemblance du corpus ; Unigram part d'un grand vocabulaire et l'élague selon un modèle de langage unigramme.",
+      "keywords": "tokenisation tokenization bpe byte pair encoding wordpiece unigram sous-mots stemming lemmatisation vocabulaire tokenizer",
+      "source_ids": [
+        "cs224n",
+        "hf_llm",
+        "arxiv_bpe"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "tokenization:technical",
+      "concept_id": "tokenization",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Prétraitement",
+      "title": "Tokenisation (BPE, WordPiece), stemming et lemmatisation - Technique",
+      "dimension": "technical",
+      "text": "Les sous-mots évitent les mots hors vocabulaire avec un vocabulaire de 30 000 à 150 000 tokens. Le BPE au niveau des octets (GPT-2 et successeurs) couvre tout texte sans token inconnu. Le tokenizer fait partie du modèle : il faut utiliser celui du modèle pré-entraîné. Il influence le coût (nombre de tokens), la longueur de contexte effective et les performances sur les langues peu représentées. Stemming et lemmatisation sont des normalisations linguistiques distinctes, utiles pour les approches par sacs de mots.",
+      "keywords": "tokenisation tokenization bpe byte pair encoding wordpiece unigram sous-mots stemming lemmatisation vocabulaire tokenizer",
+      "source_ids": [
+        "cs224n",
+        "hf_llm",
+        "arxiv_bpe"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "tokenization:practical",
+      "concept_id": "tokenization",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Prétraitement",
+      "title": "Tokenisation (BPE, WordPiece), stemming et lemmatisation - Pratique (code)",
+      "dimension": "practical",
+      "text": "from transformers import AutoTokenizer\ntok = AutoTokenizer.from_pretrained(\"Qwen/Qwen2.5-0.5B\")\nids = tok(\"Approfondissement pédagogique\")[\"input_ids\"]\nprint(tok.convert_ids_to_tokens(ids), len(ids))",
+      "keywords": "tokenisation tokenization bpe byte pair encoding wordpiece unigram sous-mots stemming lemmatisation vocabulaire tokenizer",
+      "source_ids": [
+        "cs224n",
+        "hf_llm",
+        "arxiv_bpe"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "tokenization:comparative",
+      "concept_id": "tokenization",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Prétraitement",
+      "title": "Tokenisation (BPE, WordPiece), stemming et lemmatisation - Comparatif",
+      "dimension": "comparative",
+      "text": "Par mots : simple mais vocabulaire énorme et mots inconnus ; par caractères : aucun mot inconnu mais séquences très longues ; par sous-mots (BPE, WordPiece, Unigram) : compromis standard des LLM. Le stemming coupe les suffixes par règles (rapide, imprécis) ; la lemmatisation ramène à la forme canonique avec un lexique (plus précise, plus coûteuse).",
+      "keywords": "tokenisation tokenization bpe byte pair encoding wordpiece unigram sous-mots stemming lemmatisation vocabulaire tokenizer",
+      "source_ids": [
+        "cs224n",
+        "hf_llm",
+        "arxiv_bpe"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "tokenization:critical",
+      "concept_id": "tokenization",
+      "subject": "nlp",
+      "subject_name": "NLP",
+      "chapter": "Prétraitement",
+      "title": "Tokenisation (BPE, WordPiece), stemming et lemmatisation - Limites et bonnes pratiques",
+      "dimension": "critical",
+      "text": "Limites : un même texte donne des nombres de tokens très différents selon la langue ; les nombres et le code sont découpés de façon irrégulière ; espaces et majuscules différents changent les tokens. Erreur fréquente : tronquer en caractères au lieu de tokens.",
+      "keywords": "tokenisation tokenization bpe byte pair encoding wordpiece unigram sous-mots stemming lemmatisation vocabulaire tokenizer",
+      "source_ids": [
+        "cs224n",
+        "hf_llm",
+        "arxiv_bpe"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "cag:theoretical",
+      "concept_id": "cag",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "CAG",
+      "title": "CAG et KV Cache - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Le CAG (Cache-Augmented Generation) précharge l'ensemble des connaissances dans le contexte du modèle et mémorise une seule fois l'état d'attention correspondant (KV cache) ; chaque requête réutilise ce cache au lieu de récupérer puis recoder des passages. Il supprime l'étape de retrieval, donc ses erreurs, mais exige que la base tienne dans la fenêtre de contexte. Le KV cache d'un Transformer stocke, pour chaque couche, les clés K et les valeurs V des tokens déjà traités : générer le token t ne recalcule pas les t−1 précédents.",
+      "keywords": "cag cache augmented generation kv cache prefix caching contexte long mémoire gpu vllm clés valeurs",
+      "source_ids": [
+        "hf_llm",
+        "arxiv_cag"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "cag:technical",
+      "concept_id": "cag",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "CAG",
+      "title": "CAG et KV Cache - Technique",
+      "dimension": "technical",
+      "text": "La mémoire du KV cache vaut 2 × couches × têtes KV × dimension de tête × longueur × octets par valeur ; elle croît linéairement avec la longueur et la taille de batch. Le prefix caching réutilise le cache d'un préfixe commun entre requêtes (prompt système, documents), ce que proposent des serveurs comme vLLM. GQA et la quantification du cache réduisent la mémoire. Le CAG convient aux corpus petits, stables et partagés ; sinon le RAG reste préférable.",
+      "keywords": "cag cache augmented generation kv cache prefix caching contexte long mémoire gpu vllm clés valeurs",
+      "source_ids": [
+        "hf_llm",
+        "arxiv_cag"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "cag:practical",
+      "concept_id": "cag",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "CAG",
+      "title": "CAG et KV Cache - Pratique (code)",
+      "dimension": "practical",
+      "text": "def kv_cache_bytes(layers, kv_heads, head_dim, seq_len, batch=1, bytes_per_value=2):\n    return 2 * layers * kv_heads * head_dim * seq_len * batch * bytes_per_value\n# exemple chiffré : 28 couches, 4 têtes KV, dimension 128, 8 192 tokens, float16\nprint(kv_cache_bytes(28, 4, 128, 8192) / 2**20, \"Mio\")",
+      "keywords": "cag cache augmented generation kv cache prefix caching contexte long mémoire gpu vllm clés valeurs",
+      "source_ids": [
+        "hf_llm",
+        "arxiv_cag"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "cag:comparative",
+      "concept_id": "cag",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "CAG",
+      "title": "CAG et KV Cache - Comparatif",
+      "dimension": "comparative",
+      "text": "RAG : récupère à chaque requête les passages utiles et passe à l'échelle de grosses bases, mais ajoute latence et erreurs de retrieval. CAG : aucun retrieval et latence faible après préchargement, mais limité par la fenêtre de contexte et à recalculer à chaque mise à jour. Fine-tuning : intègre les connaissances dans les poids sans contexte supplémentaire, mais difficile à mettre à jour et à citer.",
+      "keywords": "cag cache augmented generation kv cache prefix caching contexte long mémoire gpu vllm clés valeurs",
+      "source_ids": [
+        "hf_llm",
+        "arxiv_cag"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "cag:critical",
+      "concept_id": "cag",
+      "subject": "genai_text",
+      "subject_name": "IA générative textuelle",
+      "chapter": "CAG",
+      "title": "CAG et KV Cache - Limites et bonnes pratiques",
+      "dimension": "critical",
+      "text": "Limites : saturation de la fenêtre de contexte, attention dégradée sur de très longs contextes (information perdue au milieu), invalidation du cache à chaque mise à jour du corpus, coût mémoire GPU. Un cache partagé entre utilisateurs ne doit contenir aucune donnée personnelle.",
+      "keywords": "cag cache augmented generation kv cache prefix caching contexte long mémoire gpu vllm clés valeurs",
+      "source_ids": [
+        "hf_llm",
+        "arxiv_cag"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "agent_middleware:theoretical",
+      "concept_id": "agent_middleware",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "Middleware",
+      "title": "Middleware et garde-fous d'agents - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "Le middleware d'agent est une couche qui s'insère autour des étapes de la boucle agentique (avant et après l'appel du modèle, avant et après l'appel d'un outil) pour observer ou modifier l'exécution sans changer la logique métier. Les garde-fous (guardrails) y valident les entrées et sorties : filtrage de contenu, détection d'injection de prompt, masquage de données personnelles, validation de schéma, limites de coût et de nombre d'appels, approbation humaine (human-in-the-loop) pour les actions sensibles.",
+      "keywords": "middleware guardrails garde-fous agent sécurité monitoring contrôle des appels human-in-the-loop quotas injection de prompt",
+      "source_ids": [
+        "langchain",
+        "hf_agents"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "agent_middleware:technical",
+      "concept_id": "agent_middleware",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "Middleware",
+      "title": "Middleware et garde-fous d'agents - Technique",
+      "dimension": "technical",
+      "text": "L'implémentation typique est une chaîne d'intercepteurs : chaque middleware reçoit l'état et l'appel, et peut le laisser passer, le modifier ou l'interrompre. Cas d'usage : journalisation et traces (monitoring), nouvelle tentative avec backoff, résumé automatique du contexte au-delà d'un seuil, restriction dynamique des outils exposés, quotas. Dans l'écosystème LangChain/LangGraph, ces mécanismes existent sous forme de middleware d'agent ou de nœuds et d'arêtes conditionnelles du graphe.",
+      "keywords": "middleware guardrails garde-fous agent sécurité monitoring contrôle des appels human-in-the-loop quotas injection de prompt",
+      "source_ids": [
+        "langchain",
+        "hf_agents"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "agent_middleware:practical",
+      "concept_id": "agent_middleware",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "Middleware",
+      "title": "Middleware et garde-fous d'agents - Pratique (code)",
+      "dimension": "practical",
+      "text": "import time\ndef logging_middleware(next_call):\n    def wrapped(tool_name, args):\n        t0 = time.perf_counter()\n        try:\n            return next_call(tool_name, args)\n        finally:\n            print(f\"[audit] {tool_name} {time.perf_counter() - t0:.3f}s\")\n    return wrapped\n\ndef limit_calls(next_call, max_calls=5):\n    n = {\"c\": 0}\n    def wrapped(tool_name, args):\n        n[\"c\"] += 1\n        if n[\"c\"] > max_calls:\n            raise RuntimeError(\"Quota d'appels d'outils dépassé\")\n        return next_call(tool_name, args)\n    return wrapped",
+      "keywords": "middleware guardrails garde-fous agent sécurité monitoring contrôle des appels human-in-the-loop quotas injection de prompt",
+      "source_ids": [
+        "langchain",
+        "hf_agents"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "agent_middleware:comparative",
+      "concept_id": "agent_middleware",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "Middleware",
+      "title": "Middleware et garde-fous d'agents - Comparatif",
+      "dimension": "comparative",
+      "text": "Un middleware agit de façon transversale et réutilisable (journalisation, quotas) ; une consigne écrite dans le prompt est probabiliste et contournable ; un nœud de contrôle dans un graphe LangGraph est explicite mais lié à ce graphe. Les garde-fous à base de règles sont déterministes et rapides mais fragiles ; ceux à base de LLM couvrent plus de cas au prix de latence et d'erreurs.",
+      "keywords": "middleware guardrails garde-fous agent sécurité monitoring contrôle des appels human-in-the-loop quotas injection de prompt",
+      "source_ids": [
+        "langchain",
+        "hf_agents"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "agent_middleware:critical",
+      "concept_id": "agent_middleware",
+      "subject": "agentic",
+      "subject_name": "Agentic AI",
+      "chapter": "Middleware",
+      "title": "Middleware et garde-fous d'agents - Limites et bonnes pratiques",
+      "dimension": "critical",
+      "text": "Limites : aucun garde-fou ne garantit une protection totale contre les injections indirectes ; chaque contrôle ajoute de la latence ; des règles trop strictes bloquent des requêtes légitimes. Bonnes pratiques : défense en profondeur, moindre privilège pour les outils, tests adversariaux, journaux d'audit.",
+      "keywords": "middleware guardrails garde-fous agent sécurité monitoring contrôle des appels human-in-the-loop quotas injection de prompt",
+      "source_ids": [
+        "langchain",
+        "hf_agents"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "oop:theoretical",
+      "concept_id": "oop",
+      "subject": "python",
+      "subject_name": "Python",
+      "chapter": "POO",
+      "title": "Programmation orientée objet : classes, héritage, polymorphisme - Théorique / mathématique",
+      "dimension": "theoretical",
+      "text": "La programmation orientée objet regroupe données et comportements dans des classes. Une classe définit des attributs et des méthodes ; une instance en est un objet. L'héritage permet à une classe fille de réutiliser et de spécialiser une classe mère ; le polymorphisme permet d'appeler la même méthode sur des objets de classes différentes, chacun ayant son comportement (en Python, par duck typing). L'encapsulation limite l'accès direct à l'état interne.",
+      "keywords": "poo oop classe héritage polymorphisme encapsulation mro super dataclass abc classe abstraite property duck typing",
+      "source_ids": [
+        "python_tuto"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "oop:technical",
+      "concept_id": "oop",
+      "subject": "python",
+      "subject_name": "Python",
+      "chapter": "POO",
+      "title": "Programmation orientée objet : classes, héritage, polymorphisme - Technique",
+      "dimension": "technical",
+      "text": "En Python, tout est objet. Le MRO (ordre de résolution des méthodes, algorithme C3) détermine quelle méthode est appelée en héritage multiple ; super() suit ce MRO. Les méthodes spéciales (__init__, __repr__, __eq__, __len__...) intègrent les classes au langage. @property expose un attribut calculé ; @classmethod et @staticmethod définissent des méthodes de classe et statiques. Le module abc impose un contrat via les classes abstraites. @dataclass génère __init__, __repr__ et __eq__.",
+      "keywords": "poo oop classe héritage polymorphisme encapsulation mro super dataclass abc classe abstraite property duck typing",
+      "source_ids": [
+        "python_tuto"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "oop:practical",
+      "concept_id": "oop",
+      "subject": "python",
+      "subject_name": "Python",
+      "chapter": "POO",
+      "title": "Programmation orientée objet : classes, héritage, polymorphisme - Pratique (code)",
+      "dimension": "practical",
+      "text": "from abc import ABC, abstractmethod\nfrom dataclasses import dataclass\n\nclass Forme(ABC):\n    @abstractmethod\n    def aire(self) -> float: ...\n\n@dataclass\nclass Rectangle(Forme):\n    l: float\n    h: float\n    def aire(self) -> float:\n        return self.l * self.h\n\n@dataclass\nclass Cercle(Forme):\n    r: float\n    def aire(self) -> float:\n        return 3.14159 * self.r ** 2\n\nprint([f.aire() for f in (Rectangle(2, 3), Cercle(1))])",
+      "keywords": "poo oop classe héritage polymorphisme encapsulation mro super dataclass abc classe abstraite property duck typing",
+      "source_ids": [
+        "python_tuto"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "oop:comparative",
+      "concept_id": "oop",
+      "subject": "python",
+      "subject_name": "Python",
+      "chapter": "POO",
+      "title": "Programmation orientée objet : classes, héritage, polymorphisme - Comparatif",
+      "dimension": "comparative",
+      "text": "Héritage : relation « est un », couplage fort. Composition : relation « a un », plus flexible et souvent préférée. Duck typing : polymorphisme sans classe mère commune. ABC ou Protocol : contrat explicite vérifiable.",
+      "keywords": "poo oop classe héritage polymorphisme encapsulation mro super dataclass abc classe abstraite property duck typing",
+      "source_ids": [
+        "python_tuto"
+      ],
+      "status": "draft_original"
+    },
+    {
+      "id": "oop:critical",
+      "concept_id": "oop",
+      "subject": "python",
+      "subject_name": "Python",
+      "chapter": "POO",
+      "title": "Programmation orientée objet : classes, héritage, polymorphisme - Limites et bonnes pratiques",
+      "dimension": "critical",
+      "text": "Limites : hiérarchies profondes difficiles à maintenir, héritage multiple et MRO sources d'erreurs, attributs mutables partagés au niveau de la classe, arguments par défaut mutables. Bonnes pratiques : classes petites, composition, dataclass ou __slots__ pour les données, annotations de types.",
+      "keywords": "poo oop classe héritage polymorphisme encapsulation mro super dataclass abc classe abstraite property duck typing",
+      "source_ids": [
+        "python_tuto"
+      ],
+      "status": "draft_original"
+    }
+  ]
+}
