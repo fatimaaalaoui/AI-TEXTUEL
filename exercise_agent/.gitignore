@@ -1,0 +1,8 @@
+local/
+.venv/
+.env*
+*.sqlite*
+__pycache__/
+.pytest_cache/
+*.pdf
+*.jsonl

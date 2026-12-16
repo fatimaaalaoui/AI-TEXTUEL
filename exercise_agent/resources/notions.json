@@ -1,0 +1,2138 @@
+[
+ {
+  "id": "ml:fondements:apprentissage_supervise",
+  "subject": "ml",
+  "chapter_title": "Fondements",
+  "name": "Apprentissage supervisé"
+ },
+ {
+  "id": "ml:fondements:non_supervise",
+  "subject": "ml",
+  "chapter_title": "Fondements",
+  "name": "non supervisé"
+ },
+ {
+  "id": "ml:fondements:semi_supervise",
+  "subject": "ml",
+  "chapter_title": "Fondements",
+  "name": "semi-supervisé"
+ },
+ {
+  "id": "ml:fondements:par_renforcement",
+  "subject": "ml",
+  "chapter_title": "Fondements",
+  "name": "par renforcement"
+ },
+ {
+  "id": "ml:regression:regression_lineaire",
+  "subject": "ml",
+  "chapter_title": "Régression",
+  "name": "Régression linéaire"
+ },
+ {
+  "id": "ml:regression:polynomiale",
+  "subject": "ml",
+  "chapter_title": "Régression",
+  "name": "polynomiale"
+ },
+ {
+  "id": "ml:regression:ridge",
+  "subject": "ml",
+  "chapter_title": "Régression",
+  "name": "Ridge"
+ },
+ {
+  "id": "ml:regression:lasso",
+  "subject": "ml",
+  "chapter_title": "Régression",
+  "name": "Lasso"
+ },
+ {
+  "id": "ml:regression:elastic_net",
+  "subject": "ml",
+  "chapter_title": "Régression",
+  "name": "Elastic Net"
+ },
+ {
+  "id": "ml:classification:regression_logistique",
+  "subject": "ml",
+  "chapter_title": "Classification",
+  "name": "Régression logistique"
+ },
+ {
+  "id": "ml:classification:knn",
+  "subject": "ml",
+  "chapter_title": "Classification",
+  "name": "kNN"
+ },
+ {
+  "id": "ml:classification:svm",
+  "subject": "ml",
+  "chapter_title": "Classification",
+  "name": "SVM"
+ },
+ {
+  "id": "ml:classification:naive_bayes",
+  "subject": "ml",
+  "chapter_title": "Classification",
+  "name": "Naive Bayes"
+ },
+ {
+  "id": "ml:arbres_de_decision:entropie",
+  "subject": "ml",
+  "chapter_title": "Arbres de décision",
+  "name": "Entropie"
+ },
+ {
+  "id": "ml:arbres_de_decision:gini",
+  "subject": "ml",
+  "chapter_title": "Arbres de décision",
+  "name": "Gini"
+ },
+ {
+  "id": "ml:arbres_de_decision:information_gain",
+  "subject": "ml",
+  "chapter_title": "Arbres de décision",
+  "name": "Information Gain"
+ },
+ {
+  "id": "ml:arbres_de_decision:pruning",
+  "subject": "ml",
+  "chapter_title": "Arbres de décision",
+  "name": "pruning"
+ },
+ {
+  "id": "ml:ensemble_learning:bagging",
+  "subject": "ml",
+  "chapter_title": "Ensemble Learning",
+  "name": "Bagging"
+ },
+ {
+  "id": "ml:ensemble_learning:boosting",
+  "subject": "ml",
+  "chapter_title": "Ensemble Learning",
+  "name": "Boosting"
+ },
+ {
+  "id": "ml:ensemble_learning:stacking",
+  "subject": "ml",
+  "chapter_title": "Ensemble Learning",
+  "name": "Stacking"
+ },
+ {
+  "id": "ml:modeles_avances:random_forest",
+  "subject": "ml",
+  "chapter_title": "Modèles avancés",
+  "name": "Random Forest"
+ },
+ {
+  "id": "ml:modeles_avances:extra_trees",
+  "subject": "ml",
+  "chapter_title": "Modèles avancés",
+  "name": "Extra Trees"
+ },
+ {
+  "id": "ml:modeles_avances:xgboost",
+  "subject": "ml",
+  "chapter_title": "Modèles avancés",
+  "name": "XGBoost"
+ },
+ {
+  "id": "ml:modeles_avances:lightgbm",
+  "subject": "ml",
+  "chapter_title": "Modèles avancés",
+  "name": "LightGBM"
+ },
+ {
+  "id": "ml:modeles_avances:catboost",
+  "subject": "ml",
+  "chapter_title": "Modèles avancés",
+  "name": "CatBoost"
+ },
+ {
+  "id": "ml:clustering:k_means",
+  "subject": "ml",
+  "chapter_title": "Clustering",
+  "name": "K-means"
+ },
+ {
+  "id": "ml:clustering:dbscan",
+  "subject": "ml",
+  "chapter_title": "Clustering",
+  "name": "DBSCAN"
+ },
+ {
+  "id": "ml:clustering:clustering_hierarchique",
+  "subject": "ml",
+  "chapter_title": "Clustering",
+  "name": "clustering hiérarchique"
+ },
+ {
+  "id": "ml:clustering:gmm",
+  "subject": "ml",
+  "chapter_title": "Clustering",
+  "name": "GMM"
+ },
+ {
+  "id": "ml:reduction_de_dimension:pca",
+  "subject": "ml",
+  "chapter_title": "Réduction de dimension",
+  "name": "PCA"
+ },
+ {
+  "id": "ml:reduction_de_dimension:lda",
+  "subject": "ml",
+  "chapter_title": "Réduction de dimension",
+  "name": "LDA"
+ },
+ {
+  "id": "ml:reduction_de_dimension:t_sne",
+  "subject": "ml",
+  "chapter_title": "Réduction de dimension",
+  "name": "t-SNE"
+ },
+ {
+  "id": "ml:reduction_de_dimension:umap",
+  "subject": "ml",
+  "chapter_title": "Réduction de dimension",
+  "name": "UMAP"
+ },
+ {
+  "id": "ml:recommandation:filtrage_collaboratif",
+  "subject": "ml",
+  "chapter_title": "Recommandation",
+  "name": "Filtrage collaboratif"
+ },
+ {
+  "id": "ml:recommandation:als",
+  "subject": "ml",
+  "chapter_title": "Recommandation",
+  "name": "ALS"
+ },
+ {
+  "id": "ml:recommandation:content_based",
+  "subject": "ml",
+  "chapter_title": "Recommandation",
+  "name": "Content-Based"
+ },
+ {
+  "id": "ml:recommandation:hybrid_recommendation",
+  "subject": "ml",
+  "chapter_title": "Recommandation",
+  "name": "Hybrid Recommendation"
+ },
+ {
+  "id": "ml:optimisation:gradient_descent",
+  "subject": "ml",
+  "chapter_title": "Optimisation",
+  "name": "Gradient Descent"
+ },
+ {
+  "id": "ml:optimisation:sgd",
+  "subject": "ml",
+  "chapter_title": "Optimisation",
+  "name": "SGD"
+ },
+ {
+  "id": "ml:optimisation:adam",
+  "subject": "ml",
+  "chapter_title": "Optimisation",
+  "name": "Adam"
+ },
+ {
+  "id": "ml:pretraitement:normalisation",
+  "subject": "ml",
+  "chapter_title": "Prétraitement",
+  "name": "Normalisation"
+ },
+ {
+  "id": "ml:pretraitement:standardisation",
+  "subject": "ml",
+  "chapter_title": "Prétraitement",
+  "name": "standardisation"
+ },
+ {
+  "id": "ml:pretraitement:encodage",
+  "subject": "ml",
+  "chapter_title": "Prétraitement",
+  "name": "encodage"
+ },
+ {
+  "id": "ml:pretraitement:imputation",
+  "subject": "ml",
+  "chapter_title": "Prétraitement",
+  "name": "imputation"
+ },
+ {
+  "id": "ml:feature_engineering:selection_et_extraction_des_caracteristiques",
+  "subject": "ml",
+  "chapter_title": "Feature Engineering",
+  "name": "Sélection et extraction des caractéristiques"
+ },
+ {
+  "id": "ml:evaluation:accuracy",
+  "subject": "ml",
+  "chapter_title": "Évaluation",
+  "name": "Accuracy"
+ },
+ {
+  "id": "ml:evaluation:precision",
+  "subject": "ml",
+  "chapter_title": "Évaluation",
+  "name": "Precision"
+ },
+ {
+  "id": "ml:evaluation:recall",
+  "subject": "ml",
+  "chapter_title": "Évaluation",
+  "name": "Recall"
+ },
+ {
+  "id": "ml:evaluation:f1",
+  "subject": "ml",
+  "chapter_title": "Évaluation",
+  "name": "F1"
+ },
+ {
+  "id": "ml:evaluation:roc_auc",
+  "subject": "ml",
+  "chapter_title": "Évaluation",
+  "name": "ROC-AUC"
+ },
+ {
+  "id": "ml:evaluation:rmse",
+  "subject": "ml",
+  "chapter_title": "Évaluation",
+  "name": "RMSE"
+ },
+ {
+  "id": "ml:evaluation:mae",
+  "subject": "ml",
+  "chapter_title": "Évaluation",
+  "name": "MAE"
+ },
+ {
+  "id": "ml:evaluation:r2",
+  "subject": "ml",
+  "chapter_title": "Évaluation",
+  "name": "R²"
+ },
+ {
+  "id": "ml:generalisation:overfitting",
+  "subject": "ml",
+  "chapter_title": "Généralisation",
+  "name": "Overfitting"
+ },
+ {
+  "id": "ml:generalisation:underfitting",
+  "subject": "ml",
+  "chapter_title": "Généralisation",
+  "name": "Underfitting"
+ },
+ {
+  "id": "ml:generalisation:biais_variance",
+  "subject": "ml",
+  "chapter_title": "Généralisation",
+  "name": "biais-variance"
+ },
+ {
+  "id": "ml:generalisation:regularisation",
+  "subject": "ml",
+  "chapter_title": "Généralisation",
+  "name": "régularisation"
+ },
+ {
+  "id": "ml:hyperparametres:grid_search",
+  "subject": "ml",
+  "chapter_title": "Hyperparamètres",
+  "name": "Grid Search"
+ },
+ {
+  "id": "ml:hyperparametres:random_search",
+  "subject": "ml",
+  "chapter_title": "Hyperparamètres",
+  "name": "Random Search"
+ },
+ {
+  "id": "ml:hyperparametres:optimisation_bayesienne",
+  "subject": "ml",
+  "chapter_title": "Hyperparamètres",
+  "name": "optimisation bayésienne"
+ },
+ {
+  "id": "ml:hyperparametres:flaml",
+  "subject": "ml",
+  "chapter_title": "Hyperparamètres",
+  "name": "FLAML"
+ },
+ {
+  "id": "genai:fondements:modeles_generatifs_et_discriminatifs",
+  "subject": "genai",
+  "chapter_title": "Fondements",
+  "name": "Modèles génératifs et discriminatifs"
+ },
+ {
+  "id": "genai:fondements:distributions_probabilistes",
+  "subject": "genai",
+  "chapter_title": "Fondements",
+  "name": "distributions probabilistes"
+ },
+ {
+  "id": "genai:reseaux_neuronaux:ann",
+  "subject": "genai",
+  "chapter_title": "Réseaux neuronaux",
+  "name": "ANN"
+ },
+ {
+  "id": "genai:reseaux_neuronaux:cnn",
+  "subject": "genai",
+  "chapter_title": "Réseaux neuronaux",
+  "name": "CNN"
+ },
+ {
+  "id": "genai:reseaux_neuronaux:backpropagation",
+  "subject": "genai",
+  "chapter_title": "Réseaux neuronaux",
+  "name": "backpropagation"
+ },
+ {
+  "id": "genai:autoencodeurs:encoder",
+  "subject": "genai",
+  "chapter_title": "Autoencodeurs",
+  "name": "Encoder"
+ },
+ {
+  "id": "genai:autoencodeurs:decoder",
+  "subject": "genai",
+  "chapter_title": "Autoencodeurs",
+  "name": "Decoder"
+ },
+ {
+  "id": "genai:autoencodeurs:espace_latent",
+  "subject": "genai",
+  "chapter_title": "Autoencodeurs",
+  "name": "espace latent"
+ },
+ {
+  "id": "genai:autoencodeurs:reconstruction",
+  "subject": "genai",
+  "chapter_title": "Autoencodeurs",
+  "name": "reconstruction"
+ },
+ {
+  "id": "genai:variantes_ae:dense_ae",
+  "subject": "genai",
+  "chapter_title": "Variantes AE",
+  "name": "Dense AE"
+ },
+ {
+  "id": "genai:variantes_ae:cae",
+  "subject": "genai",
+  "chapter_title": "Variantes AE",
+  "name": "CAE"
+ },
+ {
+  "id": "genai:variantes_ae:denoising_ae",
+  "subject": "genai",
+  "chapter_title": "Variantes AE",
+  "name": "Denoising AE"
+ },
+ {
+  "id": "genai:variantes_ae:sparse_ae",
+  "subject": "genai",
+  "chapter_title": "Variantes AE",
+  "name": "Sparse AE"
+ },
+ {
+  "id": "genai:vae:distribution_latente",
+  "subject": "genai",
+  "chapter_title": "VAE",
+  "name": "Distribution latente"
+ },
+ {
+  "id": "genai:vae:divergence_kl",
+  "subject": "genai",
+  "chapter_title": "VAE",
+  "name": "divergence KL"
+ },
+ {
+  "id": "genai:vae:elbo",
+  "subject": "genai",
+  "chapter_title": "VAE",
+  "name": "ELBO"
+ },
+ {
+  "id": "genai:vae_avances:vae",
+  "subject": "genai",
+  "chapter_title": "VAE avancés",
+  "name": "β-VAE"
+ },
+ {
+  "id": "genai:vae_avances:reparametrization_trick",
+  "subject": "genai",
+  "chapter_title": "VAE avancés",
+  "name": "reparametrization trick"
+ },
+ {
+  "id": "genai:vae_avances:cvae",
+  "subject": "genai",
+  "chapter_title": "VAE avancés",
+  "name": "CVAE"
+ },
+ {
+  "id": "genai:gan:generateur",
+  "subject": "genai",
+  "chapter_title": "GAN",
+  "name": "Générateur"
+ },
+ {
+  "id": "genai:gan:discriminateur",
+  "subject": "genai",
+  "chapter_title": "GAN",
+  "name": "discriminateur"
+ },
+ {
+  "id": "genai:gan:apprentissage_adversarial",
+  "subject": "genai",
+  "chapter_title": "GAN",
+  "name": "apprentissage adversarial"
+ },
+ {
+  "id": "genai:variantes_gan:dcgan",
+  "subject": "genai",
+  "chapter_title": "Variantes GAN",
+  "name": "DCGAN"
+ },
+ {
+  "id": "genai:variantes_gan:cgan",
+  "subject": "genai",
+  "chapter_title": "Variantes GAN",
+  "name": "CGAN"
+ },
+ {
+  "id": "genai:variantes_gan:wgan",
+  "subject": "genai",
+  "chapter_title": "Variantes GAN",
+  "name": "WGAN"
+ },
+ {
+  "id": "genai:variantes_gan:cyclegan",
+  "subject": "genai",
+  "chapter_title": "Variantes GAN",
+  "name": "CycleGAN"
+ },
+ {
+  "id": "genai:problemes_gan:mode_collapse",
+  "subject": "genai",
+  "chapter_title": "Problèmes GAN",
+  "name": "Mode Collapse"
+ },
+ {
+  "id": "genai:problemes_gan:instabilite",
+  "subject": "genai",
+  "chapter_title": "Problèmes GAN",
+  "name": "instabilité"
+ },
+ {
+  "id": "genai:problemes_gan:gradients",
+  "subject": "genai",
+  "chapter_title": "Problèmes GAN",
+  "name": "gradients"
+ },
+ {
+  "id": "genai:diffusion:forward_process",
+  "subject": "genai",
+  "chapter_title": "Diffusion",
+  "name": "Forward Process"
+ },
+ {
+  "id": "genai:diffusion:reverse_process",
+  "subject": "genai",
+  "chapter_title": "Diffusion",
+  "name": "Reverse Process"
+ },
+ {
+  "id": "genai:diffusion:ddpm",
+  "subject": "genai",
+  "chapter_title": "Diffusion",
+  "name": "DDPM"
+ },
+ {
+  "id": "genai:architectures:u_net",
+  "subject": "genai",
+  "chapter_title": "Architectures",
+  "name": "U-Net"
+ },
+ {
+  "id": "genai:architectures:stable_diffusion",
+  "subject": "genai",
+  "chapter_title": "Architectures",
+  "name": "Stable Diffusion"
+ },
+ {
+  "id": "genai:architectures:latent_diffusion",
+  "subject": "genai",
+  "chapter_title": "Architectures",
+  "name": "Latent Diffusion"
+ },
+ {
+  "id": "genai:generation_conditionnelle:classes",
+  "subject": "genai",
+  "chapter_title": "Génération conditionnelle",
+  "name": "Classes"
+ },
+ {
+  "id": "genai:generation_conditionnelle:prompts",
+  "subject": "genai",
+  "chapter_title": "Génération conditionnelle",
+  "name": "prompts"
+ },
+ {
+  "id": "genai:generation_conditionnelle:conditions",
+  "subject": "genai",
+  "chapter_title": "Génération conditionnelle",
+  "name": "conditions"
+ },
+ {
+  "id": "genai:evaluation:fid",
+  "subject": "genai",
+  "chapter_title": "Évaluation",
+  "name": "FID"
+ },
+ {
+  "id": "genai:evaluation:inception_score",
+  "subject": "genai",
+  "chapter_title": "Évaluation",
+  "name": "Inception Score"
+ },
+ {
+  "id": "genai:evaluation:qualite_et_diversite",
+  "subject": "genai",
+  "chapter_title": "Évaluation",
+  "name": "qualité et diversité"
+ },
+ {
+  "id": "genai:implementation:pytorch",
+  "subject": "genai",
+  "chapter_title": "Implémentation",
+  "name": "PyTorch"
+ },
+ {
+  "id": "genai:implementation:tensorflow",
+  "subject": "genai",
+  "chapter_title": "Implémentation",
+  "name": "TensorFlow"
+ },
+ {
+  "id": "genai:implementation:entrainement_et_inference",
+  "subject": "genai",
+  "chapter_title": "Implémentation",
+  "name": "entraînement et inférence"
+ },
+ {
+  "id": "agentic:fondements_des_agents:perception",
+  "subject": "agentic",
+  "chapter_title": "Fondements des agents",
+  "name": "Perception"
+ },
+ {
+  "id": "agentic:fondements_des_agents:raisonnement",
+  "subject": "agentic",
+  "chapter_title": "Fondements des agents",
+  "name": "raisonnement"
+ },
+ {
+  "id": "agentic:fondements_des_agents:decision",
+  "subject": "agentic",
+  "chapter_title": "Fondements des agents",
+  "name": "décision"
+ },
+ {
+  "id": "agentic:fondements_des_agents:action",
+  "subject": "agentic",
+  "chapter_title": "Fondements des agents",
+  "name": "action"
+ },
+ {
+  "id": "agentic:architecture:llm",
+  "subject": "agentic",
+  "chapter_title": "Architecture",
+  "name": "LLM"
+ },
+ {
+  "id": "agentic:architecture:memoire",
+  "subject": "agentic",
+  "chapter_title": "Architecture",
+  "name": "mémoire"
+ },
+ {
+  "id": "agentic:architecture:outils",
+  "subject": "agentic",
+  "chapter_title": "Architecture",
+  "name": "outils"
+ },
+ {
+  "id": "agentic:architecture:etat",
+  "subject": "agentic",
+  "chapter_title": "Architecture",
+  "name": "état"
+ },
+ {
+  "id": "agentic:architecture:environnement",
+  "subject": "agentic",
+  "chapter_title": "Architecture",
+  "name": "environnement"
+ },
+ {
+  "id": "agentic:raisonnement:react",
+  "subject": "agentic",
+  "chapter_title": "Raisonnement",
+  "name": "ReAct"
+ },
+ {
+  "id": "agentic:raisonnement:plan_and_execute",
+  "subject": "agentic",
+  "chapter_title": "Raisonnement",
+  "name": "Plan-and-Execute"
+ },
+ {
+  "id": "agentic:raisonnement:reflection",
+  "subject": "agentic",
+  "chapter_title": "Raisonnement",
+  "name": "Reflection"
+ },
+ {
+  "id": "agentic:tool_calling:function_calling",
+  "subject": "agentic",
+  "chapter_title": "Tool Calling",
+  "name": "Function Calling"
+ },
+ {
+  "id": "agentic:tool_calling:schemas_json",
+  "subject": "agentic",
+  "chapter_title": "Tool Calling",
+  "name": "schémas JSON"
+ },
+ {
+  "id": "agentic:tool_calling:validation",
+  "subject": "agentic",
+  "chapter_title": "Tool Calling",
+  "name": "validation"
+ },
+ {
+  "id": "agentic:workflows:workflows_deterministes_et_agents_dynamiques",
+  "subject": "agentic",
+  "chapter_title": "Workflows",
+  "name": "Workflows déterministes et agents dynamiques"
+ },
+ {
+  "id": "agentic:langchain:models",
+  "subject": "agentic",
+  "chapter_title": "LangChain",
+  "name": "Models"
+ },
+ {
+  "id": "agentic:langchain:tools",
+  "subject": "agentic",
+  "chapter_title": "LangChain",
+  "name": "Tools"
+ },
+ {
+  "id": "agentic:langchain:prompts",
+  "subject": "agentic",
+  "chapter_title": "LangChain",
+  "name": "Prompts"
+ },
+ {
+  "id": "agentic:langchain:chains",
+  "subject": "agentic",
+  "chapter_title": "LangChain",
+  "name": "Chains"
+ },
+ {
+  "id": "agentic:langchain:agents",
+  "subject": "agentic",
+  "chapter_title": "LangChain",
+  "name": "Agents"
+ },
+ {
+  "id": "agentic:langgraph:state",
+  "subject": "agentic",
+  "chapter_title": "LangGraph",
+  "name": "State"
+ },
+ {
+  "id": "agentic:langgraph:nodes",
+  "subject": "agentic",
+  "chapter_title": "LangGraph",
+  "name": "Nodes"
+ },
+ {
+  "id": "agentic:langgraph:edges",
+  "subject": "agentic",
+  "chapter_title": "LangGraph",
+  "name": "Edges"
+ },
+ {
+  "id": "agentic:langgraph:conditional_edges",
+  "subject": "agentic",
+  "chapter_title": "LangGraph",
+  "name": "Conditional Edges"
+ },
+ {
+  "id": "agentic:langgraph:checkpoints",
+  "subject": "agentic",
+  "chapter_title": "LangGraph",
+  "name": "Checkpoints"
+ },
+ {
+  "id": "agentic:memoire:short_term_memory",
+  "subject": "agentic",
+  "chapter_title": "Mémoire",
+  "name": "Short-Term Memory"
+ },
+ {
+  "id": "agentic:memoire:long_term_memory",
+  "subject": "agentic",
+  "chapter_title": "Mémoire",
+  "name": "Long-Term Memory"
+ },
+ {
+  "id": "agentic:mcp:host",
+  "subject": "agentic",
+  "chapter_title": "MCP",
+  "name": "Host"
+ },
+ {
+  "id": "agentic:mcp:client",
+  "subject": "agentic",
+  "chapter_title": "MCP",
+  "name": "Client"
+ },
+ {
+  "id": "agentic:mcp:server",
+  "subject": "agentic",
+  "chapter_title": "MCP",
+  "name": "Server"
+ },
+ {
+  "id": "agentic:primitives_mcp:tools",
+  "subject": "agentic",
+  "chapter_title": "Primitives MCP",
+  "name": "Tools"
+ },
+ {
+  "id": "agentic:primitives_mcp:resources",
+  "subject": "agentic",
+  "chapter_title": "Primitives MCP",
+  "name": "Resources"
+ },
+ {
+  "id": "agentic:primitives_mcp:prompts",
+  "subject": "agentic",
+  "chapter_title": "Primitives MCP",
+  "name": "Prompts"
+ },
+ {
+  "id": "agentic:communication_mcp:json_rpc",
+  "subject": "agentic",
+  "chapter_title": "Communication MCP",
+  "name": "JSON-RPC"
+ },
+ {
+  "id": "agentic:communication_mcp:stdio",
+  "subject": "agentic",
+  "chapter_title": "Communication MCP",
+  "name": "stdio"
+ },
+ {
+  "id": "agentic:communication_mcp:streamable_http",
+  "subject": "agentic",
+  "chapter_title": "Communication MCP",
+  "name": "Streamable HTTP"
+ },
+ {
+  "id": "agentic:middleware:input",
+  "subject": "agentic",
+  "chapter_title": "Middleware",
+  "name": "Input"
+ },
+ {
+  "id": "agentic:middleware:output",
+  "subject": "agentic",
+  "chapter_title": "Middleware",
+  "name": "Output"
+ },
+ {
+  "id": "agentic:middleware:model",
+  "subject": "agentic",
+  "chapter_title": "Middleware",
+  "name": "Model"
+ },
+ {
+  "id": "agentic:middleware:tool_middleware",
+  "subject": "agentic",
+  "chapter_title": "Middleware",
+  "name": "Tool Middleware"
+ },
+ {
+  "id": "agentic:multi_agent:supervisor",
+  "subject": "agentic",
+  "chapter_title": "Multi-Agent",
+  "name": "Supervisor"
+ },
+ {
+  "id": "agentic:multi_agent:router",
+  "subject": "agentic",
+  "chapter_title": "Multi-Agent",
+  "name": "Router"
+ },
+ {
+  "id": "agentic:multi_agent:cooperation",
+  "subject": "agentic",
+  "chapter_title": "Multi-Agent",
+  "name": "coopération"
+ },
+ {
+  "id": "agentic:multi_agent:specialisation",
+  "subject": "agentic",
+  "chapter_title": "Multi-Agent",
+  "name": "spécialisation"
+ },
+ {
+  "id": "agentic:a2a:communication_entre_agents",
+  "subject": "agentic",
+  "chapter_title": "A2A",
+  "name": "Communication entre agents"
+ },
+ {
+  "id": "agentic:agentic_rag:planification",
+  "subject": "agentic",
+  "chapter_title": "Agentic RAG",
+  "name": "Planification"
+ },
+ {
+  "id": "agentic:agentic_rag:recherche_dynamique",
+  "subject": "agentic",
+  "chapter_title": "Agentic RAG",
+  "name": "recherche dynamique"
+ },
+ {
+  "id": "agentic:agentic_rag:reflexion",
+  "subject": "agentic",
+  "chapter_title": "Agentic RAG",
+  "name": "réflexion"
+ },
+ {
+  "id": "agentic:securite:guardrails",
+  "subject": "agentic",
+  "chapter_title": "Sécurité",
+  "name": "Guardrails"
+ },
+ {
+  "id": "agentic:securite:prompt_injection",
+  "subject": "agentic",
+  "chapter_title": "Sécurité",
+  "name": "Prompt Injection"
+ },
+ {
+  "id": "agentic:securite:permissions",
+  "subject": "agentic",
+  "chapter_title": "Sécurité",
+  "name": "permissions"
+ },
+ {
+  "id": "agentic:human_in_the_loop:intervention_humaine_et_approbation",
+  "subject": "agentic",
+  "chapter_title": "Human-in-the-Loop",
+  "name": "Intervention humaine et approbation"
+ },
+ {
+  "id": "agentic:monitoring:langsmith",
+  "subject": "agentic",
+  "chapter_title": "Monitoring",
+  "name": "LangSmith"
+ },
+ {
+  "id": "agentic:monitoring:tracing",
+  "subject": "agentic",
+  "chapter_title": "Monitoring",
+  "name": "tracing"
+ },
+ {
+  "id": "agentic:monitoring:observabilite",
+  "subject": "agentic",
+  "chapter_title": "Monitoring",
+  "name": "observabilité"
+ },
+ {
+  "id": "agentic:evaluation:task_success_rate",
+  "subject": "agentic",
+  "chapter_title": "Évaluation",
+  "name": "Task Success Rate"
+ },
+ {
+  "id": "agentic:evaluation:tool_accuracy",
+  "subject": "agentic",
+  "chapter_title": "Évaluation",
+  "name": "Tool Accuracy"
+ },
+ {
+  "id": "agentic:evaluation:latence",
+  "subject": "agentic",
+  "chapter_title": "Évaluation",
+  "name": "latence"
+ },
+ {
+  "id": "nlp:pretraitement:tokenisation",
+  "subject": "nlp",
+  "chapter_title": "Prétraitement",
+  "name": "Tokenisation"
+ },
+ {
+  "id": "nlp:pretraitement:normalisation",
+  "subject": "nlp",
+  "chapter_title": "Prétraitement",
+  "name": "normalisation"
+ },
+ {
+  "id": "nlp:pretraitement:stop_words",
+  "subject": "nlp",
+  "chapter_title": "Prétraitement",
+  "name": "stop words"
+ },
+ {
+  "id": "nlp:analyse_morphologique:stemming",
+  "subject": "nlp",
+  "chapter_title": "Analyse morphologique",
+  "name": "Stemming"
+ },
+ {
+  "id": "nlp:analyse_morphologique:lemmatisation",
+  "subject": "nlp",
+  "chapter_title": "Analyse morphologique",
+  "name": "lemmatisation"
+ },
+ {
+  "id": "nlp:representation_statistique:one_hot",
+  "subject": "nlp",
+  "chapter_title": "Représentation statistique",
+  "name": "One-Hot"
+ },
+ {
+  "id": "nlp:representation_statistique:bag_of_words",
+  "subject": "nlp",
+  "chapter_title": "Représentation statistique",
+  "name": "Bag of Words"
+ },
+ {
+  "id": "nlp:representation_statistique:n_grams",
+  "subject": "nlp",
+  "chapter_title": "Représentation statistique",
+  "name": "n-grams"
+ },
+ {
+  "id": "nlp:representation_statistique:tf_idf",
+  "subject": "nlp",
+  "chapter_title": "Représentation statistique",
+  "name": "TF-IDF"
+ },
+ {
+  "id": "nlp:word_embeddings:word2vec",
+  "subject": "nlp",
+  "chapter_title": "Word Embeddings",
+  "name": "Word2Vec"
+ },
+ {
+  "id": "nlp:word_embeddings:cbow",
+  "subject": "nlp",
+  "chapter_title": "Word Embeddings",
+  "name": "CBOW"
+ },
+ {
+  "id": "nlp:word_embeddings:skip_gram",
+  "subject": "nlp",
+  "chapter_title": "Word Embeddings",
+  "name": "Skip-Gram"
+ },
+ {
+  "id": "nlp:autres_embeddings:glove",
+  "subject": "nlp",
+  "chapter_title": "Autres embeddings",
+  "name": "GloVe"
+ },
+ {
+  "id": "nlp:autres_embeddings:fasttext",
+  "subject": "nlp",
+  "chapter_title": "Autres embeddings",
+  "name": "FastText"
+ },
+ {
+  "id": "nlp:autres_embeddings:doc2vec",
+  "subject": "nlp",
+  "chapter_title": "Autres embeddings",
+  "name": "Doc2Vec"
+ },
+ {
+  "id": "nlp:similarite:cosinus",
+  "subject": "nlp",
+  "chapter_title": "Similarité",
+  "name": "Cosinus"
+ },
+ {
+  "id": "nlp:similarite:distance_euclidienne",
+  "subject": "nlp",
+  "chapter_title": "Similarité",
+  "name": "distance euclidienne"
+ },
+ {
+  "id": "nlp:similarite:produit_scalaire",
+  "subject": "nlp",
+  "chapter_title": "Similarité",
+  "name": "produit scalaire"
+ },
+ {
+  "id": "nlp:modeles_sequentiels:rnn",
+  "subject": "nlp",
+  "chapter_title": "Modèles séquentiels",
+  "name": "RNN"
+ },
+ {
+  "id": "nlp:modeles_sequentiels:lstm",
+  "subject": "nlp",
+  "chapter_title": "Modèles séquentiels",
+  "name": "LSTM"
+ },
+ {
+  "id": "nlp:modeles_sequentiels:gru",
+  "subject": "nlp",
+  "chapter_title": "Modèles séquentiels",
+  "name": "GRU"
+ },
+ {
+  "id": "nlp:seq2seq:encoder_decoder",
+  "subject": "nlp",
+  "chapter_title": "Seq2Seq",
+  "name": "Encoder-Decoder"
+ },
+ {
+  "id": "nlp:attention:attention",
+  "subject": "nlp",
+  "chapter_title": "Attention",
+  "name": "Attention"
+ },
+ {
+  "id": "nlp:attention:self_attention",
+  "subject": "nlp",
+  "chapter_title": "Attention",
+  "name": "Self-Attention"
+ },
+ {
+  "id": "nlp:attention:multi_head_attention",
+  "subject": "nlp",
+  "chapter_title": "Attention",
+  "name": "Multi-Head Attention"
+ },
+ {
+  "id": "nlp:tokenisation_avancee:bpe",
+  "subject": "nlp",
+  "chapter_title": "Tokenisation avancée",
+  "name": "BPE"
+ },
+ {
+  "id": "nlp:tokenisation_avancee:wordpiece",
+  "subject": "nlp",
+  "chapter_title": "Tokenisation avancée",
+  "name": "WordPiece"
+ },
+ {
+  "id": "nlp:tokenisation_avancee:sentencepiece",
+  "subject": "nlp",
+  "chapter_title": "Tokenisation avancée",
+  "name": "SentencePiece"
+ },
+ {
+  "id": "nlp:transformers:encoder",
+  "subject": "nlp",
+  "chapter_title": "Transformers",
+  "name": "Encoder"
+ },
+ {
+  "id": "nlp:transformers:decoder",
+  "subject": "nlp",
+  "chapter_title": "Transformers",
+  "name": "Decoder"
+ },
+ {
+  "id": "nlp:modeles_contextualises:bert",
+  "subject": "nlp",
+  "chapter_title": "Modèles contextualisés",
+  "name": "BERT"
+ },
+ {
+  "id": "nlp:modeles_contextualises:roberta",
+  "subject": "nlp",
+  "chapter_title": "Modèles contextualisés",
+  "name": "RoBERTa"
+ },
+ {
+  "id": "nlp:modeles_contextualises:camembert",
+  "subject": "nlp",
+  "chapter_title": "Modèles contextualisés",
+  "name": "CamemBERT"
+ },
+ {
+  "id": "nlp:sentence_embeddings:sbert",
+  "subject": "nlp",
+  "chapter_title": "Sentence Embeddings",
+  "name": "SBERT"
+ },
+ {
+  "id": "nlp:sentence_embeddings:minilm",
+  "subject": "nlp",
+  "chapter_title": "Sentence Embeddings",
+  "name": "MiniLM"
+ },
+ {
+  "id": "nlp:sentence_embeddings:e5",
+  "subject": "nlp",
+  "chapter_title": "Sentence Embeddings",
+  "name": "E5"
+ },
+ {
+  "id": "nlp:sentence_embeddings:bge",
+  "subject": "nlp",
+  "chapter_title": "Sentence Embeddings",
+  "name": "BGE"
+ },
+ {
+  "id": "nlp:classification_textuelle:classification_binaire_et_multiclasse",
+  "subject": "nlp",
+  "chapter_title": "Classification textuelle",
+  "name": "Classification binaire et multiclasse"
+ },
+ {
+  "id": "nlp:extraction_d_information:ner",
+  "subject": "nlp",
+  "chapter_title": "Extraction d'information",
+  "name": "NER"
+ },
+ {
+  "id": "nlp:extraction_d_information:pos_tagging",
+  "subject": "nlp",
+  "chapter_title": "Extraction d'information",
+  "name": "POS Tagging"
+ },
+ {
+  "id": "nlp:analyse_textuelle:sentiment_analysis",
+  "subject": "nlp",
+  "chapter_title": "Analyse textuelle",
+  "name": "Sentiment Analysis"
+ },
+ {
+  "id": "nlp:analyse_textuelle:topic_modeling",
+  "subject": "nlp",
+  "chapter_title": "Analyse textuelle",
+  "name": "Topic Modeling"
+ },
+ {
+  "id": "nlp:generation_linguistique:traduction",
+  "subject": "nlp",
+  "chapter_title": "Génération linguistique",
+  "name": "Traduction"
+ },
+ {
+  "id": "nlp:generation_linguistique:resume",
+  "subject": "nlp",
+  "chapter_title": "Génération linguistique",
+  "name": "résumé"
+ },
+ {
+  "id": "nlp:generation_linguistique:question_answering",
+  "subject": "nlp",
+  "chapter_title": "Génération linguistique",
+  "name": "Question Answering"
+ },
+ {
+  "id": "nlp:evaluation:bleu",
+  "subject": "nlp",
+  "chapter_title": "Évaluation",
+  "name": "BLEU"
+ },
+ {
+  "id": "nlp:evaluation:rouge",
+  "subject": "nlp",
+  "chapter_title": "Évaluation",
+  "name": "ROUGE"
+ },
+ {
+  "id": "nlp:evaluation:bertscore",
+  "subject": "nlp",
+  "chapter_title": "Évaluation",
+  "name": "BERTScore"
+ },
+ {
+  "id": "nlp:evaluation:perplexity",
+  "subject": "nlp",
+  "chapter_title": "Évaluation",
+  "name": "Perplexity"
+ },
+ {
+  "id": "nlp:bibliotheques:nltk",
+  "subject": "nlp",
+  "chapter_title": "Bibliothèques",
+  "name": "NLTK"
+ },
+ {
+  "id": "nlp:bibliotheques:spacy",
+  "subject": "nlp",
+  "chapter_title": "Bibliothèques",
+  "name": "spaCy"
+ },
+ {
+  "id": "nlp:bibliotheques:gensim",
+  "subject": "nlp",
+  "chapter_title": "Bibliothèques",
+  "name": "Gensim"
+ },
+ {
+  "id": "nlp:bibliotheques:transformers",
+  "subject": "nlp",
+  "chapter_title": "Bibliothèques",
+  "name": "Transformers"
+ },
+ {
+  "id": "genai_text:transformers:encoder_only",
+  "subject": "genai_text",
+  "chapter_title": "Transformers",
+  "name": "Encoder-only"
+ },
+ {
+  "id": "genai_text:transformers:decoder_only",
+  "subject": "genai_text",
+  "chapter_title": "Transformers",
+  "name": "Decoder-only"
+ },
+ {
+  "id": "genai_text:transformers:encoder_decoder",
+  "subject": "genai_text",
+  "chapter_title": "Transformers",
+  "name": "Encoder-Decoder"
+ },
+ {
+  "id": "genai_text:attention:query",
+  "subject": "genai_text",
+  "chapter_title": "Attention",
+  "name": "Query"
+ },
+ {
+  "id": "genai_text:attention:key",
+  "subject": "genai_text",
+  "chapter_title": "Attention",
+  "name": "Key"
+ },
+ {
+  "id": "genai_text:attention:value",
+  "subject": "genai_text",
+  "chapter_title": "Attention",
+  "name": "Value"
+ },
+ {
+  "id": "genai_text:attention:scaled_dot_product_attention",
+  "subject": "genai_text",
+  "chapter_title": "Attention",
+  "name": "Scaled Dot-Product Attention"
+ },
+ {
+  "id": "genai_text:position:positional_encoding",
+  "subject": "genai_text",
+  "chapter_title": "Position",
+  "name": "Positional Encoding"
+ },
+ {
+  "id": "genai_text:position:rope",
+  "subject": "genai_text",
+  "chapter_title": "Position",
+  "name": "RoPE"
+ },
+ {
+  "id": "genai_text:llm:gpt",
+  "subject": "genai_text",
+  "chapter_title": "LLM",
+  "name": "GPT"
+ },
+ {
+  "id": "genai_text:llm:llama",
+  "subject": "genai_text",
+  "chapter_title": "LLM",
+  "name": "Llama"
+ },
+ {
+  "id": "genai_text:llm:qwen",
+  "subject": "genai_text",
+  "chapter_title": "LLM",
+  "name": "Qwen"
+ },
+ {
+  "id": "genai_text:llm:mistral",
+  "subject": "genai_text",
+  "chapter_title": "LLM",
+  "name": "Mistral"
+ },
+ {
+  "id": "genai_text:entrainement:pretraining",
+  "subject": "genai_text",
+  "chapter_title": "Entraînement",
+  "name": "Pretraining"
+ },
+ {
+  "id": "genai_text:entrainement:next_token_prediction",
+  "subject": "genai_text",
+  "chapter_title": "Entraînement",
+  "name": "Next Token Prediction"
+ },
+ {
+  "id": "genai_text:fine_tuning:full_fine_tuning",
+  "subject": "genai_text",
+  "chapter_title": "Fine-tuning",
+  "name": "Full Fine-tuning"
+ },
+ {
+  "id": "genai_text:fine_tuning:sft",
+  "subject": "genai_text",
+  "chapter_title": "Fine-tuning",
+  "name": "SFT"
+ },
+ {
+  "id": "genai_text:fine_tuning:instruction_tuning",
+  "subject": "genai_text",
+  "chapter_title": "Fine-tuning",
+  "name": "Instruction Tuning"
+ },
+ {
+  "id": "genai_text:peft:lora",
+  "subject": "genai_text",
+  "chapter_title": "PEFT",
+  "name": "LoRA"
+ },
+ {
+  "id": "genai_text:peft:qlora",
+  "subject": "genai_text",
+  "chapter_title": "PEFT",
+  "name": "QLoRA"
+ },
+ {
+  "id": "genai_text:peft:adapters",
+  "subject": "genai_text",
+  "chapter_title": "PEFT",
+  "name": "Adapters"
+ },
+ {
+  "id": "genai_text:alignement:rlhf",
+  "subject": "genai_text",
+  "chapter_title": "Alignement",
+  "name": "RLHF"
+ },
+ {
+  "id": "genai_text:alignement:dpo",
+  "subject": "genai_text",
+  "chapter_title": "Alignement",
+  "name": "DPO"
+ },
+ {
+  "id": "genai_text:prompt_engineering:zero_shot",
+  "subject": "genai_text",
+  "chapter_title": "Prompt Engineering",
+  "name": "Zero-shot"
+ },
+ {
+  "id": "genai_text:prompt_engineering:few_shot",
+  "subject": "genai_text",
+  "chapter_title": "Prompt Engineering",
+  "name": "Few-shot"
+ },
+ {
+  "id": "genai_text:prompt_engineering:reasoning_prompts",
+  "subject": "genai_text",
+  "chapter_title": "Prompt Engineering",
+  "name": "Reasoning Prompts"
+ },
+ {
+  "id": "genai_text:generation:temperature",
+  "subject": "genai_text",
+  "chapter_title": "Génération",
+  "name": "Temperature"
+ },
+ {
+  "id": "genai_text:generation:top_k",
+  "subject": "genai_text",
+  "chapter_title": "Génération",
+  "name": "Top-K"
+ },
+ {
+  "id": "genai_text:generation:top_p",
+  "subject": "genai_text",
+  "chapter_title": "Génération",
+  "name": "Top-P"
+ },
+ {
+  "id": "genai_text:generation:beam_search",
+  "subject": "genai_text",
+  "chapter_title": "Génération",
+  "name": "Beam Search"
+ },
+ {
+  "id": "genai_text:rag:naive_rag",
+  "subject": "genai_text",
+  "chapter_title": "RAG",
+  "name": "Naive RAG"
+ },
+ {
+  "id": "genai_text:rag:advanced_rag",
+  "subject": "genai_text",
+  "chapter_title": "RAG",
+  "name": "Advanced RAG"
+ },
+ {
+  "id": "genai_text:rag:modular_rag",
+  "subject": "genai_text",
+  "chapter_title": "RAG",
+  "name": "Modular RAG"
+ },
+ {
+  "id": "genai_text:chunking:fixed_size",
+  "subject": "genai_text",
+  "chapter_title": "Chunking",
+  "name": "Fixed-Size"
+ },
+ {
+  "id": "genai_text:chunking:sliding_window",
+  "subject": "genai_text",
+  "chapter_title": "Chunking",
+  "name": "Sliding Window"
+ },
+ {
+  "id": "genai_text:chunking:recursive",
+  "subject": "genai_text",
+  "chapter_title": "Chunking",
+  "name": "Recursive"
+ },
+ {
+  "id": "genai_text:chunking:semantic",
+  "subject": "genai_text",
+  "chapter_title": "Chunking",
+  "name": "Semantic"
+ },
+ {
+  "id": "genai_text:chunking:hierarchical",
+  "subject": "genai_text",
+  "chapter_title": "Chunking",
+  "name": "Hierarchical"
+ },
+ {
+  "id": "genai_text:chunking:agentic",
+  "subject": "genai_text",
+  "chapter_title": "Chunking",
+  "name": "Agentic"
+ },
+ {
+  "id": "genai_text:chunking:late_chunking",
+  "subject": "genai_text",
+  "chapter_title": "Chunking",
+  "name": "Late Chunking"
+ },
+ {
+  "id": "genai_text:embeddings:dense",
+  "subject": "genai_text",
+  "chapter_title": "Embeddings",
+  "name": "Dense"
+ },
+ {
+  "id": "genai_text:embeddings:sparse",
+  "subject": "genai_text",
+  "chapter_title": "Embeddings",
+  "name": "Sparse"
+ },
+ {
+  "id": "genai_text:embeddings:multi_vector",
+  "subject": "genai_text",
+  "chapter_title": "Embeddings",
+  "name": "Multi-Vector"
+ },
+ {
+  "id": "genai_text:modeles_d_embedding:bge_m3",
+  "subject": "genai_text",
+  "chapter_title": "Modèles d'embedding",
+  "name": "BGE-M3"
+ },
+ {
+  "id": "genai_text:modeles_d_embedding:e5",
+  "subject": "genai_text",
+  "chapter_title": "Modèles d'embedding",
+  "name": "E5"
+ },
+ {
+  "id": "genai_text:modeles_d_embedding:minilm",
+  "subject": "genai_text",
+  "chapter_title": "Modèles d'embedding",
+  "name": "MiniLM"
+ },
+ {
+  "id": "genai_text:modeles_d_embedding:sbert",
+  "subject": "genai_text",
+  "chapter_title": "Modèles d'embedding",
+  "name": "SBERT"
+ },
+ {
+  "id": "genai_text:bases_vectorielles:qdrant",
+  "subject": "genai_text",
+  "chapter_title": "Bases vectorielles",
+  "name": "Qdrant"
+ },
+ {
+  "id": "genai_text:bases_vectorielles:faiss",
+  "subject": "genai_text",
+  "chapter_title": "Bases vectorielles",
+  "name": "FAISS"
+ },
+ {
+  "id": "genai_text:bases_vectorielles:chromadb",
+  "subject": "genai_text",
+  "chapter_title": "Bases vectorielles",
+  "name": "ChromaDB"
+ },
+ {
+  "id": "genai_text:bases_vectorielles:milvus",
+  "subject": "genai_text",
+  "chapter_title": "Bases vectorielles",
+  "name": "Milvus"
+ },
+ {
+  "id": "genai_text:indexation:hnsw",
+  "subject": "genai_text",
+  "chapter_title": "Indexation",
+  "name": "HNSW"
+ },
+ {
+  "id": "genai_text:indexation:ivf",
+  "subject": "genai_text",
+  "chapter_title": "Indexation",
+  "name": "IVF"
+ },
+ {
+  "id": "genai_text:indexation:ann",
+  "subject": "genai_text",
+  "chapter_title": "Indexation",
+  "name": "ANN"
+ },
+ {
+  "id": "genai_text:retrieval:dense_retrieval",
+  "subject": "genai_text",
+  "chapter_title": "Retrieval",
+  "name": "Dense Retrieval"
+ },
+ {
+  "id": "genai_text:retrieval:sparse_retrieval",
+  "subject": "genai_text",
+  "chapter_title": "Retrieval",
+  "name": "Sparse Retrieval"
+ },
+ {
+  "id": "genai_text:retrieval:bm25",
+  "subject": "genai_text",
+  "chapter_title": "Retrieval",
+  "name": "BM25"
+ },
+ {
+  "id": "genai_text:retrieval:splade",
+  "subject": "genai_text",
+  "chapter_title": "Retrieval",
+  "name": "SPLADE"
+ },
+ {
+  "id": "genai_text:hybrid_retrieval:fusion_rrf",
+  "subject": "genai_text",
+  "chapter_title": "Hybrid Retrieval",
+  "name": "Fusion RRF"
+ },
+ {
+  "id": "genai_text:hybrid_retrieval:fusion_ponderee",
+  "subject": "genai_text",
+  "chapter_title": "Hybrid Retrieval",
+  "name": "fusion pondérée"
+ },
+ {
+  "id": "genai_text:reranking:bi_encoder",
+  "subject": "genai_text",
+  "chapter_title": "Reranking",
+  "name": "Bi-Encoder"
+ },
+ {
+  "id": "genai_text:reranking:cross_encoder",
+  "subject": "genai_text",
+  "chapter_title": "Reranking",
+  "name": "Cross-Encoder"
+ },
+ {
+  "id": "genai_text:reranking:colbert",
+  "subject": "genai_text",
+  "chapter_title": "Reranking",
+  "name": "ColBERT"
+ },
+ {
+  "id": "genai_text:cag:cache_augmented_generation",
+  "subject": "genai_text",
+  "chapter_title": "CAG",
+  "name": "Cache-Augmented Generation"
+ },
+ {
+  "id": "genai_text:cag:kv_cache",
+  "subject": "genai_text",
+  "chapter_title": "CAG",
+  "name": "KV Cache"
+ },
+ {
+  "id": "genai_text:cag:prefix_caching",
+  "subject": "genai_text",
+  "chapter_title": "CAG",
+  "name": "Prefix Caching"
+ },
+ {
+  "id": "genai_text:graphrag:knowledge_graph",
+  "subject": "genai_text",
+  "chapter_title": "GraphRAG",
+  "name": "Knowledge Graph"
+ },
+ {
+  "id": "genai_text:graphrag:recherche_relationnelle",
+  "subject": "genai_text",
+  "chapter_title": "GraphRAG",
+  "name": "recherche relationnelle"
+ },
+ {
+  "id": "genai_text:agentic_rag:outils",
+  "subject": "genai_text",
+  "chapter_title": "Agentic RAG",
+  "name": "Outils"
+ },
+ {
+  "id": "genai_text:agentic_rag:planification",
+  "subject": "genai_text",
+  "chapter_title": "Agentic RAG",
+  "name": "planification"
+ },
+ {
+  "id": "genai_text:agentic_rag:recherche_iterative",
+  "subject": "genai_text",
+  "chapter_title": "Agentic RAG",
+  "name": "recherche itérative"
+ },
+ {
+  "id": "genai_text:optimisation:quantification",
+  "subject": "genai_text",
+  "chapter_title": "Optimisation",
+  "name": "Quantification"
+ },
+ {
+  "id": "genai_text:optimisation:gestion_du_contexte",
+  "subject": "genai_text",
+  "chapter_title": "Optimisation",
+  "name": "gestion du contexte"
+ },
+ {
+  "id": "genai_text:evaluation:ragas",
+  "subject": "genai_text",
+  "chapter_title": "Évaluation",
+  "name": "RAGAS"
+ },
+ {
+  "id": "genai_text:evaluation:faithfulness",
+  "subject": "genai_text",
+  "chapter_title": "Évaluation",
+  "name": "Faithfulness"
+ },
+ {
+  "id": "genai_text:evaluation:answer_relevancy",
+  "subject": "genai_text",
+  "chapter_title": "Évaluation",
+  "name": "Answer Relevancy"
+ },
+ {
+  "id": "genai_text:securite:hallucinations",
+  "subject": "genai_text",
+  "chapter_title": "Sécurité",
+  "name": "Hallucinations"
+ },
+ {
+  "id": "genai_text:securite:prompt_injection",
+  "subject": "genai_text",
+  "chapter_title": "Sécurité",
+  "name": "Prompt Injection"
+ },
+ {
+  "id": "genai_text:securite:validation_des_sorties",
+  "subject": "genai_text",
+  "chapter_title": "Sécurité",
+  "name": "validation des sorties"
+ },
+ {
+  "id": "genai_text:deploiement:ollama",
+  "subject": "genai_text",
+  "chapter_title": "Déploiement",
+  "name": "Ollama"
+ },
+ {
+  "id": "genai_text:deploiement:hugging_face",
+  "subject": "genai_text",
+  "chapter_title": "Déploiement",
+  "name": "Hugging Face"
+ },
+ {
+  "id": "genai_text:deploiement:api_llm",
+  "subject": "genai_text",
+  "chapter_title": "Déploiement",
+  "name": "API LLM"
+ },
+ {
+  "id": "python:fondamentaux:variables",
+  "subject": "python",
+  "chapter_title": "Fondamentaux",
+  "name": "Variables"
+ },
+ {
+  "id": "python:fondamentaux:types",
+  "subject": "python",
+  "chapter_title": "Fondamentaux",
+  "name": "types"
+ },
+ {
+  "id": "python:fondamentaux:operateurs",
+  "subject": "python",
+  "chapter_title": "Fondamentaux",
+  "name": "opérateurs"
+ },
+ {
+  "id": "python:structures_de_donnees:list",
+  "subject": "python",
+  "chapter_title": "Structures de données",
+  "name": "List"
+ },
+ {
+  "id": "python:structures_de_donnees:tuple",
+  "subject": "python",
+  "chapter_title": "Structures de données",
+  "name": "Tuple"
+ },
+ {
+  "id": "python:structures_de_donnees:set",
+  "subject": "python",
+  "chapter_title": "Structures de données",
+  "name": "Set"
+ },
+ {
+  "id": "python:structures_de_donnees:dictionary",
+  "subject": "python",
+  "chapter_title": "Structures de données",
+  "name": "Dictionary"
+ },
+ {
+  "id": "python:controle:conditions",
+  "subject": "python",
+  "chapter_title": "Contrôle",
+  "name": "Conditions"
+ },
+ {
+  "id": "python:controle:boucles",
+  "subject": "python",
+  "chapter_title": "Contrôle",
+  "name": "boucles"
+ },
+ {
+  "id": "python:controle:comprehensions",
+  "subject": "python",
+  "chapter_title": "Contrôle",
+  "name": "comprehensions"
+ },
+ {
+  "id": "python:fonctions:parametres",
+  "subject": "python",
+  "chapter_title": "Fonctions",
+  "name": "Paramètres"
+ },
+ {
+  "id": "python:fonctions:lambda",
+  "subject": "python",
+  "chapter_title": "Fonctions",
+  "name": "Lambda"
+ },
+ {
+  "id": "python:fonctions:args",
+  "subject": "python",
+  "chapter_title": "Fonctions",
+  "name": "args"
+ },
+ {
+  "id": "python:fonctions:kwargs",
+  "subject": "python",
+  "chapter_title": "Fonctions",
+  "name": "kwargs"
+ },
+ {
+  "id": "python:programmation_fonctionnelle:map",
+  "subject": "python",
+  "chapter_title": "Programmation fonctionnelle",
+  "name": "Map"
+ },
+ {
+  "id": "python:programmation_fonctionnelle:filter",
+  "subject": "python",
+  "chapter_title": "Programmation fonctionnelle",
+  "name": "Filter"
+ },
+ {
+  "id": "python:programmation_fonctionnelle:reduce",
+  "subject": "python",
+  "chapter_title": "Programmation fonctionnelle",
+  "name": "Reduce"
+ },
+ {
+  "id": "python:recursivite:fonctions_recursives",
+  "subject": "python",
+  "chapter_title": "Récursivité",
+  "name": "Fonctions récursives"
+ },
+ {
+  "id": "python:recursivite:complexite",
+  "subject": "python",
+  "chapter_title": "Récursivité",
+  "name": "complexité"
+ },
+ {
+  "id": "python:poo:classes",
+  "subject": "python",
+  "chapter_title": "POO",
+  "name": "Classes"
+ },
+ {
+  "id": "python:poo:objets",
+  "subject": "python",
+  "chapter_title": "POO",
+  "name": "objets"
+ },
+ {
+  "id": "python:poo:constructeurs",
+  "subject": "python",
+  "chapter_title": "POO",
+  "name": "constructeurs"
+ },
+ {
+  "id": "python:poo_avancee:heritage",
+  "subject": "python",
+  "chapter_title": "POO avancée",
+  "name": "Héritage"
+ },
+ {
+  "id": "python:poo_avancee:polymorphisme",
+  "subject": "python",
+  "chapter_title": "POO avancée",
+  "name": "polymorphisme"
+ },
+ {
+  "id": "python:poo_avancee:encapsulation",
+  "subject": "python",
+  "chapter_title": "POO avancée",
+  "name": "encapsulation"
+ },
+ {
+  "id": "python:poo_avancee:abstraction",
+  "subject": "python",
+  "chapter_title": "POO avancée",
+  "name": "abstraction"
+ },
+ {
+  "id": "python:programmation_avancee:decorateurs",
+  "subject": "python",
+  "chapter_title": "Programmation avancée",
+  "name": "Décorateurs"
+ },
+ {
+  "id": "python:programmation_avancee:generateurs",
+  "subject": "python",
+  "chapter_title": "Programmation avancée",
+  "name": "générateurs"
+ },
+ {
+  "id": "python:programmation_avancee:iterateurs",
+  "subject": "python",
+  "chapter_title": "Programmation avancée",
+  "name": "itérateurs"
+ },
+ {
+  "id": "python:exceptions:try",
+  "subject": "python",
+  "chapter_title": "Exceptions",
+  "name": "Try"
+ },
+ {
+  "id": "python:exceptions:except",
+  "subject": "python",
+  "chapter_title": "Exceptions",
+  "name": "Except"
+ },
+ {
+  "id": "python:exceptions:finally",
+  "subject": "python",
+  "chapter_title": "Exceptions",
+  "name": "Finally"
+ },
+ {
+  "id": "python:exceptions:raise",
+  "subject": "python",
+  "chapter_title": "Exceptions",
+  "name": "Raise"
+ },
+ {
+  "id": "python:fichiers:txt",
+  "subject": "python",
+  "chapter_title": "Fichiers",
+  "name": "TXT"
+ },
+ {
+  "id": "python:fichiers:csv",
+  "subject": "python",
+  "chapter_title": "Fichiers",
+  "name": "CSV"
+ },
+ {
+  "id": "python:fichiers:json",
+  "subject": "python",
+  "chapter_title": "Fichiers",
+  "name": "JSON"
+ },
+ {
+  "id": "python:fichiers:context_managers",
+  "subject": "python",
+  "chapter_title": "Fichiers",
+  "name": "Context Managers"
+ },
+ {
+  "id": "python:modules:imports",
+  "subject": "python",
+  "chapter_title": "Modules",
+  "name": "Imports"
+ },
+ {
+  "id": "python:modules:packages",
+  "subject": "python",
+  "chapter_title": "Modules",
+  "name": "packages"
+ },
+ {
+  "id": "python:modules:environnements_virtuels",
+  "subject": "python",
+  "chapter_title": "Modules",
+  "name": "environnements virtuels"
+ },
+ {
+  "id": "python:programmation_asynchrone:async",
+  "subject": "python",
+  "chapter_title": "Programmation asynchrone",
+  "name": "Async"
+ },
+ {
+  "id": "python:programmation_asynchrone:await",
+  "subject": "python",
+  "chapter_title": "Programmation asynchrone",
+  "name": "Await"
+ },
+ {
+  "id": "python:programmation_asynchrone:asyncio",
+  "subject": "python",
+  "chapter_title": "Programmation asynchrone",
+  "name": "asyncio"
+ },
+ {
+  "id": "python:parallelisme:threading",
+  "subject": "python",
+  "chapter_title": "Parallélisme",
+  "name": "Threading"
+ },
+ {
+  "id": "python:parallelisme:multiprocessing",
+  "subject": "python",
+  "chapter_title": "Parallélisme",
+  "name": "Multiprocessing"
+ },
+ {
+  "id": "python:manipulation_des_donnees:numpy",
+  "subject": "python",
+  "chapter_title": "Manipulation des données",
+  "name": "NumPy"
+ },
+ {
+  "id": "python:manipulation_des_donnees:pandas",
+  "subject": "python",
+  "chapter_title": "Manipulation des données",
+  "name": "Pandas"
+ },
+ {
+  "id": "python:api:requests",
+  "subject": "python",
+  "chapter_title": "API",
+  "name": "Requests"
+ },
+ {
+  "id": "python:api:fastapi",
+  "subject": "python",
+  "chapter_title": "API",
+  "name": "FastAPI"
+ },
+ {
+  "id": "python:api:rest",
+  "subject": "python",
+  "chapter_title": "API",
+  "name": "REST"
+ },
+ {
+  "id": "python:validation:pydantic",
+  "subject": "python",
+  "chapter_title": "Validation",
+  "name": "Pydantic"
+ },
+ {
+  "id": "python:validation:type_hints",
+  "subject": "python",
+  "chapter_title": "Validation",
+  "name": "Type Hints"
+ },
+ {
+  "id": "python:tests:unittest",
+  "subject": "python",
+  "chapter_title": "Tests",
+  "name": "unittest"
+ },
+ {
+  "id": "python:tests:pytest",
+  "subject": "python",
+  "chapter_title": "Tests",
+  "name": "pytest"
+ },
+ {
+  "id": "python:bonnes_pratiques:pep_8",
+  "subject": "python",
+  "chapter_title": "Bonnes pratiques",
+  "name": "PEP 8"
+ },
+ {
+  "id": "python:bonnes_pratiques:solid",
+  "subject": "python",
+  "chapter_title": "Bonnes pratiques",
+  "name": "SOLID"
+ },
+ {
+  "id": "python:bonnes_pratiques:architecture_modulaire",
+  "subject": "python",
+  "chapter_title": "Bonnes pratiques",
+  "name": "architecture modulaire"
+ }
+]
